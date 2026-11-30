@@ -4,6 +4,10 @@
 > pública. Repositorio: `lauramesaz/noonclinic` (GitHub Pages, publica al hacer push).
 > Web: https://noon.clinic
 
+> **30-nov-2026: el encargo diario de la agencia está en `RUTINA.md` y manda sobre este manual** (ritmo nuevo: lunes y jueves
+> pieza nueva solo con dato propio, martes/miércoles/viernes mejora de una guía, fin de semana nada; páginas madre; y temas en
+> inglés de pacientes del extranjero en la sección L de `temas.md`). Lo de abajo sigue valiendo en todo lo que `RUTINA.md` no cambie.
+
 ## 0. Misión
 
 Traer pacientes a noon Clinic (Medellín) desde Google. Desde el 19-oct-2026 hay **dos públicos**

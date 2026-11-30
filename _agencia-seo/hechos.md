@@ -599,3 +599,51 @@ confirmado por cobertura de AP, CBS News y NBC de la misma semana; 10-oct-2026.)
 - **Papada sin cirugía:** Criolipólisis según la ASPS: usa temperatura fría para romper células de grasa; para un bulto de grasa localizado que persiste pese a dieta y ejercicio; 'Patients with loose skin or poor tone may not be suitable candidates for the procedure'; no deben hacérsela personas con condiciones relacionadas con el frío, como la crioglobulinemia; riesgo de irregularidades en la superficie y asimetría; rara vez, hiperplasia grasa paradójica; sin restricciones de actividad. NO usados: 'eliminadas en cuatro a seis meses' (difiere de la FDA y de la landing de noon), 'menos del 1 por ciento', 'reducción promedio de 20 por ciento' y la marca que nombra. Verificado 20-oct-2026 (200). Fuente: ASPS, Cryolipolysis, https://www.plasticsurgery.org/cosmetic-procedures/nonsurgical-fat-reduction/cryolipolysis
 - **Papada sin cirugía:** Remoción de grasa no invasiva según la AAD: 'The belly, flanks (love handles), thighs, chin, neck, back, upper arms, and knees are all treatable.' 'Good candidates for non-invasive fat removal have a small bulge of fat that remains despite diet and exercise and their weight falls within the normal range for their height.' Si también hay piel floja, el dermatólogo puede recomendar tratarla primero. Con un equipo, 'you may notice some changes as early as 3 weeks'. 'In rare cases, freezing the fat can cause long-term pain or increase the amount of fat in the treated area.' NO usados: 'full effect between 3 and 6 months' (difiere de la FDA y de la landing), 'the results are permanent' (para no prometer) y la información sobre inyectables para la papada (medicamento de fórmula, no está en el catálogo de noon). Sin fecha de revisión visible; verificado 20-oct-2026 (200). Fuente: American Academy of Dermatology (AAD), Non-invasive fat removal: What can you expect?, https://www.aad.org/public/cosmetic/fat-removal/non-invasive-what-to-expect
 - **Papada sin cirugía:** Precisión a la entrada de lipopapada ya en hechos.md: la Dra. Lara Devgan (ASPS Member Surgeon) dice textualmente 'Nonsurgical options can also help reduce submental fat in carefully selected candidates, though results are more gradual'. En el texto se traduce como 'pueden ayudar a reducir la grasa bajo el mentón en candidatos bien escogidos, con resultados más graduales' (no 'sirven'). Artículo de Ariel Frankeny, 2-sep-2025. Verificado 20-oct-2026 (200). Fuente: ASPS, Double chin liposuction: The key to a chiseled jawline, https://www.plasticsurgery.org/news/articles/double-chin-liposuction-the-key-to-a-chiseled-jawline
+
+
+## Ronda 2 internacional: cifras de Colombia, EE. UU. y viaje (verificado 30-nov-2026, cada fuente abierta y leída)
+Úsalas tal cual, con su fuente y su año. Son la base de `/cirugia-estetica-en-colombia-en-cifras`, `/plastic-surgery-in-colombia-facts-and-figures`
+y de la página madre `/plastic-surgery-medellin` (código: `internacional.py`). Si ISAPS, ASPS o Migración publican un año nuevo, se actualiza
+AQUÍ y en `internacional.py` (las páginas se rehacen solas en el build).
+- **ISAPS, International Survey 2024** (publicada el 19-jun-2025; PDF https://www.isaps.org/media/30xldsyf/isaps-global-survey-2024.pdf,
+  página del informe https://www.isaps.org/discover/about-isaps/global-statistics/global-survey-2024-full-report-and-press-releases/).
+  Son ESTIMACIONES: ISAPS proyecta cada país con 2.975 cirujanos que respondieron y el número estimado de cirujanos activos.
+  - Colombia 2024 (p. 27): 490.944 procedimientos (321.408 quirúrgicos y 169.536 no quirúrgicos). Mundo: 37.951.364 (Colombia ≈ 1,3 %).
+  - Cirugías más hechas en Colombia: liposucción 41.280; aumento de senos 33.984; cirugía de párpados 28.032; aumento de glúteos 27.360;
+    abdominoplastia 21.984. También: mastopexia 19.872; rinoplastia 17.664.
+  - Sin cirugía: toxina botulínica 65.472; ácido hialurónico 44.448; depilación láser 18.432; ácido poli-L-láctico 8.928; reducción de grasa
+    sin cirugía 7.584.
+  - Rankings mundiales (pp. 55-60): Colombia 8.º en liposucción, 10.º en aumento de senos, 9.º en cuerpo y extremidades, 10.º en senos;
+    13.º por número estimado de cirujanos plásticos (960). NO está en el top 10 por total de procedimientos.
+  - Lugar (p. 78, TODOS los procedimientos estéticos, incluidos los no quirúrgicos): consultorio 22,5 %, hospital 30,9 %, centro quirúrgico
+    independiente 46,5 %. No decir que el 22,5 % de las CIRUGÍAS se hace en consultorio.
+  - Turismo médico (pp. 79-80): en Colombia, promedio 30,0 % y mediana 20,0 % de pacientes de otros países (mundo: promedio 14,3 %, mediana
+    5,0 %). Orígenes más citados para Colombia: Estados Unidos, España y Canadá. Confirmado también por Portafolio (26-jun-2025).
+- **Migración Colombia, "Flujos migratorios de extranjeros en Colombia: cierre de 2025"** (PDF
+  https://portal.migracioncolombia.gov.co/fileadmin/user_upload/Flujos_migratorios_de_extranjeras_os__en_Colombia_cierre_2025.pdf):
+  26.786 entradas de extranjeros con motivo "Tratamiento médico" en 2025 (Estados Unidos 10.986, Países Bajos 4.607, Panamá 2.060, otros
+  9.133). Es TODO tratamiento médico, no solo cirugía estética. Aeropuerto José María Córdova (Rionegro): 2.208.924 movimientos de extranjeros
+  en 2025, segundo del país después de El Dorado (tabla 1).
+- **ASPS 2024 Procedural Statistics** (comunicado del 25-jun-2025,
+  https://www.plasticsurgery.org/news/press-releases/interest-in-aesthetic-health-remained-consistent-despite-economic-uncertainty-in-2024-according-to-new-report-from-american-society-of-plastic-surgeons):
+  cerca de 1,6 millones de cirugías cosméticas en EE. UU. en 2024; top 5: liposucción 349.728, aumento de senos 306.196, abdominoplastia
+  171.064, mastopexia 153.616, cirugía de párpados 120.755.
+- **ASPS, costo promedio (solo honorario del cirujano; sin anestesia, quirófano ni otros gastos; "latest statistics", sin año)**, además de
+  los 4 de arriba: mastopexia USD 6.816 (https://www.plasticsurgery.org/cosmetic-procedures/breast-lift/cost); lipotransferencia glútea (BBL)
+  USD 7.264, implantes de glúteo USD 7.964 (https://www.plasticsurgery.org/cosmetic-procedures/buttock-augmentation/cost); aumento de senos
+  con grasa USD 5.719. Reconfirmados el 30-nov: abdominoplastia 8.174, liposucción 4.711, aumento con implantes 4.875, rinoplastia 7.637.
+- **CDC, "Medical Tourism"** (https://wwwnc.cdc.gov/travel/page/medical-tourism, revisada 1-jun-2023): sugiere aplazar el vuelo 10 a 14
+  días después de una cirugía mayor, sobre todo de tórax; volar después de operarse aumenta el riesgo de coágulos (trombosis venosa profunda);
+  recomienda seguro de viaje internacional que cubra evacuación médica a EE. UU., copias de la historia clínica y de los exámenes, y acordar
+  antes cómo comunicarse si no se habla el idioma.
+- **ASPS, artículo "Medical tourism: what you need to know"** (https://www.plasticsurgery.org/news/articles/medical-tourism-what-you-need-to-know-about-traveling-for-plastic-surgery):
+  el Dr. Darren Smith (ASPS) dice que el riesgo de tromboembolismo venoso es mayor en las seis semanas después de la cirugía; aconseja confirmar
+  que el cirujano sea "el equivalente a certificado" en su país y tener seguimiento al volver a casa.
+- **ASPS, briefing paper de turismo de cirugía cosmética** (reconfirmado 30-nov): la infección es la complicación más común en pacientes que
+  se operan en el exterior; esperar 5 a 7 días (cuerpo) y 7 a 10 días (cara) antes de volar.
+- **Credencial ya publicada por noon** (noon.clinic/promos/holidays y /promos): el Dr. Fernando Ruiz es cirujano plástico, estético y
+  reconstructivo, inscrito en ReTHUS. Es lo ÚNICO que se dice de su formación. Nada de años, universidad ni sociedades.
+- **Precios "desde" de noon que se pueden citar** (BRIEF de la ronda 2, Laura): SOLO los de fin de año de `landing_promos.py`, en pesos,
+  con lo que incluyen, diciendo "para cirugías antes del 15 de enero de 2027", y SOLO hasta esa fecha. En las guías de la agencia sigue la
+  regla de `INSTRUCCIONES.md` §1 (único precio: criolipólisis), salvo que `RUTINA.md` diga otra cosa.
+- **No se nombran Florida ni Puerto Rico** en piezas nuevas con precios o promos (alianza con exclusividad; regla de `landing_afuera.py`).

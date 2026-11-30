@@ -182,7 +182,7 @@ MENU_ES = """<div class="menu" id="menu" hidden>
 </div>"""
 MENU_EN = """<div class="menu" id="menu" hidden>
   <div class="menu-in tres">
-    <div class="menu-col"><p class="ceja">International patients</p><nav class="grande"><a href="international-patients.html">Plan your trip</a><a href="international-patients.html#cities">By city</a><a href="guides.html">Guides</a></nav></div>
+    <div class="menu-col"><p class="ceja">International patients</p><nav class="grande"><a href="plastic-surgery-medellin.html">Plastic surgery in Medellín</a><a href="international-patients.html">Plan your trip</a><a href="international-patients.html#cities">By city</a><a href="guides.html">Guides</a></nav></div>
     <div class="menu-col"><p class="ceja">noon Clinic</p><nav class="grande"><a href="about-noon-clinic.html">About noon</a><a href="why-noon-clinic.html">Why noon</a>%(hubs_en)s<a href="is-it-safe-to-get-plastic-surgery-in-colombia.html">Safety</a><a href="./" hreflang="es" lang="es">En español</a></nav></div>
     <div class="menu-col"><p class="ceja">Contact</p><nav><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp</a></nav>
       <a class="boton" href="%(wa)s" target="_blank" rel="noopener">Book a consultation</a></div>
@@ -195,7 +195,7 @@ PIE_EN = """<footer class="pie">
     <a class="logo" href="index.html"><img src="assets/logo-noon-claro.png" alt="noon Clinic" width="900" height="295" loading="lazy"></a>
     <p class="lema">Plastic surgery and aesthetic medicine, with judgment. Medellín, Colombia.</p>
     <div class="pie-cols cuatro">
-      <div><p class="ceja">International patients</p><a href="international-patients.html">Plan your trip</a><a href="international-patients.html#cities">By city</a><a href="guides.html">Guides</a></div>
+      <div><p class="ceja">International patients</p><a href="plastic-surgery-medellin.html">Plastic surgery in Medellín</a><a href="international-patients.html">Plan your trip</a><a href="plastic-surgery-in-colombia-facts-and-figures.html">Colombia: facts and figures</a><a href="international-patients.html#cities">By city</a><a href="guides.html">Guides</a></div>
       <div><p class="ceja">noon Clinic</p><a href="about-noon-clinic.html">About noon Clinic</a><a href="why-noon-clinic.html">Why noon</a><a href="plastic-surgery-medellin.html">Plastic surgery</a><a href="aesthetic-medicine-medellin.html">Aesthetic medicine</a><a href="is-it-safe-to-get-plastic-surgery-in-colombia.html">Safety</a></div>
       <div><p class="ceja">En español</p><a href="pacientes-internacionales.html">Pacientes en EE. UU.</a></div>
       <div><p class="ceja">Contact</p><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp %(tel)s</a><a href="tel:+573022491937">Call +57 302 249 1937</a><a class="pie-dir" href="https://www.google.com/maps/search/?api=1&amp;query=Torre+Medica+El+Tesoro+2+Cra+25A+1A+Sur+45+Medellin" target="_blank" rel="noopener">Torre Médica El Tesoro 2, office 1860<br>Cra. 25A #1A Sur-45, El Poblado, Medellín</a><p class="pie-hora">Monday to Saturday, 8 a.m. to 5 p.m.</p>%(redes)s</div>
@@ -913,6 +913,9 @@ pagina("cirugia-plastica.html", "Cirugía plástica", "Cirugía plástica en noo
        + cinta([c["nombre"] for c in CIRUGIAS_NOON], "suave")
        + bloques_cx
        + bloque_especialista("cirugia", "Te valora y te opera el mismo especialista, que te acompaña desde la primera consulta hasta el alta.")
+       + G.lista_madre(GUIAS, "cirugia-plastica.html", "Guías de cirugía plástica", "Para leer <em>antes de decidir</em>.",
+                       '<a class="enlace rev" href="cirugia-estetica-en-colombia-en-cifras.html">Cirugía estética en Colombia en cifras 2026</a>'
+                       '<a class="enlace rev" href="plastic-surgery-medellin.html" hreflang="en" lang="en">Plastic surgery in Medellín, Colombia (English)</a>')
        + cierre(), alterna=FE.HUB_CX if FE.FICHAS_EN else None)
 
 # ================================================================ UNA PÁGINA POR CIRUGÍA
@@ -962,6 +965,7 @@ pagina("medicina-estetica.html", "Medicina estética", "Medicina estética en no
        + cinta([t["nombre"] for t in TRATAMIENTOS], "suave")
        + bloques_me
        + bloque_especialista("estetica", "Cada tratamiento empieza con una valoración para definir qué necesita tu piel y qué no.")
+       + G.lista_madre(GUIAS, "medicina-estetica.html", "Guías de medicina estética", "Para leer <em>antes de decidir</em>.")
        + cierre(fondo="seda-champan"), alterna=FE.HUB_ME if FE.FICHAS_EN else None)
 
 # ================================================================ UNA PÁGINA POR TRATAMIENTO
@@ -1044,6 +1048,8 @@ pagina("about-noon-clinic.html", "Plastic surgery clinic in Medellín, Colombia"
        + seccion("Plastic surgery", "Surgical <em>procedures</em>.", lista_en([c["slug"] for c in CIRUGIAS_NOON]) + ('' if FE.FICHAS_EN else '<p class="pista rev">Procedure pages are in Spanish.</p>'), "marfil")
        + seccion("Aesthetic medicine", "Non-surgical <em>treatments</em>.", lista_en([t["slug"] for t in TRATAMIENTOS]) + '<p class="pista rev">Also: <a href="criolipolisis.html" hreflang="es">cryolipolysis (fat freezing)</a>%s.</p>' % (" (page in Spanish)" if FE.FICHAS_EN else ". Treatment pages are in Spanish"))
        + seccion("Traveling for surgery", "Plan your <em>trip</em>.", lineas([
+           ('<a href="plastic-surgery-medellin.html">Plastic surgery in Medellín, Colombia</a>', "The complete guide for international patients: doctors, procedures, trip, stay, safety and cost."),
+           ('<a href="plastic-surgery-in-colombia-facts-and-figures.html">Plastic surgery in Colombia: 2026 facts and figures</a>', "ISAPS, Migración Colombia and ASPS figures, each with its source."),
            ('<a href="international-patients.html">International patients</a>', "How a trip to Medellín for surgery works, step by step."),
            ('<a href="is-it-safe-to-get-plastic-surgery-in-colombia.html">Is it safe to get plastic surgery in Colombia?</a>', "What to check before you choose a clinic."),
            ('<a href="how-to-choose-a-plastic-surgeon-in-medellin.html">How to choose a plastic surgeon in Medellín</a>', "Credentials, operating rooms and red flags."),
@@ -1320,7 +1326,9 @@ pagina("que-es-noon-clinic.html", "Qué es noon Clinic y dónde queda en Medell�
             "La valoración también es presencial en Medellín; te ayudamos a cuadrar las fechas de valoración, procedimiento y controles."),
            ('<a href="pacientes-internacionales.html">Si vives fuera de Colombia</a>',
             "Planeamos contigo las fechas de valoración, procedimiento y controles. Después del alta seguimos contigo por WhatsApp o videollamada."),
-       ]) + '<a class="enlace rev" href="otra-ciudad.html">Si vienes de lejos</a>', "marfil", sid="para-quien")
+       ]) + '<a class="enlace rev" href="otra-ciudad.html">Si vienes de lejos</a>'
+         + '<a class="enlace rev" href="plastic-surgery-medellin.html" hreflang="en" lang="en">Plastic surgery in Medellín, Colombia (English)</a>'
+         + '<a class="enlace rev" href="cirugia-estetica-en-colombia-en-cifras.html">Cirugía estética en Colombia en cifras 2026</a>', "marfil", sid="para-quien")
        + seccion("Para no confundirse", "No es la <em>Clínica Medellín</em>.",
                  '<p class="sub rev">noon Clinic es una clínica distinta de la Clínica Medellín y de cualquier clínica de nombre parecido en otro país. '
                  'Se escribe así, con “noon” en minúscula. Su web oficial es noon.clinic, su WhatsApp es el +57 302 249 1937 y su Instagram, @noonclinic_.</p>', sid="aclaracion")
@@ -1414,7 +1422,11 @@ for viejo, nuevo in [("cirugias", "cirugia-plastica"), ("todo-incluido", "cirugi
                      ("mastopexia-sin-implantes", "mastopexia"), ("lipo", "liposuccion"), ("nosotros", "especialistas"), ("la-clinica", "#clinica"),
                      # 13-nov-2026: la guía "lipotransferencia glútea viajando de EE. UU." decía lo mismo que la ficha y le competía por
                      # "lipotransferencia medellín" y "liposucción medellín"; lo que le faltaba a la ficha pasó a sus preguntas.
-                     ("lipotransferencia-glutea-en-medellin", "lipotransferencia-glutea")]:
+                     ("lipotransferencia-glutea-en-medellin", "lipotransferencia-glutea"),
+                     # Ronda 2 SEO innovador (30-nov-2026): guías que competían con su ficha por la misma búsqueda. Lo útil pasó a la ficha
+                     # (internacional.FAQ_VIAJE y datos_noon_seo.py) y la guía redirige. Detalle en _agencia-seo/registro.md.
+                     ("rhinoplasty-in-medellin-colombia", "rhinoplasty-medellin"), ("rinoplastia-en-medellin-para-quien-vive-afuera", "rinoplastia"),
+                     ("bbl-in-medellin-colombia", "brazilian-butt-lift-medellin")]:
     if viejo in CX_N or viejo in TR_N:
         continue  # ya es una ficha real (fichas nuevas del 20-oct): no se redirige
     with open(os.path.join(AQUI, viejo + ".html"), "w", encoding="utf-8") as fh:
@@ -1439,6 +1451,8 @@ import sys
 PARES_EN = FE.generar(sys.modules[__name__]) if FE.FICHAS_EN else {}
 PARES_EN["por-que-noon.html"] = "why-noon-clinic.html"
 PARES_EN["que-es-noon-clinic.html"] = "about-noon-clinic.html"
+import internacional as INT  # ronda 2 (30-nov-2026): "Cirugía estética en Colombia en cifras 2026" / "…2026 facts and figures"
+PARES_EN.update(INT.cifras(sys.modules[__name__]))
 print("Fichas en inglés: %d." % len(PARES_EN))
 
 # ================================================================ LANDING DE VENTA: CRIOLIPÓLISIS (antes de las guías, para que entre al sitemap)

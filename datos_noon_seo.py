@@ -149,6 +149,16 @@ EXTRA = {
                  "aumento de senos: qué incluye el precio y qué preguntar</a>.")],
         "todo": [_en_medellin("mamoplastia de aumento")],
     },
+    # Ronda 2 SEO innovador (30-nov-2026): la guía "Rinoplastia en Medellín para quien vive afuera" se fusionó en esta ficha (le
+    # competía por la misma búsqueda). Pasan sus dos preguntas que la ficha no tenía, tal como estaban publicadas.
+    "rinoplastia": {
+        "faq": [("¿Se me va a notar la cirugía cuando vuelva a trabajar o a hacer videollamadas?",
+                 "La mayor parte de la inflamación baja entre el mes 1 y el 3, pero la punta de la nariz sigue definiéndose hasta el año. Si tu trabajo "
+                 "depende de la cámara, conviene planear ese primer mes con calma, no solo los 10 a 15 días de incapacidad."),
+                ("¿Cuántos días debo quedarme en Medellín si vengo de otra ciudad o del exterior?",
+                 "Usamos como referencia 1 a 2 semanas para cirugías de rostro, pensadas para que alcance el primer control con el especialista antes de "
+                 'volar. La fecha exacta la confirma tu cirujano ya en Medellín. Más en <a href="otra-ciudad.html">si vienes de lejos</a>.')],
+    },
     "nutricion": {
         "faq": [("¿La nutrición personalizada sirve si no me voy a operar?",
                  "Sí. El plan también sirve para cambiar hábitos o mantener tu peso, sin ninguna cirugía de por medio. Lo que cambia es el "

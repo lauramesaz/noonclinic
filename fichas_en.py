@@ -4,6 +4,8 @@
 # build.py llama a generar(b) después de las fichas en español y antes de las guías (para que entren al sitemap).
 import os, re
 
+import internacional as INT  # ronda 2 (30-nov-2026): página madre internacional y extras de las fichas que más buscan los extranjeros
+
 try:
     from datos_noon_en import FICHAS_EN
 except ImportError:
@@ -156,9 +158,12 @@ def generar(b):
         nav = [("que-es", "What it is"), ("para-ti", "Is it for you")] + ([("recuperacion", "Recovery")] if cx else []) + \
               ([("todo", "Before you decide")] if e.get("todo") else []) + ([("precio", "Cost")] if cx else []) + [("viaje", "Coming from abroad"), ("especialista", "Specialist"), ("preguntas", "FAQ")]
         quien = "Dr. Fernando Ruiz, plastic surgeon" if cx else "Dr. Valeria Enciso, aesthetic physician"
+        extra = INT.extra_ficha(b, p, e) if cx else None  # "In short", estadía con fuente y preguntas de quien viaja (7 fichas)
+        corto_html, viaje_html, faq_extra = extra if extra else ("", None, [])
         cuerpo = (b.hero(f, ("Plastic surgery · " if cx else "Aesthetic medicine · ") + cat, e["nombre"] + " in <em>Medellín</em>", e["corto"], "alto" if cx else "medio",
                          b.accion_hero(dict(p, datos=e["datos"]), cx, quien.split(",")[0], None, en=True))
                   + b.datos_barra(barra)
+                  + corto_html
                   + subnav_en(nav)
                   + b.frase("The procedure" if cx else "The treatment", e["que_es"][0], e["que_es"][1] if len(e["que_es"]) > 1 else "", "media", sid="que-es")
                   + b.seccion("Is it for you", "What you're looking for", b.lineas([(x,) for x in e["ideal"]])
@@ -167,9 +172,9 @@ def generar(b):
                                + '<p class="pista rev">These are guideline times. Your surgeon gives you the exact ones.</p>', sid="recuperacion") if cx and e.get("recuperacion") else "")
                   + todo_en(e)
                   + (b.bloque_precio(p, en=e) if cx else "")
-                  + b.seccion("Coming from abroad", "Plan your <em>trip</em>.", '<p class="sub rev">%s</p><a class="enlace rev" href="international-patients.html">How a trip to Medellín for surgery works</a>' % viaje, "marfil", sid="viaje")
+                  + b.seccion("Coming from abroad", "Plan your <em>trip</em>.", viaje_html or ('<p class="sub rev">%s</p><a class="enlace rev" href="international-patients.html">How a trip to Medellín for surgery works</a>' % viaje), "marfil", sid="viaje")
                   + especialista_en("cirugia" if cx else "estetica", "Your consultation is in person in Medellín, with %s." % quien)
-                  + b.seccion("FAQ", "Common <em>questions</em>", faq_en(list(e["faq"]) + list(e.get("faq_nuevas", []))) + b.ACTUALIZADO_EN, "marfil", sid="preguntas")
+                  + b.seccion("FAQ", "Common <em>questions</em>", faq_en(list(e["faq"]) + list(e.get("faq_nuevas", [])) + faq_extra) + b.ACTUALIZADO_EN, "marfil", sid="preguntas")
                   + guias_en(p["slug"])
                   + (b.seccion("Also in " + cat.lower(), "Other procedures" if cx else "Other treatments", catalogo_en(otras)) if otras else "")
                   + b.cierre(e["nombre"], e["cierre_txt"], '<a class="boton lleno" href="%s" target="_blank" rel="noopener">Message us on WhatsApp</a>' % wa_en, fondo=f, nota=b.NOTA_WA_EN)
@@ -177,7 +182,7 @@ def generar(b):
   <a class="boton lleno" href="%s" target="_blank" rel="noopener">Book<span class="solo-grande"> on WhatsApp</span></a></div>''' % (e["nombre"], quien.split(",")[0], wa_en))
         url = b.DOMINIO + "/" + archivo[:-5]
         hub, hub_n = (HUB_CX, "Plastic surgery") if cx else (HUB_ME, "Aesthetic medicine")
-        preguntas = list(e["faq"]) + list(e.get("faq_nuevas", []))
+        preguntas = list(e["faq"]) + list(e.get("faq_nuevas", [])) + faq_extra
         esquema = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "url": url, "name": e["nombre"], "inLanguage": "en-US",
                     "about": {"@type": "MedicalProcedure", "name": e["nombre"], "description": " ".join(e["que_es"])}, "publisher": {"@id": b.DOMINIO + "/#clinica"},
                     "dateModified": "__FECHA__"},
@@ -203,10 +208,19 @@ def generar(b):
         lista = b.CIRUGIAS_NOON if tipo == "cx" else b.TRATAMIENTOS
         bloques = "".join('<section class="sec cat-bloque" id="%s"><div class="sec-in"><header class="sec-cab"><p class="ceja rev">%s</p><h2 class="rev">%s</h2><p class="sub rev">%s</p></header><div class="sec-cuerpo">%s</div></div></section>' % (
             k, "Plastic surgery" if tipo == "cx" else "Aesthetic medicine", CAT_EN[k][0], CAT_EN[k][1], catalogo_en([(x, tipo) for x in lista if x["cat"] == k])) for k, n, dd, ff in cats)
-        cuerpo = (b.hero(fondo, "Plastic surgery" if tipo == "cx" else "Aesthetic medicine", h1, sub, "alto") + bloques
-                  + b.cierre("Talk to <em>us</em>", "Message us on WhatsApp at %s and we will plan your consultation with you." % b.TEL_VISIBLE,
-                             '<a class="boton lleno" href="%s" target="_blank" rel="noopener">WhatsApp %s</a>' % (wa_en, b.TEL_VISIBLE), fondo="seda-oscura", nota=b.NOTA_WA_EN))
+        esquema = None
+        if tipo == "cx":
+            # Ronda 2 (30-nov-2026): /plastic-surgery-medellin es la PÁGINA MADRE para pacientes del extranjero (internacional.py):
+            # médicos, todas las cirugías, el viaje paso a paso, días de estadía con fuente, seguridad, costo frente a EE. UU., guías y preguntas.
+            # El título, la descripción y el h1 no cambian.
+            resto, esquema = INT.madre_en(b, bloques, wa_en)
+            cuerpo = b.hero(fondo, "Plastic surgery", h1, sub, "alto") + resto
+        else:
+            cuerpo = (b.hero(fondo, "Plastic surgery" if tipo == "cx" else "Aesthetic medicine", h1, sub, "alto") + bloques
+                      + b.cierre("Talk to <em>us</em>", "Message us on WhatsApp at %s and we will plan your consultation with you." % b.TEL_VISIBLE,
+                                 '<a class="boton lleno" href="%s" target="_blank" rel="noopener">WhatsApp %s</a>' % (wa_en, b.TEL_VISIBLE), fondo="seda-oscura", nota=b.NOTA_WA_EN))
         b.SEO_TITULOS[archivo] = (titulo, desc)
-        b.pagina(archivo, titulo, desc, cuerpo, lang="en", alterna=es, foto=fondo, og_tipo="website", etiquetas={"seccion": "procedimiento-en", "tipo": "hub"})
+        b.pagina(archivo, titulo, desc, cuerpo, lang="en", alterna=es, foto=fondo, og_tipo="website", etiquetas={"seccion": "procedimiento-en", "tipo": "hub"},
+                 esquema=esquema)
         pares[es] = archivo
     return pares

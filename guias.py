@@ -192,6 +192,33 @@ def local(g):
     return g.get("publico") == "colombia"
 
 
+# ---------------------------------------------------------------- PÁGINA MADRE de cada guía (ronda 2 SEO innovador, 30-nov-2026)
+# Cada guía enlaza a su página madre y cada madre lista TODAS sus guías (se arma solo en cada build: una guía nueva aparece sola
+# en su madre). Inglés → /plastic-surgery-medellin (la madre internacional). Español para quien vive en EE. UU. →
+# /pacientes-internacionales. Español para quien vive en Colombia → /medicina-estetica si es de estética, si no /cirugia-plastica.
+MADRES = {"plastic-surgery-medellin.html": "Plastic surgery in Medellín, Colombia", "pacientes-internacionales.html": "Cirugía plástica en Medellín viviendo en EE. UU.",
+          "cirugia-plastica.html": "Cirugía plástica en Medellín", "medicina-estetica.html": "Medicina estética en Medellín"}
+
+
+def madre(g):
+    if g["lang"] == "en":
+        return "plastic-surgery-medellin.html"
+    if not local(g):
+        return "pacientes-internacionales.html"
+    return "medicina-estetica.html" if g.get("_cat") == "estetica" or g.get("categoria") == "estetica" else "cirugia-plastica.html"
+
+
+def lista_madre(guias, archivo, ceja, titulo, extra=""):
+    """Sección de una página madre en español con todas sus guías (lista de texto, la misma clase .lineas de siempre)."""
+    mias = [g for g in guias if madre(g) == archivo]
+    if not mias:
+        return ""
+    lista = '<ul class="lineas">%s</ul>' % "".join('<li class="rev"><b><a href="%s.html">%s</a></b><span>%s</span></li>' % (
+        g["slug"], re.sub("<[^>]+>", "", re.sub(r"<br\s*/?>", " ", g["h1"])).strip(), g["descripcion"]) for g in mias)
+    return '<section class="sec marfil" id="guias"><div class="sec-in"><header class="sec-cab"><p class="ceja rev">%s</p><h2 class="rev">%s</h2></header><div class="sec-cuerpo">%s%s</div></div></section>' % (
+        ceja, titulo, lista, extra)
+
+
 def ultimas(guias, lang="es", n=3, colombia_primero=False):
     """Las guías más nuevas. colombia_primero (tarjetas del inicio): primero las escritas para quien vive en Colombia
     (las más nuevas de ellas) y solo si no alcanzan, las de "si vives en Estados Unidos"."""
@@ -349,9 +376,12 @@ def generar(b):
   <p class="art-meta"><a href="%s">%s</a> · %s · %s %s</p>
   %s
   %s
+  %s
   <p class="art-aviso">%s</p>
 </div></section>''' % (BLOG[g["lang"]]["archivo"], BLOG[g["lang"]]["nombre"], t["por"], t["act"], fecha_txt(g.get("actualizado") or g["publicado"], g["lang"]), con_caja(g, con_duena(g)),
                         ('<div class="art-procs"><p class="ceja">%s</p><div>%s</div></div>' % (t["proc"], "".join('<a href="%s">%s</a>' % (h, n) for n, h in procs))) if procs else "",
+                        ('<p class="art-duena">%s <a href="%s">%s</a>.</p>' % ("This guide is part of" if g["lang"] == "en" else "Esta guía es parte de",
+                                                                            madre(g), MADRES[madre(g)])),
                         t["aviso"])
         if g.get("faq"):
             cuerpo += b.seccion(t["preg"], g.get("faq_titulo") or t["preg"], b.faq([("", p, r, []) for p, r in g["faq"]]), "marfil")
@@ -420,7 +450,8 @@ HUB = {
                      ("Recovery and follow-ups", "You stay in the city for the days your specialist recommends."),
                      ("Flying home and follow-up", "You fly when your specialist clears you. Once you're home, we stay in touch by WhatsApp or video call.")],
            "g_ceja": "Guides", "g_tit": "Read before you travel", "sin_guias": "New guides for patients traveling from the United States are coming soon.",
-           "otro": ("pacientes-internacionales.html", "Leer en español")},
+           "otro": ("pacientes-internacionales.html", "Leer en español"),
+           "madre": ("plastic-surgery-medellin.html", "Plastic surgery in Medellín, Colombia: the complete guide")},
 }
 
 
@@ -435,7 +466,8 @@ def hubs(b, guias):
         lista = '<ul class="lineas">%s</ul>' % "".join(
             '<li class="rev"><b><a href="%s.html">%s</a></b><span>%s</span></li>' % (g["slug"], g["h1"].replace("<br>", " "), g["descripcion"]) for g in otras) if otras else '<p class="sub">%s</p>' % h["sin_guias"]
         cuerpo = (b.hero("seda-horizonte", h["ceja"], h["h1"], h["sub"], "alto")
-                  + b.frase(h["ceja"], h["frase"], '<a class="enlace" href="%s" lang="%s">%s</a>' % (h["otro"][0], "en" if lang == "es" else "es", h["otro"][1]))
+                  + b.frase(h["ceja"], h["frase"], '<a class="enlace" href="%s" lang="%s">%s</a>' % (h["otro"][0], "en" if lang == "es" else "es", h["otro"][1])
+                            + ((' · <a class="enlace" href="%s">%s</a>' % h["madre"]) if h.get("madre") else ""))
                   + ('<section class="sec sin-borde" id="cities"><div class="sec-in"><header class="sec-cab"><p class="ceja rev">%s</p><h2 class="rev">%s</h2></header>%s</div></section>' % (h["c_ceja"], h["c_tit"], b.tarjetas(tiles)) if tiles else "")
                   + b.seccion(h["ceja"], h["pasos_tit"], '<ol class="tiempo num">%s</ol>' % "".join('<li class="rev"><b>%s</b><span>%s</span></li>' % x for x in h["pasos"]), "marfil")
                   + b.seccion(h["g_ceja"], h["g_tit"], lista, sid="guides")

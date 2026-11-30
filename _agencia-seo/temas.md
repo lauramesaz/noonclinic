@@ -3,7 +3,9 @@
 Estados: `pendiente` · `en curso` · `publicado` · `en pausa (motivo)`.
 Secciones A–E: público EE. UU., siempre ES + EN. Secciones F en adelante: ver la columna Público
 (`colombia` = solo español; `eeuu` = ES + EN). Prioridad: la **lista de turnos** del final y después
-la **lista de turnos 2** (sección J). **Desde el 29-nov-2026 va PRIMERO la lista de turnos 3 (sección K).**
+la **lista de turnos 2** (sección J). **Desde el 29-nov-2026 va PRIMERO la lista de turnos 3 (sección K).** **Desde el 30-nov-2026 (ronda 2, pedido de Laura: que los
+pacientes del extranjero vean a noon fuerte en cirugía plástica en Medellín) van PRIMERO los temas en inglés de la sección L, en
+pareja ES + EN, alternando con K (ver `RUTINA.md`).**
 **Desde el 7-nov-2026 solo se escriben temas `colombia`** (`INSTRUCCIONES.md` §0). Las secciones A–E
 ya están publicadas y se quedan como están.
 
@@ -176,6 +178,27 @@ cita a Doctoralia. Estas guías responden ESOS consejos con el nombre de noon y 
 | K1 | qué preguntarle al cirujano plástico en la valoración | Qué preguntar en tu valoración de cirugía | valoracion (y tu-proceso, como-elegir-cirujano-plastico-en-medellin) | Lista de preguntas para llevar a la primera consulta (técnica, quirófano, anestesia, riesgos, controles, qué incluye el presupuesto); qué debe entregarte el cirujano por escrito. No repetir C2 (cómo elegir cirujano): aquí es la consulta, no la elección | "Mejor clínica de cirugía plástica en Medellín" y "Recomiéndame un cirujano plástico en El Poblado": la IA termina con "agenda una consulta antes de decidir" | colombia | publicado 2026-11-30 |
 | K2 | médico estético o dermatólogo para bótox y rellenos | Bótox y rellenos: ¿médico estético o dermatólogo? | toxina-botulinica y acido-hialuronico | Qué hace cada profesional, qué preguntar antes de inyectarte (producto con registro INVIMA, quién aplica, controles); por qué siempre un médico. Solo con datos de las fichas y de `hechos.md` | "Medicina estética, bótox y rellenos en Medellín": la IA solo cita Doctoralia y aconseja "confirma que lo haga un médico y pregunta por el registro sanitario" | colombia | pendiente |
 | K3 | cómo saber si un quirófano está habilitado en Colombia (REPS) | Cómo saber si un quirófano está habilitado | seguridad (y por-que-noon) | Paso a paso para consultar una sede en el REPS del Ministerio de Salud y qué mirar (servicio de cirugía habilitado, sede); señales de un lugar no habilitado. OJO: C2 (`como-elegir-cirujano-plastico-en-medellin`) ya nombra el REPS: si al escribir resulta que C2 lo cubre, se MEJORA C2 en vez de escribir esta | "¿Cuánto cuesta una liposucción en Medellín?" y "Liposucción en Medellín": la IA advierte de cirugías en sitios no habilitados (Gobernación de Antioquia, Publimetro) y dice "verifica la habilitación" sin decir cómo | colombia | pendiente |
+
+## L. Pacientes del extranjero · búsquedas en inglés (30-nov-2026, ronda 2 SEO innovador; ES + EN, `"publico": "eeuu"`)
+
+De las búsquedas reales en inglés del 30-nov (WebSearch) y de Search Console. Lo que hoy sale arriba son directorios (RealSelf,
+WhatClinic, Bookimed, PlacidWay) y webs de cirujanos con rangos de precio en dólares; casi nadie cita fuentes. Cada tema lleva su
+**dato propio** (la REGLA DEL DATO PROPIO de `RUTINA.md`): si al escribir ese dato no se puede verificar, el tema no se escribe.
+Página madre de todos: `/plastic-surgery-medellin` (inglés) y `/pacientes-internacionales` (español). Nada de "<procedure> in
+Medellín" en title/h1 (es de la ficha en inglés). No nombrar Florida ni Puerto Rico.
+
+| # | Keyword EN | Keyword ES | Dato propio (fuente abierta) | Dueña o riesgo | Estado |
+|---|---|---|---|---|---|
+| L1 | best plastic surgeon in Medellin Colombia | mejor cirujano plástico en Medellín | ReTHUS/REPS paso a paso + ISAPS: 960 cirujanos plásticos estimados en Colombia (puesto 13) | YA tiene dueña: `/how-to-choose-a-plastic-surgeon-in-medellin` (posición 18 en Google para esa búsqueda, 30-nov). Es MEJORA (día B), no pieza nueva | pendiente (mejora) |
+| L2 | travel insurance for plastic surgery abroad | seguro de viaje para operarse en el exterior | CDC: seguro con evacuación médica, copias de la historia clínica, comunicación si no se habla el idioma (`hechos.md`, ronda 2) | Sin dueña (correr `dueno.py`) | pendiente |
+| L3 | blood clots after plastic surgery and flying home | coágulos después de una cirugía y el vuelo de regreso | ASPS: riesgo mayor las 6 semanas siguientes; CDC: 10 a 14 días tras cirugía mayor; ASPS: 5-7 / 7-10 días | Ojo con B1 y B2 (estadía y volar tras lipo): si `dueno.py` dice que la cubren, MEJORAR B1 | pendiente |
+| L4 | plastic surgery tourism Colombia statistics | turismo de cirugía estética en Colombia: cifras | ISAPS 30 % de pacientes extranjeros; Migración 26.786 entradas por tratamiento médico (2025) | Dueña: `/plastic-surgery-in-colombia-facts-and-figures` y su par. NO escribir otra: mantener esa página al día (día B) | en pausa (ya tiene dueña: cifras) |
+| L5 | recovery house Medellin: what to check | casa de recuperación en Medellín: qué revisar | Verificar antes la página de la ASPS sobre "healing houses" / recovery houses y agregarla a `hechos.md` | Ojo con B5 (dónde quedarse a recuperarse): si la cubre, MEJORAR B5 con el dato | pendiente |
+| L6 | how much is plastic surgery in Colombia vs the US | cuánto cuesta operarse en Colombia frente a EE. UU. | ASPS: honorario promedio del cirujano por cirugía (`hechos.md`) | Dueña: `/plastic-surgery-medellin#cost` y la guía de precio I. MEJORAR la guía de precio en inglés, no escribir otra | en pausa (ya tiene dueña) |
+| L7 | medical records to bring for surgery abroad | qué papeles llevar para operarte en otro país | CDC: copias de historia clínica, exámenes y lista de medicamentos con nombre genérico; pedir copias traducidas al volver | Ojo con B4 (qué llevar): si la cubre, MEJORAR B4 | pendiente |
+
+## Lista de turnos 4 (desde el 30-nov-2026, va PRIMERO, alternando con la 3)
+Lunes = L (en orden: L2, L3, L5, L7) · jueves = K (K2, K3). L1 y las demás "mejora" van en los días de mejora (B).
 
 ## Lista de turnos (después de E3, en este orden)
 F1 · H1 · G1 · F2 · I1 · H2 · G2 · F3 · H3 · G4 · F4 · G3 · H4 · G7 · I2 · F5 · I3 · H6 · G5 · H5 · F6 · G6
