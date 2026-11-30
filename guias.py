@@ -571,7 +571,7 @@ def sitemap(b, guias):
     with open(os.path.join(AQUI, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</sitemapindex>\n' % indice)
     reglas = "Allow: /\nDisallow: /capacitacion-comercial\nDisallow: /cotizador\nDisallow: /_agencia-seo/\n"
-    ia = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+    ia = ["Googlebot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
           "Google-Extended", "Applebot-Extended", "Bingbot", "meta-externalagent"]
     with open(os.path.join(AQUI, "robots.txt"), "w", encoding="utf-8") as f:
         f.write("User-agent: *\n" + reglas + "\n# Buscadores y asistentes con IA: bienvenidos (mismas reglas)\n"
@@ -579,25 +579,89 @@ def sitemap(b, guias):
     llms(b, guias)
 
 
+def _plano(x):
+    """Texto sin etiquetas HTML (para llms.txt y llms-full.txt)."""
+    return re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", x)).replace(" .", ".").replace(" ,", ",").strip()
+
+
 def llms(b, guias):
-    """llms.txt: resumen de noon para asistentes con IA (ChatGPT, Claude, Perplexity…), con el contacto único de la clínica."""
+    """llms.txt (ficha corta) y llms-full.txt (versión larga) para asistentes con IA (ChatGPT, Claude, Perplexity, Gemini…).
+    Noche IA 29-nov-2026: primero en español (las búsquedas reales vienen de Colombia), después el resumen en inglés de siempre.
+    Solo lo que ya dice la web: datos de la clínica, especialistas, fichas, preguntas. Se generan en cada build: no editar a mano."""
     d = b.DOMINIO
     wa = "https://wa.me/" + b.WHATSAPP
     def fila(slug):
         en = b.FE.en_de(slug)
         return "- [%s](%s/%s)" % (b.NOMBRE_EN[slug], d, en[:-5] if en else slug)
-    txt = ["# noon Clinic", "",
-           "> Plastic surgery and aesthetic medicine clinic in Medellín, Colombia. Contact for patients (WhatsApp and phone): %s (%s). Website: %s" % (b.TEL_VISIBLE, wa, d), "",
-           "## Key facts", ""] + ["- %s: %s" % (k, re.sub("<[^>]+>", "", v)) for k, v in b.DATOS_EN] + [
-           "- Patients: people who live in Colombia and international patients.", "",
-           "## Why patients choose noon", ""] + ["- %s: %s" % (t, x) for t, x in b.RAZONES_EN] + ["",
-           "## About", "", "- [About noon Clinic (English)](%s/about-noon-clinic)" % d, "- [Why noon Clinic](%s/why-noon-clinic)" % d, "- [International patients](%s/international-patients)" % d,
-           "- [Specialists (Spanish)](%s/especialistas)" % d, "- [Safety (Spanish)](%s/seguridad)" % d, "",
-           "## Plastic surgery", ""] + [fila(c["slug"]) for c in b.CIRUGIAS_NOON] + [
-           "", "## Aesthetic medicine", ""] + [fila(t["slug"]) for t in b.TRATAMIENTOS] + [
-           "- [Cryolipolysis (fat freezing)](%s/criolipolisis)" % d, "",
-           "## Guides in English", ""] + ["- [%s](%s/%s)" % (g["title"], d, g["slug"]) for g in guias if g["lang"] == "en"] + [
-           "", "## Guías en español", ""] + ["- [%s](%s/%s)" % (g["title"], d, g["slug"]) for g in guias if g["lang"] == "es"] + [
-           "", "## Contact", "", "- WhatsApp / phone: %s" % b.TEL_VISIBLE, "- WhatsApp link: %s" % wa, ""]
+    def fila_es(p, quien):
+        return "- [%s](%s/%s): %s Con %s." % (p["nombre"], d, p["slug"], _plano(p["corto"]), quien)
+    es = ["# noon Clinic", "",
+          "> Clínica de cirugía plástica y medicina estética en El Poblado, Medellín (Colombia). WhatsApp y teléfono: %s (%s). Web oficial: %s. "
+          "(English summary at the end.)" % (b.TEL_VISIBLE, wa, d), "",
+          "## Datos clave", ""] + ["- %s: %s" % (k, _plano(v)) for k, v in b.DATOS_ES] + [
+          "- No confundir: noon Clinic no es la Clínica Medellín ni una clínica de nombre parecido en otro país. Se escribe \"noon\" en minúscula.", "",
+          "## Quién atiende", "",
+          "- Dr. Fernando Ruiz, cirujano plástico: valora y opera las cirugías plásticas; el mismo especialista de la primera consulta al alta. %s/especialistas#fernando-ruiz" % d,
+          "- Dra. Valeria Enciso, médica estética: valora y hace los tratamientos de medicina estética sin cirugía. %s/especialistas#valeria-enciso" % d, "",
+          "## Páginas principales", "",
+          "- [Qué es noon Clinic](%s/que-es-noon-clinic): dónde queda, horario, quién atiende y cómo empieza todo." % d,
+          "- [Especialistas](%s/especialistas)" % d, "- [Por qué noon](%s/por-que-noon)" % d, "- [Seguridad](%s/seguridad)" % d,
+          "- [Tu proceso](%s/tu-proceso)" % d, "- [Formas de pago](%s/formas-de-pago)" % d, "- [Si vienes de lejos](%s/otra-ciudad)" % d,
+          "- [Operarte en Medellín desde Bogotá, Cali o Barranquilla](%s/operarte-en-medellin-desde-bogota-cali-o-barranquilla)" % d,
+          "- [Preguntas frecuentes](%s/preguntas-frecuentes)" % d, "- [Blog](%s/blog)" % d, "",
+          "## Cirugía plástica en Medellín (con el Dr. Fernando Ruiz)", "", "- [Todas las cirugías](%s/cirugia-plastica)" % d] + [
+          fila_es(c, "el Dr. Fernando Ruiz") for c in b.CIRUGIAS_NOON] + [
+          "", "## Medicina estética en Medellín (con la Dra. Valeria Enciso)", "", "- [Todos los tratamientos](%s/medicina-estetica)" % d] + [
+          fila_es(t, "la Dra. Valeria Enciso") for t in b.TRATAMIENTOS] + [
+          "- [Criolipólisis](%s/criolipolisis): Grasa localizada que se elimina con frío, sin cirugía ni incapacidad. Con la Dra. Valeria Enciso." % d, "",
+          "## Preguntas frecuentes", ""] + ["- [%s](%s/que-es-noon-clinic#preguntas)" % (q, d) for q, r in b.FAQ_QUE_ES] + [
+          "- [%s](%s/preguntas-frecuentes)" % (_plano(q), d) for c, q, r in b.FAQ_NOON] + [
+          "", "## Guías en español", ""] + ["- [%s](%s/%s)" % (g["title"], d, g["slug"]) for g in guias if g["lang"] == "es"] + [
+          "", "## Versión larga", "", "- %s/llms-full.txt: los datos de cada cirugía y tratamiento, tal como están publicados en la web." % d, "", ""]
+    en = ["# noon Clinic (English)", "",
+          "> Plastic surgery and aesthetic medicine clinic in Medellín, Colombia. Contact for patients (WhatsApp and phone): %s (%s). Website: %s" % (b.TEL_VISIBLE, wa, d), "",
+          "## Key facts", ""] + ["- %s: %s" % (k, _plano(v)) for k, v in b.DATOS_EN] + [
+          "- Patients: people who live in Colombia and international patients.", "",
+          "## Why patients choose noon", ""] + ["- %s: %s" % (t, x) for t, x in b.RAZONES_EN] + ["",
+          "## About", "", "- [About noon Clinic (English)](%s/about-noon-clinic)" % d, "- [Why noon Clinic](%s/why-noon-clinic)" % d, "- [International patients](%s/international-patients)" % d,
+          "- [Specialists (Spanish)](%s/especialistas)" % d, "- [Safety (Spanish)](%s/seguridad)" % d, "",
+          "## Plastic surgery", ""] + [fila(c["slug"]) for c in b.CIRUGIAS_NOON] + [
+          "", "## Aesthetic medicine", ""] + [fila(t["slug"]) for t in b.TRATAMIENTOS] + [
+          "- [Cryolipolysis (fat freezing)](%s/criolipolisis)" % d, "",
+          "## Guides in English", ""] + ["- [%s](%s/%s)" % (g["title"], d, g["slug"]) for g in guias if g["lang"] == "en"] + [
+          "", "## Contact", "", "- WhatsApp / phone: %s" % b.TEL_VISIBLE, "- WhatsApp link: %s" % wa, ""]
     with open(os.path.join(AQUI, "llms.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(txt))
+        f.write("\n".join(es + en))
+    # llms-full.txt: lo que dice cada ficha (qué es, datos de guía, para quién, recuperación, antes de decidir y preguntas)
+    largo = ["# noon Clinic · versión larga para asistentes con IA", "",
+             "> Todo lo de este archivo está publicado en %s. Información orientativa: no reemplaza una consulta médica; todo procedimiento tiene riesgos "
+             "y los resultados varían de una persona a otra. Precios: se definen en la valoración presencial y se entregan por escrito." % d, "",
+             "## La clínica", ""] + ["- %s: %s" % (k, _plano(v)) for k, v in b.DATOS_ES] + ["",
+             "## Cómo trabajamos", ""] + ["- %s: %s" % (t, x) for t, x in b.RAZONES_ES] + ["",
+             "## Preguntas sobre noon Clinic", ""]
+    for q, r in b.FAQ_QUE_ES + list(b.FAQ_ESP):
+        largo += ["### " + q, "", _plano(r), ""]
+    def ficha(p, cx):
+        quien = "Dr. Fernando Ruiz, cirujano plástico" if cx else "Dra. Valeria Enciso, médica estética"
+        etiquetas = ("Duración", "Anestesia", "Incapacidad aproximada", "Resultado final") if cx else ("Sesiones", "Duración de la sesión", "Recuperación", "Resultado")
+        out = ["## %s en Medellín · noon Clinic" % p["nombre"], "", "- Página: %s/%s" % (d, p["slug"]), "- Quién la hace: %s." % quien,
+               "- En corto: %s" % _plano(p["corto"])] + ["- %s (guía): %s" % (k, v) for k, v in zip(etiquetas, p["datos"])] + [
+               "", "Qué es: " + _plano(" ".join(p["que_es"])), "", "Es para ti si:"] + ["- " + _plano(x) for x in p["ideal"]] + [""]
+        if cx and p.get("recuperacion"):
+            out += ["Recuperación (tiempos de guía; los exactos los da el cirujano):"] + ["- %s: %s" % (a, _plano(x)) for a, x in p["recuperacion"]] + [""]
+        for h, t in p.get("todo", []):
+            out += ["### " + _plano(h), "", _plano(t), ""]
+        preguntas = b.preguntas_cx(p) if cx else list(p["faq"]) + list(p.get("faq_nuevas", []))
+        if preguntas:
+            out += ["Preguntas frecuentes:", ""]
+            for q, r in preguntas:
+                out += ["### " + _plano(q), "", _plano(r), ""]
+        return out
+    largo += ["# Cirugía plástica (con el Dr. Fernando Ruiz)", ""]
+    for c in b.CIRUGIAS_NOON:
+        largo += ficha(c, True)
+    largo += ["# Medicina estética (con la Dra. Valeria Enciso)", ""]
+    for t in b.TRATAMIENTOS:
+        largo += ficha(t, False)
+    with open(os.path.join(AQUI, "llms-full.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(largo))

@@ -189,7 +189,7 @@ MENU_EN = """<div class="menu" id="menu" hidden>
   </div>
 </div>""" % {"wa": "https://wa.me/" + WHATSAPP + "?text=" + quote(MENSAJE_WA),
                "hubs_en": '<a href="plastic-surgery-medellin.html">Plastic surgery</a><a href="aesthetic-medicine-medellin.html">Aesthetic medicine</a>' if FE.FICHAS_EN else ""}
-PIE_ES = '<footer class="pie">\n  <div class="pie-in">\n    <a class="logo" href="index.html"><img src="assets/logo-noon-claro.png" alt="noon Clinic" width="900" height="295" loading="lazy"></a>\n    <p class="lema">Cirugía plástica y medicina estética, con criterio. Medellín, Colombia.</p>\n    <div class="pie-cols cuatro">\n      <div><p class="ceja">Cirugía plástica</p>%(menu_cx)s<a href="cirugia-plastica.html">Todas las cirugías</a></div>\n      <div><p class="ceja">Medicina estética</p>%(menu_me)s<a href="medicina-estetica.html">Todos los tratamientos</a></div>\n      <div><p class="ceja">La clínica</p><a href="index.html#clinica">Conoce la clínica</a><a href="por-que-noon.html">Por qué noon</a><a href="especialistas.html">Especialistas</a><a href="seguridad.html">Seguridad</a><a href="tu-proceso.html">Tu proceso</a><a href="formas-de-pago.html">Pagos</a><a href="otra-ciudad.html">Si vienes de lejos</a><a href="pacientes-internacionales.html">Pacientes en EE. UU.</a><a href="international-patients.html" hreflang="en" lang="en">English</a><a href="blog.html">Blog</a><a href="preguntas-frecuentes.html">Preguntas</a></div>\n      <div><p class="ceja">Contacto</p><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp %(tel)s</a><a class="pie-dir" href="https://www.google.com/maps/search/?api=1&amp;query=Torre+Medica+El+Tesoro+2+Cra+25A+1A+Sur+45+Medellin" target="_blank" rel="noopener">Torre Médica El Tesoro 2, consultorio 1860<br>Cra. 25A #1A Sur-45, El Poblado, Medellín</a><p class="pie-hora">Lunes a sábado, 8 a. m. a 5 p. m.</p><a href="valoracion.html">Agendar valoración</a>%(redes)s</div>\n    </div>\n    <a class="boton champan" href="terminos-y-condiciones.html">Términos y condiciones</a>\n    <p class="legal">La información de este sitio es orientativa y no reemplaza una consulta médica. Todo procedimiento tiene riesgos y los resultados varían de una persona a otra. © noon Clinic</p>\n  </div>\n</footer>\n'
+PIE_ES = '<footer class="pie">\n  <div class="pie-in">\n    <a class="logo" href="index.html"><img src="assets/logo-noon-claro.png" alt="noon Clinic" width="900" height="295" loading="lazy"></a>\n    <p class="lema">Cirugía plástica y medicina estética, con criterio. Medellín, Colombia.</p>\n    <div class="pie-cols cuatro">\n      <div><p class="ceja">Cirugía plástica</p>%(menu_cx)s<a href="cirugia-plastica.html">Todas las cirugías</a></div>\n      <div><p class="ceja">Medicina estética</p>%(menu_me)s<a href="medicina-estetica.html">Todos los tratamientos</a></div>\n      <div><p class="ceja">La clínica</p><a href="index.html#clinica">Conoce la clínica</a><a href="que-es-noon-clinic.html">Qué es noon Clinic</a><a href="por-que-noon.html">Por qué noon</a><a href="especialistas.html">Especialistas</a><a href="seguridad.html">Seguridad</a><a href="tu-proceso.html">Tu proceso</a><a href="formas-de-pago.html">Pagos</a><a href="otra-ciudad.html">Si vienes de lejos</a><a href="pacientes-internacionales.html">Pacientes en EE. UU.</a><a href="international-patients.html" hreflang="en" lang="en">English</a><a href="blog.html">Blog</a><a href="preguntas-frecuentes.html">Preguntas</a></div>\n      <div><p class="ceja">Contacto</p><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp %(tel)s</a><a class="pie-dir" href="https://www.google.com/maps/search/?api=1&amp;query=Torre+Medica+El+Tesoro+2+Cra+25A+1A+Sur+45+Medellin" target="_blank" rel="noopener">Torre Médica El Tesoro 2, consultorio 1860<br>Cra. 25A #1A Sur-45, El Poblado, Medellín</a><p class="pie-hora">Lunes a sábado, 8 a. m. a 5 p. m.</p><a href="valoracion.html">Agendar valoración</a>%(redes)s</div>\n    </div>\n    <a class="boton champan" href="terminos-y-condiciones.html">Términos y condiciones</a>\n    <p class="legal">La información de este sitio es orientativa y no reemplaza una consulta médica. Todo procedimiento tiene riesgos y los resultados varían de una persona a otra. © noon Clinic</p>\n  </div>\n</footer>\n'
 PIE_EN = """<footer class="pie">
   <div class="pie-in">
     <a class="logo" href="index.html"><img src="assets/logo-noon-claro.png" alt="noon Clinic" width="900" height="295" loading="lazy"></a>
@@ -206,20 +206,25 @@ PIE_EN = """<footer class="pie">
 </footer>
 """
 CLINICA_LD = {"@context": "https://schema.org", "@type": "MedicalClinic", "@id": DOMINIO + "/#clinica", "name": "noon Clinic",
-              "alternateName": "noon Clinic Medellín", "url": DOMINIO + "/", "logo": DOMINIO + "/assets/logo-noon-cuadrado.png",
+              "alternateName": ["noon", "noon Clinic Medellín", "Clínica noon"], "url": DOMINIO + "/", "logo": DOMINIO + "/assets/logo-noon-cuadrado.png",
               "image": DOMINIO + "/assets/clinica/recepcion.jpg", "telephone": TELEFONO, "medicalSpecialty": "PlasticSurgery",
-              "address": {"@type": "PostalAddress", "streetAddress": "Cra. 25A #1A Sur-45, Torre Médica El Tesoro 2, consultorio 1860",
+              "address": {"@type": "PostalAddress", "streetAddress": "Cra. 25A #1A Sur-45, Torre Médica El Tesoro 2, consultorio 1860, El Poblado",
                           "addressLocality": "Medellín", "addressRegion": "Antioquia", "addressCountry": "CO"},
+              # Noche IA 29-nov-2026: coordenadas de esa misma dirección (OpenStreetMap, Cra. 25A #1A Sur-45, El Poblado), redondeadas.
+              "geo": {"@type": "GeoCoordinates", "latitude": 6.1961, "longitude": -75.5627},
               # 9-nov-2026: dirección, horario y apertura dados por Laura (abrió hace 2 años)
               "hasMap": "https://www.google.com/maps/search/?api=1&query=Torre+Medica+El+Tesoro+2+Cra+25A+1A+Sur+45+Medellin",
               "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
                                              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
                                              "opens": "08:00", "closes": "17:00"}],
               "foundingDate": "2024",
-              "areaServed": ["Colombia", "United States"],
+              "areaServed": [{"@type": "City", "name": "Medellín"}, {"@type": "AdministrativeArea", "name": "Antioquia"}, {"@type": "Country", "name": "Colombia"}, {"@type": "Country", "name": "United States"}],
               "contactPoint": {"@type": "ContactPoint", "telephone": TELEFONO, "contactType": "customer service", "availableLanguage": ["es", "en"]},
               # 27-oct-2026: datos de marca completos (Google confundía "noon clinic" con otras clínicas del mismo nombre en otros países)
               "description": "Clínica de cirugía plástica y medicina estética en Medellín, Colombia, con valoración presencial con el especialista.",
+              # Noche IA 29-nov-2026: la IA no encontraba "noon Clinic" y la confundía con la Clínica Medellín y con clínicas de nombre parecido en otros países.
+              "disambiguatingDescription": "noon Clinic es una clínica de cirugía plástica y medicina estética en El Poblado, Medellín (Colombia), con web oficial noon.clinic. No es la Clínica Medellín ni una clínica de nombre parecido en otro país.",
+              "knowsAbout": ["Cirugía plástica", "Medicina estética"],
               "slogan": "Cirugía plástica y medicina estética, con criterio.", "knowsLanguage": ["es", "en"], "isAcceptingNewPatients": True,
               "employee": [{"@id": DOMINIO + "/especialistas#" + e["slug"]} for e in ESPECIALISTAS]}
 if REDES:  # perfiles oficiales de noon (datos.py): le dicen a Google que la web y esas cuentas son la misma marca
@@ -825,6 +830,35 @@ def esquema_ficha(p, cat_n, hub, hub_n, tipo, preguntas=None):
     return out
 
 
+# Noche IA 29-nov-2026 · "En corto": la respuesta directa al comienzo de cada página que vende, para la persona apurada y para
+# los buscadores con IA (ChatGPT, Gemini, Perplexity…), que citan frases que dicen QUÉ es, DÓNDE, QUIÉN lo hace. Solo con datos
+# que la ficha ya publica (nombre, "corto", duración, anestesia, incapacidad o sesiones) y con la sede y el especialista del pie.
+SEDE_CORTA = "Torre Médica El Tesoro 2, El Poblado, Medellín"
+
+
+def en_corto(titulo, texto):
+    return seccion("En corto", titulo, '<p class="sub rev">%s</p>' % texto, "en-corto", sid="en-corto")
+
+
+def corto_cx(c):
+    d = c["datos"]
+    return en_corto(c["nombre"] + ", <em>en corto</em>.",
+                    "En noon Clinic (%s), la valoración y la cirugía de %s están a cargo del Dr. Fernando Ruiz, cirujano plástico: el mismo especialista "
+                    "de la primera consulta al alta, y siempre en salas de cirugía habilitadas (%s), nunca en un consultorio. %s "
+                    "Como guía: duración, %s; anestesia, %s; incapacidad aproximada, %s. Todo empieza con una valoración presencial en Medellín, "
+                    "donde te dicen si es para ti y recibes tu plan por escrito." % (
+                        SEDE_CORTA, G.minus(c["nombre"]), SEDE_QX, c["corto"], d[0].lower() if not d[0][:2].isupper() else d[0], d[1].lower(), d[2].lower()))
+
+
+def corto_me(t):
+    d = t["datos"]
+    return en_corto(t["nombre"] + ", <em>en corto</em>.",
+                    "En noon Clinic (%s), la valoración y el tratamiento de %s están a cargo de la Dra. Valeria Enciso, médica estética. %s "
+                    "Como guía: sesiones, %s; duración, %s; recuperación, %s. Es un tratamiento médico sin cirugía y empieza con una valoración "
+                    "para definir qué necesitas y qué no." % (
+                        SEDE_CORTA, G.minus(t["nombre"]), t["corto"], d[0].lower(), d[1].lower(), d[2].lower()))
+
+
 # ================================================================ INICIO
 pagina("index.html", "noon Clinic · Cirugía plástica y medicina estética",
        "Clínica de cirugía plástica y medicina estética. Rostro, senos, contorno corporal, inyectables, piel y tecnologías, con médicos especializados.",
@@ -868,6 +902,11 @@ for k, n, d, f in CATEGORIAS_CX:
     bloques_cx += '<section class="sec cat-bloque" id="%s"><div class="sec-in"><header class="sec-cab"><p class="ceja rev">Cirugía plástica</p><h2 class="rev">%s</h2><p class="sub rev">%s</p></header><div class="sec-cuerpo">%s</div></div></section>' % (k, n, d, catalogo(lista, "cx"))
 pagina("cirugia-plastica.html", "Cirugía plástica", "Cirugía plástica en noon Clinic: rostro, senos, contorno corporal y procedimientos combinados.",
        hero("seda-burdeos", "Cirugía plástica", "Cirugía plástica<br>en <em>Medellín</em>.", "Con criterio: cada cirugía empieza entendiendo qué quieres lograr y qué quieres preservar.", "alto")
+       + en_corto("Cirugía plástica, <em>en corto</em>.",
+                  "En noon Clinic, en Medellín, las cirugías plásticas las valora y las opera el Dr. Fernando Ruiz, cirujano plástico: %d cirugías de rostro, "
+                  "senos, contorno corporal, combinadas e íntima. La valoración es presencial en la %s, y la cirugía se hace en salas de cirugía "
+                  "habilitadas (%s), nunca en un consultorio. El precio depende de tu caso: lo recibes por escrito, con tu plan, después de la valoración." % (
+                      len(CIRUGIAS_NOON), SEDE_CORTA, SEDE_QX))
        + filtro_hub(CATEGORIAS_CX, "Busca una cirugía: nariz, abdomen, senos…")
        + cinta([c["nombre"] for c in CIRUGIAS_NOON], "suave")
        + bloques_cx
@@ -885,6 +924,7 @@ for c in CIRUGIAS_NOON:
            hero(f, "Cirugía plástica · " + cat_n, c.get("h1") or c["nombre"] + " en <em>Medellín</em>", c["corto"], "alto", accion_hero(c, True, "Dr. Fernando Ruiz", msj))
            + datos_barra([("Duración", d[0]), ("Anestesia", d[1]), ("Incapacidad aprox.", d[2]), ("Resultado final", d[3])])
            + subnav([("que-es", "Qué es"), ("para-ti", "Para ti"), ("recuperacion", "Recuperación")] + ([("todo", "Antes de decidir")] if c.get("todo") else []) + [("precio", "Precio"), ("especialista", "Especialista"), ("preguntas", "Preguntas")])
+           + corto_cx(c)
            + frase("El procedimiento", c["que_es"][0], c["que_es"][1] if len(c["que_es"]) > 1 else "", "media", sid="que-es")
            + seccion("Es para ti si", "Lo que buscas", lineas([(x,) for x in c["ideal"]]) + '<p class="pista rev">La indicación final la da tu cirujano en la valoración.</p>' + ver_tambien(c), sid="para-ti")
            + seccion("Recuperación", "Paso a paso", linea_tiempo(c["recuperacion"]) + '<p class="pista rev">Tiempos de guía. Tu cirujano te da los exactos.</p>', sid="recuperacion")
@@ -912,6 +952,10 @@ for k, n, d, f in CATEGORIAS_ME:
     bloques_me += '<section class="sec cat-bloque" id="%s"><div class="sec-in"><header class="sec-cab"><p class="ceja rev">Medicina estética</p><h2 class="rev">%s</h2><p class="sub rev">%s</p></header><div class="sec-cuerpo">%s</div></div></section>' % (k, n, d, cat_html)
 pagina("medicina-estetica.html", "Medicina estética", "Medicina estética en noon Clinic: toxina botulínica, ácido hialurónico, bioestimuladores, piel, láser, HIFU y bienestar.",
        hero("seda-champan", "Medicina estética", "Medicina estética<br>en <em>Medellín</em>.", "Realzar lo tuyo, sin cambiar quién eres: tratamientos médicos no quirúrgicos.", "alto")
+       + en_corto("Medicina estética, <em>en corto</em>.",
+                  "En noon Clinic, en Medellín, los tratamientos de medicina estética los valora y los hace la Dra. Valeria Enciso, médica estética: %d tratamientos "
+                  "sin cirugía (inyectables, piel, tecnologías y bienestar), además de criolipólisis. Atiende en la %s. Cada tratamiento empieza con "
+                  "una valoración para definir qué necesita tu piel y qué no; si un tratamiento no tiene sentido para ti, te lo decimos." % (len(TRATAMIENTOS), SEDE_CORTA))
        + filtro_hub(CATEGORIAS_ME, "Busca un tratamiento: botox, manchas, láser…")
        + cinta([t["nombre"] for t in TRATAMIENTOS], "suave")
        + bloques_me
@@ -929,6 +973,7 @@ for t in TRATAMIENTOS:
            hero(f, "Medicina estética · " + cat_n, t.get("h1") or t["nombre"] + " en <em>Medellín</em>", t["corto"], "medio", accion_hero(t, False, "Dra. Valeria Enciso", msj))
            + datos_barra([("Sesiones", d[0]), ("Duración", d[1]), ("Recuperación", d[2]), ("Resultado", d[3])])
            + subnav([("que-es", "Qué es"), ("para-ti", "Indicado para")] + ([("test", "¿Soy candidata?")] if t["slug"] in TESTS_CANDIDATA else []) + [("especialista", "Especialista"), ("preguntas", "Preguntas")])
+           + corto_me(t)
            + frase("El tratamiento", t["que_es"][0], t["que_es"][1] if len(t["que_es"]) > 1 else "", "media", sid="que-es")
            + seccion("Indicado para", "Lo que buscas", lineas([(x,) for x in t["ideal"]]) + '<p class="pista rev">La indicación final la da tu médica en la valoración.</p>' + ver_tambien(t), sid="para-ti")
            + test_candidata(t["slug"], G.minus(t["nombre"]))
@@ -1005,7 +1050,7 @@ pagina("about-noon-clinic.html", "Plastic surgery clinic in Medellín, Colombia"
            ('<a href="guides.html">All guides</a>', "")]), "marfil")
        + cierre("Talk to <em>us</em>", "Message us on WhatsApp at " + TEL_VISIBLE + " and we will plan your consultation, procedure and follow-up dates with you.",
                 '<a class="boton lleno" href="%s" target="_blank" rel="noopener">WhatsApp %s</a>' % (wa(), TEL_VISIBLE), fondo="seda-oscura", nota=NOTA_WA_EN),
-       lang="en", foto="seda-noche", og_tipo="website",
+       lang="en", foto="seda-noche", og_tipo="website", alterna="que-es-noon-clinic.html",
        esquema=[{"@context": "https://schema.org", "@type": "AboutPage", "url": DOMINIO + "/about-noon-clinic", "inLanguage": "en-US",
                  "about": {"@id": DOMINIO + "/#clinica"}, "mainEntity": {"@id": DOMINIO + "/#clinica"}}],
        etiquetas={"seccion": "internacional", "tipo": "about"})
@@ -1020,26 +1065,62 @@ FICHAS_ESPECIALISTAS = [(x, n, "Con %s. %s" % ("el Dr. Fernando Ruiz" if x in CX
     ("lipotransferencia-glutea", "Lipotransferencia glútea en Medellín"), ("mentoplastia", "Mentoplastia en Medellín"),
     ("rinoplastia-y-mentoplastia", "Mentoplastia y rinoplastia en la misma cirugía"), ("otoplastia", "Otoplastia en Medellín"),
     ("braquioplastia", "Braquioplastia en Medellín"), ("nutricion", "Nutrición personalizada en Medellín")]]
+# Noche IA 29-nov-2026: lo que hace cada especialista, con frases que ya están publicadas en las fichas, en /seguridad y en
+# /por-que-noon (sin formación, registros ni años de experiencia: eso espera la confirmación de Laura).
+DETALLE_ESP = {
+    "fernando-ruiz": ["Valora y opera las %d cirugías plásticas de noon Clinic: rostro, senos, contorno corporal, combinadas e íntima." % len(CIRUGIAS_NOON),
+                      "Te valora y te opera el mismo especialista, que te acompaña desde la primera consulta hasta el alta.",
+                      "Opera solo en salas de cirugía habilitadas (%s), nunca en un consultorio, y con exámenes previos obligatorios." % SEDE_QX],
+    "valeria-enciso": ["Valora y hace los %d tratamientos de medicina estética de noon Clinic: inyectables, piel, tecnologías y bienestar, y criolipólisis." % len(TRATAMIENTOS),
+                       "Cada tratamiento empieza con una valoración para definir qué necesita tu piel y qué no.",
+                       "Tratamientos médicos no quirúrgicos: resultados naturales, con criterio clínico."],
+}
+FAQ_ESP = [
+    ("¿Quién es el cirujano plástico de noon Clinic?",
+     "El Dr. Fernando Ruiz, cirujano plástico de noon Clinic en Medellín. Valora y opera las cirugías plásticas de la clínica (rostro, senos, contorno corporal, "
+     "combinadas e íntima). Es el mismo especialista desde la primera consulta hasta el alta, y opera solo en salas de cirugía habilitadas (%s), nunca en un consultorio." % SEDE_QX),
+    ("¿Quién hace los tratamientos de medicina estética?",
+     "La Dra. Valeria Enciso, médica estética de noon Clinic. Valora y hace los tratamientos sin cirugía: toxina botulínica, ácido hialurónico, bioestimuladores, "
+     "hilos, piel, láser, HIFU, radiofrecuencia, bienestar y criolipólisis. Cada tratamiento empieza con una valoración para definir qué necesita tu piel y qué no."),
+    ("¿Dónde atienden los especialistas de noon Clinic?",
+     "En la Torre Médica El Tesoro 2, consultorio 1860, Cra. 25A #1A Sur-45, El Poblado, Medellín, de lunes a sábado de 8 a. m. a 5 p. m. "
+     "Las valoraciones son presenciales; las cirugías se hacen en salas de cirugía habilitadas (%s). Por WhatsApp resolvemos dudas y agendamos." % SEDE_QX),
+    ("¿Puedo escoger con qué especialista me valoro?",
+     "La valoración es con el especialista del área: el Dr. Fernando Ruiz si lo que buscas es una cirugía, y la Dra. Valeria Enciso si es un tratamiento de medicina "
+     "estética. Si no sabes cuál te conviene, escríbenos por WhatsApp con lo que quieres mejorar y te orientamos para agendar con quien corresponde."),
+]
 fichas = ""
 for i, e in enumerate(ESPECIALISTAS):
     area = ("cirugia-plastica.html", "Ver cirugías") if e["area"] == "cirugia" else ("medicina-estetica.html", "Ver tratamientos")
     fichas += '''<section class="esp-ficha%s" id="%s"><figure class="rev">%s</figure><div class="texto rev">
   <p class="ceja">%s</p><h2>%s</h2><p class="sub">%s</p>%s
   <div class="botones izq"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Agendar con %s</a><a class="boton" href="%s">%s</a></div>
-</div></section>''' % (" inv" if i % 2 else "", e["slug"], foto_esp(e), e["rol"], e["nombre"], e["bio"], lineas([(x,) for x in e["detalle"]]) if e["detalle"] else "",
+</div></section>''' % (" inv" if i % 2 else "", e["slug"], foto_esp(e), e["rol"], e["nombre"], e["bio"], lineas([(x,) for x in (e["detalle"] or DETALLE_ESP.get(e["slug"], []))]) if (e["detalle"] or DETALLE_ESP.get(e["slug"])) else "",
                        wa("Hola, quiero agendar una valoración con %s en noon Clinic." % e["nombre"]), e["nombre"].split()[0] + " " + e["nombre"].split()[-1], area[0], area[1])
 pagina("especialistas.html", "Especialistas", "Conoce a los especialistas de noon Clinic: Dr. Fernando Ruiz, cirujano plástico, y Dra. Valeria Enciso, médica estética.",
        hero("seda-noche", "Especialistas", "Médicos especializados.<br>Decisiones <em>personales</em>.", "Te escuchamos antes de proponer, te explicamos sin dramatizar y decidimos contigo.")
+       + en_corto("Quién te atiende, <em>en corto</em>.",
+                  "En noon Clinic, en Medellín, te atienden dos especialistas: el Dr. Fernando Ruiz, cirujano plástico, que valora y opera las cirugías plásticas, "
+                  "y la Dra. Valeria Enciso, médica estética, que valora y hace los tratamientos de medicina estética sin cirugía. Atienden en la Torre Médica "
+                  "El Tesoro 2, consultorio 1860, El Poblado, y las cirugías se hacen en salas de cirugía habilitadas (%s). <a href=\"que-es-noon-clinic.html\">Qué es noon Clinic</a>" % SEDE_QX)
        + fichas
        + seccion("Lo que más nos consultan", "Cirugías y tratamientos en <em>Medellín</em>", lineas(
            [('<a href="%s.html">%s</a>' % (x, n), d) for x, n, d in FICHAS_ESPECIALISTAS]) + '<a class="enlace rev" href="cirugia-plastica.html">Todas las cirugías</a>', "marfil", sid="procedimientos")
        + seccion("Cómo trabajamos", "Nuestros principios", lineas([("Escuchar antes de proponer",), ("Explicar sin dramatizar",), ("Decidir junto a la persona",), ("Cuidar también el seguimiento",)], numerar=True))
+       + seccion("Preguntas", "Sobre los especialistas", faq([("", q, r, []) for q, r in FAQ_ESP]) + ACTUALIZADO, "marfil", sid="preguntas")
        + cierre(),
        # Solo lo que ya se ve en la página (nombre, rol, foto): sin registros ni formación hasta que Laura los confirme.
        esquema=[{"@context": "https://schema.org", "@type": "Person", "@id": DOMINIO + "/especialistas#" + e["slug"], "name": e["nombre"], "jobTitle": e["rol"],
                  "url": DOMINIO + "/especialistas#" + e["slug"], "worksFor": {"@id": DOMINIO + "/#clinica"},
+                 "description": " ".join(DETALLE_ESP.get(e["slug"], [])[:1]),
+                 "workLocation": {"@type": "Place", "name": "noon Clinic · Torre Médica El Tesoro 2, consultorio 1860", "address": CLINICA_LD["address"]},
+                 "knowsAbout": [x["nombre"] for x in (CIRUGIAS_NOON if e["area"] == "cirugia" else TRATAMIENTOS)],
                  **({"image": DOMINIO + "/" + "assets/equipo/%s.jpg" % e["slug"]} if os.path.exists(os.path.join(AQUI, "assets", "equipo", e["slug"] + ".jpg")) else {})}
-                for e in ESPECIALISTAS], og_tipo="website")
+                for e in ESPECIALISTAS]
+              + [{"@context": "https://schema.org", "@type": "WebPage", "url": DOMINIO + "/especialistas", "inLanguage": "es-CO", "about": {"@id": DOMINIO + "/#clinica"},
+                  "dateModified": "__FECHA__"},
+                 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in FAQ_ESP]}], og_tipo="website")
 
 # ================================================================ SEGURIDAD
 ALERTAS = [
@@ -1097,6 +1178,10 @@ VERIFICA = {"rethus": "https://web.sispro.gov.co/THS/Cliente/ConsultasPublicas/C
 pagina("por-que-noon.html", "Por qué elegir noon Clinic en Medellín",
        "Por qué pacientes de Medellín y del exterior eligen noon Clinic: mismo especialista hasta el alta, salas de cirugía habilitadas y plan por escrito.",
        hero("foto-consulta", "Por qué noon", "Lo que <em>sí</em> puedes comprobar.", "No te pedimos que nos creas. Estas son las reglas con las que trabajamos, y cómo verificar a cualquier clínica antes de decidir.")
+       + en_corto("Por qué noon, <em>en corto</em>.",
+                  "noon Clinic es una clínica de cirugía plástica y medicina estética en la %s. Trabaja con reglas que puedes comprobar: el mismo "
+                  "especialista de la valoración al alta, cirugías solo en salas de cirugía habilitadas (%s), valoración presencial siempre, exámenes previos "
+                  "obligatorios y tu plan y presupuesto por escrito. <a href=\"que-es-noon-clinic.html\">Qué es noon Clinic</a>" % (SEDE_CORTA, SEDE_QX))
        + seccion("Cómo trabajamos", "Diez razones, <em>sin adjetivos</em>.", lineas(RAZONES_ES, numerar=True))
        + seccion("Antes de decidir", "Verifica a cualquier clínica.", '<p class="sub rev">Es tu derecho comprobar que tu cirujano está inscrito como especialista y que la sede donde te operan está habilitada. Se consulta en los registros oficiales del Ministerio de Salud:</p>'
                  + lineas([('<a class="ext" href="%s" target="_blank" rel="noopener">ReTHUS ↗</a>' % VERIFICA["rethus"], "Registro de médicos y especialistas."),
@@ -1120,6 +1205,82 @@ pagina("why-noon-clinic.html", "Why choose noon Clinic in Medellín",
        esquema=[{"@context": "https://schema.org", "@type": "AboutPage", "url": DOMINIO + "/why-noon-clinic", "inLanguage": "en-US",
                  "about": {"@id": DOMINIO + "/#clinica"}, "mainEntity": {"@id": DOMINIO + "/#clinica"}}],
        etiquetas={"seccion": "internacional", "tipo": "about"})
+
+# ================================================================ QUÉ ES NOON CLINIC (español) · noche IA 29-nov-2026
+# La IA no sabía qué es "noon Clinic" (la confundía con la Clínica Medellín) y en español no había una página que lo dijera de una vez:
+# qué es, dónde queda, horario, quién atiende, dónde se opera, cómo empieza todo. Solo datos ya publicados en la web (pie, /seguridad,
+# /por-que-noon, /especialistas, fichas). Par en inglés: /about-noon-clinic.
+MAPA = "https://www.google.com/maps/search/?api=1&amp;query=Torre+Medica+El+Tesoro+2+Cra+25A+1A+Sur+45+Medellin"
+DATOS_ES = [
+    ("Qué es", "Una clínica de cirugía plástica y medicina estética en Medellín, Colombia."),
+    ("Dónde queda", '<a href="%s" target="_blank" rel="noopener">Torre Médica El Tesoro 2, consultorio 1860, Cra. 25A #1A Sur-45, El Poblado, Medellín</a>.' % MAPA),
+    ("Horario", "Lunes a sábado, de 8 a. m. a 5 p. m."),
+    ("Quién atiende", 'El <a href="especialistas.html#fernando-ruiz">Dr. Fernando Ruiz</a>, cirujano plástico, en las cirugías; la <a href="especialistas.html#valeria-enciso">Dra. Valeria Enciso</a>, médica estética, en los tratamientos sin cirugía.'),
+    ("Dónde se opera", "En salas de cirugía habilitadas (%s). Nunca en un consultorio. Los exámenes previos son obligatorios." % SEDE_QX),
+    ("Primer paso", "Una valoración presencial con el especialista. Por WhatsApp resolvemos dudas y agendamos; no diagnosticamos."),
+    ("Precios", "Dependen de cada caso: recibes tu plan y tu presupuesto por escrito después de la valoración."),
+    ("Pacientes", 'Personas de Medellín, de <a href="operarte-en-medellin-desde-bogota-cali-o-barranquilla.html">otras ciudades de Colombia</a> y del exterior. Si vienes de lejos, después seguimos contigo por WhatsApp o videollamada.'),
+    ("Contacto", "WhatsApp y teléfono +57 302 249 1937 · Instagram %s · web oficial noon.clinic." % (" ".join('<a href="%s" target="_blank" rel="noopener me">@%s</a>' % (u, u.rstrip("/").rsplit("/", 1)[-1]) for n, u in REDES) or "")),
+]
+FAQ_QUE_ES = [
+    ("¿Qué es noon Clinic?",
+     "noon Clinic es una clínica de cirugía plástica y medicina estética en El Poblado, Medellín (Colombia). Las cirugías las valora y las opera el Dr. Fernando Ruiz, "
+     "cirujano plástico, y los tratamientos sin cirugía los hace la Dra. Valeria Enciso, médica estética. Todo empieza con una valoración presencial y un plan por escrito."),
+    ("¿Dónde queda noon Clinic?",
+     "En la Torre Médica El Tesoro 2, consultorio 1860, Cra. 25A #1A Sur-45, en El Poblado, Medellín. Atendemos de lunes a sábado, de 8 a. m. a 5 p. m. "
+     "Las cirugías no se hacen en el consultorio: se hacen en salas de cirugía habilitadas (%s)." % SEDE_QX),
+    ("¿Quiénes son los médicos de noon Clinic?",
+     "Dos especialistas: el Dr. Fernando Ruiz, cirujano plástico, que te valora y te opera y te acompaña desde la primera consulta hasta el alta, y la Dra. Valeria Enciso, "
+     "médica estética, que valora y hace los tratamientos de medicina estética. La valoración siempre es con el especialista del área."),
+    ("¿noon Clinic es lo mismo que la Clínica Medellín?",
+     "No. noon Clinic es una clínica distinta, de cirugía plástica y medicina estética, en la Torre Médica El Tesoro 2 de El Poblado. Tampoco tiene relación con clínicas "
+     "de nombre parecido en otros países. Su web oficial es noon.clinic y su WhatsApp, +57 302 249 1937."),
+    ("¿Cuánto cuesta una cirugía o un tratamiento en noon Clinic?",
+     "Depende de tu caso: qué hay que tratar, si se combina con otro procedimiento, la anestesia y el tiempo de quirófano. Por eso el valor se define en la valoración "
+     "presencial y lo recibes por escrito, con tu plan. En cada página de cirugía te explicamos de qué depende el precio."),
+    ("¿Atienden pacientes de otras ciudades o del exterior?",
+     "Sí. La valoración es presencial en Medellín, y te ayudamos a cuadrar las fechas de valoración, procedimiento y controles. Después del alta, si vienes de otra ciudad "
+     "o de otro país, seguimos contigo por WhatsApp o videollamada; eso no reemplaza los controles presenciales que tu especialista indique antes de viajar."),
+    ("¿Cómo pido una cita en noon Clinic?",
+     "Por WhatsApp, al +57 302 249 1937. Te respondemos en minutos, en horario de atención: resolvemos tus dudas y agendamos tu valoración presencial con el especialista "
+     "que corresponde. Por WhatsApp no diagnosticamos; eso se hace en la valoración, donde te dicen si el procedimiento es para ti."),
+]
+
+
+def lista_servicios(cats, items, extra=""):
+    filas = []
+    for k, n, d, f in cats:
+        enl = " · ".join('<a href="%s.html">%s</a>' % (x["slug"], x["nombre"]) for x in items if x["cat"] == k)
+        filas.append((n, enl + (extra if k == "tecnologias" else "")))
+    return lineas(filas)
+
+
+pagina("que-es-noon-clinic.html", "Qué es noon Clinic y dónde queda en Medellín",
+       "noon Clinic es una clínica de cirugía plástica y medicina estética en El Poblado, Medellín: dónde queda, horario, quién atiende y cómo es la primera cita.",
+       hero("seda-noche", "Qué es noon Clinic", "¿Qué es <em>noon Clinic</em>?",
+            "Una clínica de cirugía plástica y medicina estética en El Poblado, Medellín. Todo lo esencial, en una sola página.", "medio")
+       + en_corto("noon Clinic, <em>en corto</em>.",
+                  "noon Clinic es una clínica de cirugía plástica y medicina estética en la Torre Médica El Tesoro 2, consultorio 1860, El Poblado, Medellín (Colombia). "
+                  "Las cirugías las valora y las opera el Dr. Fernando Ruiz, cirujano plástico, siempre en salas de cirugía habilitadas (%s); los tratamientos sin cirugía "
+                  "los hace la Dra. Valeria Enciso, médica estética. Atiende de lunes a sábado, de 8 a. m. a 5 p. m., y todo empieza con una valoración presencial." % SEDE_QX)
+       + seccion("Los datos", "noon Clinic, <em>de un vistazo</em>.", lineas(DATOS_ES), "marfil", sid="datos")
+       + seccion("Para no confundirse", "No es la <em>Clínica Medellín</em>.",
+                 '<p class="sub rev">noon Clinic es una clínica distinta de la Clínica Medellín y de cualquier clínica de nombre parecido en otro país. '
+                 'Se escribe así, con “noon” en minúscula. Su web oficial es noon.clinic, su WhatsApp es el +57 302 249 1937 y su Instagram, @noonclinic_.</p>', sid="aclaracion")
+       + seccion("Cirugía plástica", "Con el Dr. <em>Fernando Ruiz</em>.", lista_servicios(CATEGORIAS_CX, CIRUGIAS_NOON) + '<a class="enlace rev" href="cirugia-plastica.html">Cirugía plástica en noon Clinic</a>', "marfil", sid="cirugias")
+       + seccion("Medicina estética", "Con la Dra. <em>Valeria Enciso</em>.", lista_servicios(CATEGORIAS_ME, TRATAMIENTOS, ' · <a href="criolipolisis.html">Criolipólisis</a>') + '<a class="enlace rev" href="medicina-estetica.html">Medicina estética en noon Clinic</a>', sid="tratamientos")
+       + seccion("Cómo trabajamos", "Reglas que puedes <em>comprobar</em>.", lineas(RAZONES_ES[:5], numerar=True) + '<a class="enlace rev" href="por-que-noon.html">Las diez razones, completas</a>', "marfil")
+       + seccion("Preguntas", "Sobre noon Clinic", faq([("", q, r, []) for q, r in FAQ_QUE_ES]) + ACTUALIZADO, sid="preguntas")
+       + cierre(),
+       alterna="about-noon-clinic.html", foto="seda-noche", og_tipo="website",
+       esquema=[{"@context": "https://schema.org", "@type": "AboutPage", "url": DOMINIO + "/que-es-noon-clinic", "name": "Qué es noon Clinic", "inLanguage": "es-CO",
+                 "about": {"@id": DOMINIO + "/#clinica"}, "mainEntity": {"@id": DOMINIO + "/#clinica"}, "dateModified": "__FECHA__",
+                 "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+                     {"@type": "ListItem", "position": 1, "name": "noon Clinic", "item": DOMINIO + "/"},
+                     {"@type": "ListItem", "position": 2, "name": "Qué es noon Clinic", "item": DOMINIO + "/que-es-noon-clinic"}]}},
+                {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in FAQ_QUE_ES]}],
+       etiquetas={"tipo": "entidad"})
 
 # ================================================================ TU PROCESO
 PROCESO_N = [
@@ -1238,6 +1399,7 @@ pagina("terminos-y-condiciones.html", "Términos y condiciones", "Condiciones de
 import sys
 PARES_EN = FE.generar(sys.modules[__name__]) if FE.FICHAS_EN else {}
 PARES_EN["por-que-noon.html"] = "why-noon-clinic.html"
+PARES_EN["que-es-noon-clinic.html"] = "about-noon-clinic.html"
 print("Fichas en inglés: %d." % len(PARES_EN))
 
 # ================================================================ LANDING DE VENTA: CRIOLIPÓLISIS (antes de las guías, para que entre al sitemap)
