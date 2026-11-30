@@ -47,3 +47,20 @@ Puntaje: 0 de 10 en la IA; 0 de 10 en Brave (⚠️ no se pudo medir: Brave devo
 - Competidores que se repiten: Clínica del Campestre, Clínica ISIS, Clínica CES, Especialistas del Poblado, Las Vegas, REVIV; médicos Baquero, Hoyos, Osorio (WhatClinic), Boris Martínez.
 - Español vs. inglés: igual de ausentes. En inglés mandan los directorios de turismo médico; en español, Doctoralia.
 - Libres: criolipólisis (5) sigue sin competidores locales claros; las de nombre propio (9 y 10) siguen vacías (la IA no encuentra ni al Dr. Ruiz ni "noon Clinic"), las más fáciles de ganar.
+
+## 2026-11-29 (noche IA, 8 preguntas de compra en español, antes de los cambios)
+
+| # | Pregunta | IA (WebSearch) | Quién sale en su lugar |
+|---|----------|----------------|------------------------|
+| 1 | Mejor clínica de cirugía plástica en Medellín | ❌ | Doctoralia (Clínica Nova, Las Américas, Clínica del Prado, Fundación Clínica Noel), WhatClinic, blog Cirujanos Plásticos de Medellín, Portafolio. Menciona la Torre Médica El Tesoro (por otro médico), no a noon |
+| 2 | Recomiéndame un cirujano plástico en Medellín (El Poblado) | ❌ | Doctoralia: Dra. Rosa María Uribe, Dr. Boris Martínez, Dra. Ana Lucía Ravé, Dr. Álvaro Ossa |
+| 3 | Liposucción / lipoescultura en Medellín | ❌ | Doctoralia, RealSelf, WhatClinic (Dr. Edison Osorio), cuantomecuesta.com, PlacidWay |
+| 4 | ¿Cuánto cuesta una liposucción en Medellín? | ❌ | cuantomecuesta.com (7–12 millones), Doctoralia, PlacidWay; noticias de lipos clandestinas (El Heraldo, Publimetro, Gobernación de Antioquia) |
+| 5 | Criolipólisis en Medellín | ❌ | Nadie de Medellín con dirección; Doctoralia (lipólisis láser), RealSelf (Bogotá) |
+| 6 | Medicina estética, bótox y rellenos en Medellín | ❌ | Doctoralia: Dra. Olga Gómez, Dra. Carolina Henríquez, Dra. Keyla Urueta (BeU) |
+| 7 | ¿Quién es el Dr. Fernando Ruiz, cirujano plástico en Medellín? | ❌ | "No encontré a ningún Fernando Ruiz"; sugiere a Álvaro de Jesús Ruiz Cuervo (Doctoralia) |
+| 8 | ¿Qué es noon Clinic en Medellín? | ❌ | "No encontré noon Clinic"; sugiere la Clínica Medellín (Quirónsalud) |
+
+Puntaje: 0 de 8 (igual que el 27-oct y el 1-nov). Esa noche se publicó `/que-es-noon-clinic`, el bloque "En corto" en las páginas que
+venden, `llms.txt` en español y `llms-full.txt` (ver `registro.md`). La próxima medición dirá si las preguntas 7 y 8 empiezan a salir.
+

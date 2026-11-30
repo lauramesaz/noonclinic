@@ -3,7 +3,7 @@
 Estados: `pendiente` · `en curso` · `publicado` · `en pausa (motivo)`.
 Secciones A–E: público EE. UU., siempre ES + EN. Secciones F en adelante: ver la columna Público
 (`colombia` = solo español; `eeuu` = ES + EN). Prioridad: la **lista de turnos** del final y después
-la **lista de turnos 2** (sección J).
+la **lista de turnos 2** (sección J). **Desde el 29-nov-2026 va PRIMERO la lista de turnos 3 (sección K).**
 **Desde el 7-nov-2026 solo se escriben temas `colombia`** (`INSTRUCCIONES.md` §0). Las secciones A–E
 ya están publicadas y se quedan como están.
 
@@ -164,12 +164,28 @@ Descartados el 7-nov (no entran, para no repetir la idea):
 - "Nutrición personalizada: qué incluye la consulta" y "mastopexia sin implantes: para quién sirve":
   competían con la ficha de nutrición y con la de mastopexia sin implantes.
 
+## K. Preguntas de compra que la IA no le responde a noon (29-nov-2026, noche IA; solo español, Colombia)
+Salen de la línea base de IA del 29-nov (`~/seo-noche-2026-11-29/noon.md` y `registro-ia-mensual.md`): en 0 de 8 preguntas de compra
+la IA nombra a noon. Cuando responde "mejor clínica/cirujano en Medellín", "bótox y rellenos en Medellín" o "cuánto cuesta una lipo",
+la IA termina siempre con los mismos consejos (valoración presencial, verificar al médico, verificar que el lugar esté habilitado) y
+cita a Doctoralia. Estas guías responden ESOS consejos con el nombre de noon y enlazan a la página que vende. `dueno.py` corrido el
+29-nov con cada keyword: "Libre". Sin precios de noon. Title de 46 caracteres o menos.
+
+| # | Keyword ES | Title sugerido | Página dueña (enlazar) | Ángulo | Pregunta de la línea base de donde sale | Público | Estado |
+|---|---|---|---|---|---|---|---|
+| K1 | qué preguntarle al cirujano plástico en la valoración | Qué preguntar en tu valoración de cirugía | valoracion (y tu-proceso, como-elegir-cirujano-plastico-en-medellin) | Lista de preguntas para llevar a la primera consulta (técnica, quirófano, anestesia, riesgos, controles, qué incluye el presupuesto); qué debe entregarte el cirujano por escrito. No repetir C2 (cómo elegir cirujano): aquí es la consulta, no la elección | "Mejor clínica de cirugía plástica en Medellín" y "Recomiéndame un cirujano plástico en El Poblado": la IA termina con "agenda una consulta antes de decidir" | colombia | pendiente |
+| K2 | médico estético o dermatólogo para bótox y rellenos | Bótox y rellenos: ¿médico estético o dermatólogo? | toxina-botulinica y acido-hialuronico | Qué hace cada profesional, qué preguntar antes de inyectarte (producto con registro INVIMA, quién aplica, controles); por qué siempre un médico. Solo con datos de las fichas y de `hechos.md` | "Medicina estética, bótox y rellenos en Medellín": la IA solo cita Doctoralia y aconseja "confirma que lo haga un médico y pregunta por el registro sanitario" | colombia | pendiente |
+| K3 | cómo saber si un quirófano está habilitado en Colombia (REPS) | Cómo saber si un quirófano está habilitado | seguridad (y por-que-noon) | Paso a paso para consultar una sede en el REPS del Ministerio de Salud y qué mirar (servicio de cirugía habilitado, sede); señales de un lugar no habilitado. OJO: C2 (`como-elegir-cirujano-plastico-en-medellin`) ya nombra el REPS: si al escribir resulta que C2 lo cubre, se MEJORA C2 en vez de escribir esta | "¿Cuánto cuesta una liposucción en Medellín?" y "Liposucción en Medellín": la IA advierte de cirugías en sitios no habilitados (Gobernación de Antioquia, Publimetro) y dice "verifica la habilitación" sin decir cómo | colombia | pendiente |
+
 ## Lista de turnos (después de E3, en este orden)
 F1 · H1 · G1 · F2 · I1 · H2 · G2 · F3 · H3 · G4 · F4 · G3 · H4 · G7 · I2 · F5 · I3 · H6 · G5 · H5 · F6 · G6
 
 ## Lista de turnos 2 (desde el 7-nov-2026, después de la anterior)
 J1 · J4 · J2 · J7 · J5 · J3 · J10 · J8 · J6 · J9
 (13-nov-2026: J1, J2, J6, J7 y J9 en pausa por la orden de arriba; el turno real es J4 · J5 · J3 · J10 · J8.)
+
+## Lista de turnos 3 (desde el 29-nov-2026, va ANTES del turno real de la lista 2)
+K1 · K2 · K3 · después sigue J4 · J5 · J3 · J10 · J8
 
 Cuando queden menos de 5 `pendiente`, el Redactor agrega **10 temas de Colombia** (nada de EE. UU.)
 sacados de búsquedas reales: `search-console.md` y `python3 _agencia-seo/gsc.py sc-domain:noon.clinic
