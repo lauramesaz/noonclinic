@@ -94,6 +94,58 @@ prensa) y con que las fichas en español empiecen a traer visitas.
 3. "mentoplastia y rinoplastia": que siga pasando a /rinoplastia-y-mentoplastia, y "mentoplastia en medellín" a /mentoplastia.
 4. Seguimiento de las 10 fichas: posición frente a la fila del 11-oct a 7-nov.
 
+## Foto del 30-nov-2026 (últimos 28 días: 1-nov al 28-nov)
+
+**Total:** 15 clics · 1.097 impresiones · CTR 1,4 % · posición media 51,2.
+De los 15 clics, 4 son de la búsqueda "noon clinic" (9 impr.), 8 llegan sin búsqueda visible y 3 por búsquedas sin la marca.
+
+**Sin la marca (búsquedas que no dicen "noon"):** 3 clics · 746 impresiones en 187 búsquedas distintas ·
+posición media 54,1. Por país: España 2/116 · Colombia 1/402 · Estados Unidos 0/89 · México 0/81 · Chile 0/14.
+**Búsquedas sin la marca en primera página** (posición media 10 o mejor, 3 o más impresiones): **3** ("liposuccion medellin" 10,0,
+"acido hialuronico labios precio colombia" 7,8, "melasma dermico" 5,7).
+
+**Países (clics / impresiones, todo):** Colombia 12/623 · España 2/154 · EE. UU. 1/120 · México 0/93 · Chile 0/15 ·
+Panamá 0/14 · Brasil 0/7 · Venezuela 0/7 · Argentina 0/5 · Reino Unido 0/4.
+
+**Búsquedas sin la marca (top 10, impresiones · posición):** melasma 70 · 30 (2 clics) · mentoplastia medellin 5 · 69 (1 clic) ·
+blefaroplastia precio medellín 24 · 86 · mentoplastia y rinoplastia 23 · 78 · cirugia de parpados en medellin 19 · 83 ·
+blefaroplastia en medellin 18 · 83 · cirugia de parpados caidos medellin 17 · 84 · melasma que es 17 · 24 ·
+bichectomia medellin 15 · 24 · hilos tensores senos 14 · 54.
+
+**Páginas (top 10, clics / impresiones):** / 9/39 · /melasma-por-que-aparece-y-como-se-trata 2/170 · /especialistas 2/12 ·
+/mentoplastia 1/11 · /hifu 1/9 · /blefaroplastia 0/96 · /hilos-tensores-que-esperar-y-cuanto-dura-el-efecto 0/87 ·
+/manejo-medico-del-peso 0/67 · /nutricion 0/43 · /mastopexia 0/40.
+
+**Búsquedas que compiten** (2 o más páginas de noon, 3 o más impresiones): **14 sin la marca** (antes 19). Las principales:
+- "liposuccion en medellin" (16) y "liposucción medellín" (16): guía para EE. UU. · /liposuccion · /lipotransferencia-glutea-en-medellin (la fusión del 13-nov aún no se nota en Google).
+- "acido hialuronico medellin" (13): /labios-con-acido-hialuronico (pos. 19) · /acido-hialuronico (pos. 97).
+- "aumento de senos medellin" (10): guía para EE. UU. · /mommy-makeover (pos. 10).
+- "mentoplastia en medellín" (9) y "mentoplastia medellin" (8): /mentoplastia · /rinoplastia-y-mentoplastia · /cirugia-plastica.
+- "rhinoplasty medellin" (9): /rhinoplasty-medellin · /how-to-choose-a-plastic-surgeon-in-medellin · /rinoplastia · otra.
+- "mamoplastia medellín" (7) y "mamoplastia medellin" (6): /mamoplastia-de-aumento · /mamoplastia-de-reduccion; más: lipotransferencia (2 búsquedas), bioestimuladores, lipo papada, liposuction columbia.
+
+**Cambió de página entre quincenas** (1 al 14-nov → 15 al 28-nov): "liposucción medellín" pasó de la guía para EE. UU. a /liposuccion (3 de 5): va hacia la dueña elegida;
+"rhinoplasty medellin" pasó de /rhinoplasty-medellin a /how-to-choose-a-plastic-surgeon-in-medellin (2 de 4);
+"acido hialuronico medellin" pasó de /labios-con-acido-hialuronico a /acido-hialuronico (6 de 12).
+
+**Cerca de la primera página** (sin contar las que salen solo por "noon clinic"): /hifu (6,7; "hifu medellin" 7),
+/how-to-choose-a-plastic-surgeon-in-medellin (18,7; "top 5 plastic surgeons in medellin colombia" 11), /mommy-makeover (18,0; "aumento de senos medellin" 10),
+/lipoabdominoplastia-con-transferencia-glutea (11,2), /lipo-360-medellin (10,3; "liposuction columbia" 14). /especialistas, /otra-ciudad y /tu-proceso solo por la marca: no cuentan.
+
+**Seguimiento de las 10 fichas** (posición · impresiones): mentoplastia 52 · 11 · lipotransferencia-glutea 71 · 19 ·
+rinoplastia-y-mentoplastia 75 · 32 · mastopexia-sin-implantes 89 · 13 · braquioplastia 62 · 5 · nutricion 43 · 43 ·
+otoplastia 67 · 8 · liposuccion 77 · 16 · abdominoplastia 82 · 1 · mamoplastia-de-aumento 67 · 34.
+La que más subió: mentoplastia (80 → 52). En el puesto 40 o mejor: 0 de 10 (meta al 7-feb-2027: 4); nutricion está en el 43.
+
+**Indexación:** 192 páginas en el sitemap, **170 en Google**, 22 todavía no (9 "Google no reconoce esta URL",
+13 "Descubierta: actualmente sin indexar"). Faltan sobre todo fichas en inglés para EE. UU. (facelift, hifu, prp, thigh-lift, thread-lift,
+chemical-peel, skin-boosters, breast-lift, guides, why-noon-clinic…) y 3 en español (/que-es-noon-clinic, /cirugia-plastica-en-medellin-desde-atlanta, /que-preguntar-en-tu-valoracion-de-cirugia).
+
+**Lectura:** clics iguales (15, antes 15) pero las apariciones subieron mucho: 1.097 (antes 654). El aumento viene de Colombia (623, antes 317);
+EE. UU. bajó un poco (120, antes 134). Clics sin la marca: 3 (antes 2). Primera página sin la marca: 3 (antes 6). Indexadas 170 (antes 166).
+Mentoplastia subió 28 puestos tras el refuerzo del 13-nov. Competencia entre páginas: 14 (antes 19).
+(Sección "Salen pero casi nadie abre": /how-to-choose-a-plastic-surgeon-in-medellin, puesto 19 con 26 impr. y 0 clics.)
+
 ## Foto del 23-nov-2026 (últimos 28 días: 25-oct al 21-nov)
 
 **Total:** 15 clics · 654 impresiones · CTR 2,3 % · posición media 46,6.
