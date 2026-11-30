@@ -30,5 +30,9 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
   Misma regla que "de verdad": máximo 1 por guía y nunca en title, h1, intro, entrada ni subtítulos ·
   ej.: "once your surgeon knows what you actually need", "the specialty is actually registered to
   them".
+- 2026-11-30 · 1 Redactor (ES) · **Cierre que repite el intro casi palabra por palabra.**
+  `que-preguntar-en-tu-valoracion-de-cirugia`: la entrada decía "no con lo que alcanzaste a recordar
+  en el camino" y el cierre repetía la misma idea con "no con lo que lograste recordar al salir".
+  Revisar que el párrafo final no sea un eco de la entrada; que cierre con algo nuevo y concreto.
 
 ## Resueltas

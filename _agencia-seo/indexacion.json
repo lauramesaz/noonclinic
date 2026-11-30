@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-29",
+ "fecha": "2026-11-30",
  "urls": {
   "https://noon.clinic/": {
    "en_google": true,
@@ -101,7 +101,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-16"
+   "rastreo": "2026-11-29"
   },
   "https://noon.clinic/body-contouring-after-weight-loss-medellin": {
    "en_google": true,
@@ -215,7 +215,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-28"
+   "rastreo": "2026-11-30"
   },
   "https://noon.clinic/cirugia-plastica-en-colombia-desde-boston": {
    "en_google": true,
@@ -387,7 +387,7 @@
   },
   "https://noon.clinic/facelift-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -411,7 +411,7 @@
   },
   "https://noon.clinic/guides": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -429,7 +429,7 @@
   },
   "https://noon.clinic/hifu-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -473,7 +473,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "en",
-   "rastreo": "2026-10-21"
+   "rastreo": "2026-11-29"
   },
   "https://noon.clinic/iv-therapy-medellin": {
    "en_google": true,
@@ -491,7 +491,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-25"
+   "rastreo": "2026-11-29"
   },
   "https://noon.clinic/labios-con-acido-hialuronico": {
    "en_google": true,
@@ -521,7 +521,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-11-29"
   },
   "https://noon.clinic/lifting-facial": {
    "en_google": true,
@@ -725,7 +725,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-14"
+   "rastreo": "2026-11-30"
   },
   "https://noon.clinic/mommy-makeover-en-colombia": {
    "en_google": true,
@@ -758,10 +758,10 @@
    "rastreo": "2026-11-15"
   },
   "https://noon.clinic/nutrition-medellin": {
-   "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "en_google": true,
+   "estado": "Enviada e indexada",
    "grupo": "en",
-   "rastreo": ""
+   "rastreo": "2026-11-29"
   },
   "https://noon.clinic/ojeras-con-acido-hialuronico": {
    "en_google": true,
@@ -837,7 +837,7 @@
   },
   "https://noon.clinic/plastic-surgery-in-colombia-from-boston": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -901,6 +901,12 @@
    "grupo": "en",
    "rastreo": ""
   },
+  "https://noon.clinic/que-es-noon-clinic": {
+   "en_google": false,
+   "estado": "Google no reconoce esta URL",
+   "grupo": "paginas",
+   "rastreo": ""
+  },
   "https://noon.clinic/que-llevar-para-operarme-en-medellin": {
    "en_google": true,
    "estado": "Enviada e indexada",
@@ -915,7 +921,7 @@
   },
   "https://noon.clinic/radiofrequency-skin-tightening-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -945,7 +951,7 @@
   },
   "https://noon.clinic/red-flags-medical-tourism-plastic-surgery": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -965,7 +971,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "en",
-   "rastreo": "2026-11-03"
+   "rastreo": "2026-11-29"
   },
   "https://noon.clinic/rinomodelacion": {
    "en_google": true,
@@ -1011,7 +1017,7 @@
   },
   "https://noon.clinic/skin-boosters-medellin": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
@@ -1125,7 +1131,7 @@
   },
   "https://noon.clinic/when-can-i-fly-after-liposuction": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -1137,7 +1143,7 @@
   },
   "https://noon.clinic/why-noon-clinic": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   }
