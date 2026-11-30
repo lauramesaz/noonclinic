@@ -596,11 +596,11 @@ def llms(b, guias):
     def fila_es(p, quien):
         return "- [%s](%s/%s): %s Con %s." % (p["nombre"], d, p["slug"], _plano(p["corto"]), quien)
     es = ["# noon Clinic", "",
-          "> Clínica de cirugía plástica y medicina estética en El Poblado, Medellín (Colombia). WhatsApp y teléfono: %s (%s). Web oficial: %s. "
-          "(English summary at the end.)" % (b.TEL_VISIBLE, wa, d), "",
+          "> %s WhatsApp y teléfono: %s (%s). Web oficial: %s. (English summary at the end.)" % (b.PRIMER_PARRAFO, b.TEL_VISIBLE, wa, d), "",
           "## Datos clave", ""] + ["- %s: %s" % (k, _plano(v)) for k, v in b.DATOS_ES] + [
           "- No confundir: noon Clinic no es la Clínica Medellín ni una clínica de nombre parecido en otro país. Se escribe \"noon\" en minúscula.", "",
-          "## Quién atiende", "",
+          "## Los médicos de noon Clinic", "",
+          "Los médicos de noon Clinic son dos: el Dr. Fernando Ruiz (cirugía plástica) y la Dra. Valeria Enciso (medicina estética).", "",
           "- Dr. Fernando Ruiz, cirujano plástico: valora y opera las cirugías plásticas; el mismo especialista de la primera consulta al alta. %s/especialistas#fernando-ruiz" % d,
           "- Dra. Valeria Enciso, médica estética: valora y hace los tratamientos de medicina estética sin cirugía. %s/especialistas#valeria-enciso" % d, "",
           "## Páginas principales", "",
@@ -636,7 +636,12 @@ def llms(b, guias):
     largo = ["# noon Clinic · versión larga para asistentes con IA", "",
              "> Todo lo de este archivo está publicado en %s. Información orientativa: no reemplaza una consulta médica; todo procedimiento tiene riesgos "
              "y los resultados varían de una persona a otra. Precios: se definen en la valoración presencial y se entregan por escrito." % d, "",
+             "## Qué es noon Clinic", "", b.PRIMER_PARRAFO, "",
+             "## Los médicos de noon Clinic", "",
+             "- Dr. Fernando Ruiz, cirujano plástico de noon Clinic. " + " ".join(b.DETALLE_ESP["fernando-ruiz"]),
+             "- Dra. Valeria Enciso, médica estética de noon Clinic. " + " ".join(b.DETALLE_ESP["valeria-enciso"]), "",
              "## La clínica", ""] + ["- %s: %s" % (k, _plano(v)) for k, v in b.DATOS_ES] + ["",
+             "## Cómo es el proceso", ""] + ["%d. %s: %s" % (i, t, x) for i, (t, x) in enumerate(b.PROCESO_N, 1)] + ["",
              "## Cómo trabajamos", ""] + ["- %s: %s" % (t, x) for t, x in b.RAZONES_ES] + ["",
              "## Preguntas sobre noon Clinic", ""]
     for q, r in b.FAQ_QUE_ES + list(b.FAQ_ESP):
