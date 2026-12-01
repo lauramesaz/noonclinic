@@ -647,3 +647,6 @@ AQUÍ y en `internacional.py` (las páginas se rehacen solas en el build).
   con lo que incluyen, diciendo "para cirugías antes del 15 de enero de 2027", y SOLO hasta esa fecha. En las guías de la agencia sigue la
   regla de `INSTRUCCIONES.md` §1 (único precio: criolipólisis), salvo que `RUTINA.md` diga otra cosa.
 - **No se nombran Florida ni Puerto Rico** en piezas nuevas con precios o promos (alianza con exclusividad; regla de `landing_afuera.py`).
+
+## Lipo desde EE. UU. (mejora 2026-12-01)
+- ISAPS Global Survey 2024 (PDF abierto y leído el 1-dic-2026; https://www.isaps.org/discover/about-isaps/global-statistics/global-survey-2024-full-report-and-press-releases/): Colombia 8.º en liposucción con 41.280 procedimientos (2,0 % del mundo); turismo médico en Colombia promedio 30,0 %, mediana 20,0 % (mundo 14,3 % y 5,0 %); orígenes más citados: EE. UU., España y Canadá. Son estimaciones.

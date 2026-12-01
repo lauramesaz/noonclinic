@@ -35,4 +35,9 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
   en el camino" y el cierre repetía la misma idea con "no con lo que lograste recordar al salir".
   Revisar que el párrafo final no sea un eco de la entrada; que cierre con algo nuevo y concreto.
 
+- 2026-12-01 · 1 Redactor (ES) · **"No es X, sino Y" en la entrada y "no es X: la define Y" en el cuerpo.**
+  `lipo-en-medellin-para-pacientes-de-estados-unidos`: "la duda ya no es si te animas, sino cómo se hace…" y
+  "no es una decisión de calendario: la define…" (repetida además en la respuesta corta, el FAQ y la lista).
+  Decir la afirmación una vez, sin contraste. Además el cierre repetía "no un cálculo desde la pantalla".
+
 ## Resueltas
