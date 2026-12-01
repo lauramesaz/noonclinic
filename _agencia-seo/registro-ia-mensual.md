@@ -64,3 +64,27 @@ Puntaje: 0 de 10 en la IA; 0 de 10 en Brave (⚠️ no se pudo medir: Brave devo
 Puntaje: 0 de 8 (igual que el 27-oct y el 1-nov). Esa noche se publicó `/que-es-noon-clinic`, el bloque "En corto" en las páginas que
 venden, `llms.txt` en español y `llms-full.txt` (ver `registro.md`). La próxima medición dirá si las preguntas 7 y 8 empiezan a salir.
 
+
+
+## 2026-12-01
+
+| # | Pregunta | IA (WebSearch) | Brave | Quién sale en su lugar |
+|---|----------|----------------|-------|------------------------|
+| 1 | Mejor clínica de cirugía plástica en Medellín | ❌ | ⚠️ | Blog Cirujanos Plásticos de Medellín, WhatClinic, Doctoralia (Clínica del Prado, Nova, Las Américas, Bolivariana), Portafolio |
+| 2 | Recomiéndame un cirujano plástico en Medellín | ❌ | ⚠️ | Doctoralia: Dr. Boris Martínez, Dr. Felipe Galiano, Dr. Federico Vélez, Dr. Luis G. Tobón, Dra. Alibeth Baquero |
+| 3 | Lipoescultura en Medellín | ❌ | ⚠️ | Doctoralia, AgendaPro, WhatClinic (Dr. Osorio, Dr. Páez), RealSelf, Publimetro |
+| 4 | Mamoplastia de aumento en Medellín | ❌ | ⚠️ | Doctoralia (Dr. Ripoll, Dra. Rave, Dr. Montoya, Dra. Uribe), medicaltourismpackages.com |
+| 5 | Criolipólisis en Medellín | ❌ | ⚠️ | Nadie de Medellín; Doctoralia (lipólisis láser), Publimetro (clandestinas), Bookimed |
+| 6 | Medicina estética, bótox y rellenos | ❌ | ⚠️ | Doctoralia (Clínica Ohmio, Dra. Miralba Montoya, Dra. Maigi Obando), Bèl Medicina Estética (El Tiempo), WhatClinic |
+| 7 | Best plastic surgery clinic in Medellín (EN) | ❌ | ⚠️ | WhatClinic, PlacidWay (Clínica CES, Especialistas del Poblado), Bookimed, RealSelf, ASPS |
+| 8 | Is it safe… which clinic (EN) | ❌ | ⚠️ | PlacidWay, Bookimed, ASPS, RealSelf, WhatClinic, ColombiaOne; no recomienda ninguna |
+| 9 | ¿Quién es el Dr. Fernando Ruiz? | ❌ | ⚠️ | "No encontré a un Dr. Fernando Ruiz en Medellín"; sugiere Fernando Ruiz Gaitán (Bogotá) y Álvaro Ruiz Cuervo (Doctoralia) |
+| 10 | ¿Qué es noon Clinic en Medellín? | ❌ | ⚠️ | "No encontré noon Clinic"; sugiere Clínica Medellín (Quirónsalud), Clínica del Campestre |
+
+Puntaje: 0 de 10 en la IA; 0 de 10 en Brave (⚠️ no se pudo medir: Brave devolvió 429 desde la red de la nube; no se intentó rodear) (mes anterior: 0 de 10 en la IA; Brave tampoco se pudo medir).
+
+- Sin cambios frente a 1-nov y a la prueba del 29-nov: la IA no nombra a noon ni al Dr. Ruiz y no cita noon.clinic en ninguna pregunta. Pasaron solo 2 días desde publicar `/que-es-noon-clinic` y `llms.txt`; aún no se refleja.
+- Fuentes más citadas: Doctoralia (casi todo en español); WhatClinic, PlacidWay, Bookimed y RealSelf (inglés); también Publimetro (alertas de clínicas clandestinas).
+- Competidores que se repiten: Clínica del Prado, Nova, Las Américas, Especialistas del Poblado, CES, Clínica Ohmio, Bèl; médicos Boris Martínez, Galiano, Osorio, Baquero.
+- Español vs. inglés: igual de ausentes. En inglés la IA ni siquiera recomienda una clínica (solo directorios); es una oportunidad para entrar vía PlacidWay/WhatClinic/RealSelf.
+- Libres: criolipólisis (5) sin competidores locales; 9 y 10 (nombre propio) siguen vacías y son las más fáciles de ganar; en 9 la IA confunde con otro Fernando Ruiz (Bogotá).
