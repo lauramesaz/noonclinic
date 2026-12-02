@@ -227,6 +227,7 @@ confirmado por cobertura de AP, CBS News y NBC de la misma semana; 10-oct-2026.)
   (plasticsurgery.org/news/articles/medical-tourism-what-you-need-to-know-about-traveling-for-plastic-surgery)
 - En noon: la fecha la autoriza tu especialista en el control. Citar ASPS como referencia
   general, nunca como regla para el paciente.
+- **Verificado 2-dic-2026 (WebFetch, ambas páginas abiertas):** (a) ASPS, Briefing paper cosmetic surgery tourism: "Before flying, ASPS suggests waiting five to seven days after body procedures such as liposuction and breast augmentation" y 7 a 10 días tras procedimientos de la cara (https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism). (b) ASPS, Medical tourism: what you need to know (Dr. Darren Smith): el riesgo de coágulos (tromboembolismo venoso) está más amplificado durante las seis semanas posteriores a un procedimiento quirúrgico, y también se amplifica por estar inmovilizado poco antes de la cirugía; en un mundo ideal, la persona viaja al centro quirúrgico con antelación para mantenerse hidratada y en movimiento. La página NO da días para volar (https://www.plasticsurgery.org/news/articles/medical-tourism-what-you-need-to-know-about-traveling-for-plastic-surgery).
 
 ## Mentoplastia y lipotransferencia glútea: ASPS y CDC (verificado 19-oct-2026)
 (Abiertas una por una por el verificador médico-legal. Úsalas tal cual; si una cifra no está aquí, no se escribe.)

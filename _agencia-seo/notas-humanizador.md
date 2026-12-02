@@ -40,4 +40,7 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
   "no es una decisión de calendario: la define…" (repetida además en la respuesta corta, el FAQ y la lista).
   Decir la afirmación una vez, sin contraste. Además el cierre repetía "no un cálculo desde la pantalla".
 
+- 2026-12-02 · 1 Redactor (ES) y 2 Adaptador (EN) · **Intro con contraste "X, no Y" y cierre que repite la entrada.** `cuando-puedo-volar-despues-de-una-lipo` ("depende de cómo evoluciones, no de cuántos días…" / "not by the days your calendar has free"; cierre con "en manos de tu cirujano, en el control"). Decir la afirmación una vez.
+- 2026-12-02 · 2 Adaptador (EN) · **"actually" suelto en el cuerpo** ("has actually cleared you to"), misma línea de la multa del 24-nov.
+
 ## Resueltas
