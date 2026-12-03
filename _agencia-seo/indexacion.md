@@ -2,23 +2,22 @@
 
 Lo actualiza cada mañana la agencia con el usuario robot de Search Console (solo lectura). build.py usa indexacion.json para darles más enlaces internos a las que Google todavía no tiene.
 
-## Revisión del 2026-12-02
+## Revisión del 2026-12-03
 
-**Total:** 170 de 191 páginas en Google.
+**Total:** 171 de 191 páginas en Google.
 
 - Cirugías, tratamientos y páginas de la clínica: **66 de 66** en Google.
-- Guías del blog (español): **42 de 44** en Google.
+- Guías del blog (español): **43 de 44** en Google.
 - Páginas en inglés: **62 de 81** en Google.
 
 ## Por qué no están las demás
 
-- Descubierta: actualmente sin indexar: 11
-- Google no reconoce esta URL: 9
-- Rastreada: actualmente sin indexar: 1
+- Descubierta: actualmente sin indexar: 12
+- Google no reconoce esta URL: 8
 
-### Faltan · Guías del blog (español) (2)
+### Faltan · Guías del blog (español) (1)
 
-/cirugia-plastica-en-medellin-desde-atlanta, /rinomodelacion-con-acido-hialuronico-o-rinoplastia
+/cirugia-plastica-en-medellin-desde-atlanta
 
 ### Faltan · Páginas en inglés (19)
 
