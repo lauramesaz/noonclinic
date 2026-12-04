@@ -43,4 +43,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 - 2026-12-02 · 1 Redactor (ES) y 2 Adaptador (EN) · **Intro con contraste "X, no Y" y cierre que repite la entrada.** `cuando-puedo-volar-despues-de-una-lipo` ("depende de cómo evoluciones, no de cuántos días…" / "not by the days your calendar has free"; cierre con "en manos de tu cirujano, en el control"). Decir la afirmación una vez.
 - 2026-12-02 · 2 Adaptador (EN) · **"actually" suelto en el cuerpo** ("has actually cleared you to"), misma línea de la multa del 24-nov.
 
+- 2026-12-04 · 1 Redactor (ES) y 2 Adaptador (EN) · **Molde "No es X. Es Y" en la entrada, el intro del header y el cuerpo, y h2 con contraste "X, no Y"** (`como-elegir-cirujano-plastico-en-medellin` / `how-to-choose-a-plastic-surgeon-in-medellin`: "Eso no se verifica con fotos… Se verifica con…", "What matters first, not the clinic's logo", intro "No es lo mismo elegir…"). Decir lo que sí es, directamente.
+
 ## Resueltas
