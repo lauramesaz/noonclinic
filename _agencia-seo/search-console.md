@@ -94,6 +94,63 @@ prensa) y con que las fichas en español empiecen a traer visitas.
 3. "mentoplastia y rinoplastia": que siga pasando a /rinoplastia-y-mentoplastia, y "mentoplastia en medellín" a /mentoplastia.
 4. Seguimiento de las 10 fichas: posición frente a la fila del 11-oct a 7-nov.
 
+## Foto del 7-dic-2026 (últimos 28 días: 8-nov al 5-dic)
+
+**Total:** 18 clics · 1.423 impresiones · CTR 1,3 % · posición media 49,3.
+De los 18 clics, 4 son de la búsqueda "noon clinic" (15 impr.), 10 llegan sin búsqueda visible y 4 por búsquedas sin la marca.
+
+**Sin la marca (búsquedas que no dicen "noon"):** 4 clics · 967 impresiones en 195 búsquedas distintas ·
+posición media 53,8. Por país: España 3/143 · Colombia 1/552 · México 0/120 · Estados Unidos 0/85 · Chile 0/15.
+**Búsquedas sin la marca en primera página** (posición media 10 o mejor, 3 o más impresiones): **4** ("acido hialuronico labios precio colombia" 7,8,
+"precio de labios con acido hialuronico" 8,5, "melasma dermico" 5,7, "que es el melasma y como se quita" 7,0).
+
+**Países (clics / impresiones, todo):** Colombia 12/819 · España 3/188 · EE. UU. 2/130 · Francia 1/4 · México 0/140 · Chile 0/16 ·
+Panamá 0/13 · Brasil 0/10 · Argentina 0/7 · Perú 0/7.
+
+**Búsquedas sin la marca (top 10, impresiones · posición):** melasma 69 · 29 (3 clics) · mentoplastia medellin 8 · 68 (1 clic) ·
+blefaroplastia precio medellín 42 · 85 · hilos tensores en senos 28 · 52 · cirugia de parpados en medellin 27 · 84 ·
+hilos tensores senos 27 · 51 · cirugia de parpados caidos medellin 25 · 85 · bichectomia medellin 22 · 27 ·
+melasma que es 19 · 28 · acido hialuronico medellin 18 · 67.
+
+**Páginas (top 10, clics / impresiones):** / 10/60 · /melasma-por-que-aparece-y-como-se-trata 3/186 · /especialistas 1/21 ·
+/mentoplastia 1/19 · /hifu 1/13 · /medicina-estetica 1/11 · /menton-y-mandibula-con-acido-hialuronico 1/6 · /tu-proceso 1/5 ·
+/hilos-tensores-que-esperar-y-cuanto-dura-el-efecto 0/145 · /blefaroplastia 0/133.
+
+**Búsquedas que compiten** (2 o más páginas de noon, 3 o más impresiones): **18 sin la marca** (antes 14; meta del plan: 5 o menos). Las principales:
+- "mentoplastia en medellín" (24): /mentoplastia (pos. 26) · /rinoplastia-y-mentoplastia (63) · /menton-y-mandibula-con-acido-hialuronico · /cirugia-plastica. La dueña elegida (/mentoplastia) va primera.
+- "mentoplastia medellin" (12): /mentoplastia (61) · /rinoplastia-y-mentoplastia (82) · /menton-y-mandibula-con-acido-hialuronico.
+- "liposuccion en medellin" (18) y "liposucción medellín" (14): /liposuccion (83 y 76) · guía para EE. UU. (45 y 32) · /lipotransferencia-glutea-en-medellin (2 y 1, la fusión aún se nota).
+- "acido hialuronico medellin" (18): /acido-hialuronico (97) · /labios-con-acido-hialuronico (19).
+- "rhinoplasty medellin" (11): cinco páginas en inglés (puestos 16 a 88).
+- "aumento de senos medellin" (10): guía para EE. UU. (18) · /mommy-makeover (10).
+- Otras: bioestimuladores (2 búsquedas), rinoplastia medellin, mamoplastia medellin/medellín, "acido hialuronico en medellin", lipo papada, liposuction columbia, liposuction medellin, lipotransferencia precio, rinomodelacion.
+
+**Cambió de página entre quincenas** (8 al 21-nov → 22-nov al 5-dic): 8 búsquedas.
+"liposuccion en medellin" y "liposucción medellín" pasaron de la guía para EE. UU. a /liposuccion (la dueña elegida: buena señal);
+"lipotransferencia precio colombia medellín" pasó a /lipotransferencia-glutea (la dueña elegida: buena señal);
+"mentoplastia medellin" pasó de /mentoplastia a /rinoplastia-y-mentoplastia (4 de 8: al revés de lo previsto);
+"acido hialuronico medellin" y "...en medellin" pasaron de /labios-con-acido-hialuronico a /acido-hialuronico; "rhinoplasty medellin" pasó a /rinoplastia; "bioestimuladores" pasó a la guía skinboosters (1 impr.).
+
+**Cerca de la primera página** (sin contar las que salen solo por "noon clinic"): /hifu (18,5; "hifu medellin" 7),
+/how-to-choose-a-plastic-surgeon-in-medellin (18,7; "top 5 plastic surgeons in medellin colombia" 11),
+/skinboosters-o-bioestimuladores-cual-necesita-tu-piel (8,3; "bioestimuladores faciales" 8), /collagen-biostimulators-medellin (13,2; "bioestimuladores medellin" 2),
+/lipo-360-medellin (10,3), /operarme-en-diciembre-en-colombia (5,1), /cuantos-dias-quedarse-en-colombia-despues-de-una-cirugia-plastica (10,8),
+/cirugia-estetica-en-colombia-en-cifras (10,7), /por-que-noon (10,3). /especialistas, /medicina-estetica, /tu-proceso y /otra-ciudad solo por la marca: no cuentan.
+
+**Seguimiento de las 10 fichas** (posición · impresiones): mentoplastia 37 · 19 · lipotransferencia-glutea 69 · 28 ·
+rinoplastia-y-mentoplastia 72 · 30 · mastopexia-sin-implantes 93 · 1 · braquioplastia 36 · 13 · nutricion 34 · 68 ·
+otoplastia 75 · 15 · liposuccion 77 · 20 · abdominoplastia 56 · 10 · mamoplastia-de-aumento 66 · 33.
+La que más subió: braquioplastia (62 → 36). En el puesto 40 o mejor: 3 de 10 (mentoplastia, braquioplastia, nutricion; meta al 7-feb-2027: 4).
+
+**Indexación:** 193 páginas en el sitemap, **172 en Google**, 21 todavía no (12 "Google no reconoce esta URL",
+9 "Descubierta: actualmente sin indexar"). Son casi todas fichas en inglés para EE. UU. (facelift, hifu, prp, thigh-lift, thread-lift,
+chemical-peel, skin-boosters, breast-lift, guides, why-noon-clinic…) y 2 en español (/cirugia-plastica-en-medellin-desde-atlanta, /seguro-de-viaje-para-operarse-en-el-exterior).
+
+**Lectura:** clics 18 (antes 15) y apariciones 1.423 (antes 1.097). El aumento viene de Colombia (819, antes 623); EE. UU. 130 (antes 120).
+Clics sin la marca: 4 (antes 3). Primera página sin la marca: 4 (antes 3). Indexadas 172 (antes 170). Fichas en el puesto 40 o mejor: 3 (antes 0).
+Competencia entre páginas: 18 (antes 14), peor que la meta de 5; la liposucción y lipotransferencia ya pasaron a su dueña, pero mentoplastia y ácido hialurónico aún se reparten.
+(Sección "Salen pero casi nadie abre": /especialistas, /hifu, /medicina-estetica, /how-to-choose-a-plastic-surgeon-in-medellin y /operarme-en-diciembre-en-colombia.)
+
 ## Foto del 30-nov-2026 (últimos 28 días: 1-nov al 28-nov)
 
 **Total:** 15 clics · 1.097 impresiones · CTR 1,4 % · posición media 51,2.
