@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://noon.clinic/guides</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://noon.clinic/blog"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noon.clinic/guides"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noon.clinic/blog"/>
@@ -226,7 +226,7 @@
   </url>
   <url>
     <loc>https://noon.clinic/international-patients</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://noon.clinic/pacientes-internacionales"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noon.clinic/international-patients"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noon.clinic/pacientes-internacionales"/>
@@ -436,7 +436,7 @@
   </url>
   <url>
     <loc>https://noon.clinic/plastic-surgery-medellin</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://noon.clinic/cirugia-plastica"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noon.clinic/plastic-surgery-medellin"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noon.clinic/cirugia-plastica"/>
@@ -510,6 +510,13 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://noon.clinic/hilos-tensores"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noon.clinic/thread-lift-medellin"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noon.clinic/hilos-tensores"/>
+  </url>
+  <url>
+    <loc>https://noon.clinic/travel-insurance-for-plastic-surgery-abroad</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://noon.clinic/seguro-de-viaje-para-operarse-en-el-exterior"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noon.clinic/travel-insurance-for-plastic-surgery-abroad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noon.clinic/seguro-de-viaje-para-operarse-en-el-exterior"/>
   </url>
   <url>
     <loc>https://noon.clinic/traveling-with-a-companion-for-surgery-abroad</loc>

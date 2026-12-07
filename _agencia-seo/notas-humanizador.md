@@ -45,4 +45,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 - 2026-12-04 · 1 Redactor (ES) y 2 Adaptador (EN) · **Molde "No es X. Es Y" en la entrada, el intro del header y el cuerpo, y h2 con contraste "X, no Y"** (`como-elegir-cirujano-plastico-en-medellin` / `how-to-choose-a-plastic-surgeon-in-medellin`: "Eso no se verifica con fotos… Se verifica con…", "What matters first, not the clinic's logo", intro "No es lo mismo elegir…"). Decir lo que sí es, directamente.
 
+- 2026-12-07 · 1 Redactor (ES) y 2 Adaptador (EN) · **Cierre que repite el gancho de la entrada y contraste "X, no Y" en el cuerpo** (`seguro-de-viaje-para-operarse-en-el-exterior` / `travel-insurance-for-plastic-surgery-abroad`: "documentos, no explicaciones de memoria" / "paperwork rather than your memory"; cierre con "antes de reservar el tiquete" / "before you book the ticket", ya dicho en la entrada). Cerrar con una acción nueva.
+
 ## Resueltas
