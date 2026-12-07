@@ -88,3 +88,12 @@ Puntaje: 0 de 10 en la IA; 0 de 10 en Brave (⚠️ no se pudo medir: Brave devo
 - Competidores que se repiten: Clínica del Prado, Nova, Las Américas, Especialistas del Poblado, CES, Clínica Ohmio, Bèl; médicos Boris Martínez, Galiano, Osorio, Baquero.
 - Español vs. inglés: igual de ausentes. En inglés la IA ni siquiera recomienda una clínica (solo directorios); es una oportunidad para entrar vía PlacidWay/WhatClinic/RealSelf.
 - Libres: criolipólisis (5) sin competidores locales; 9 y 10 (nombre propio) siguen vacías y son las más fáciles de ganar; en 9 la IA confunde con otro Fernando Ruiz (Bogotá).
+
+## 7-dic-2026 · Copilot (Bing AI Performance)
+
+Fuente: Bing Webmaster Tools (cuenta lauramesazuluaga), revisado a mano el 7-dic-2026. La prueba mensual solo mide la IA con WebSearch; Copilot (Bing) se mide aquí. Bing es el índice que usa ChatGPT para buscar.
+
+- Copilot: **0 citas** (30-nov a 5-dic).
+- Bing: **74 páginas indexadas de 191** del sitemap (Google tiene 172), 4 excluidas, **10 enlaces externos**, 13 apariciones en 6 meses.
+- Comparación: Seravena tiene 203 páginas en Bing y 125 citas de Copilot en 6 días, casi todas en artículos que explican "qué es / cómo leer / causas" con fuentes.
+- **Lectura:** el freno en IA es Bing (menos de la mitad de las páginas) y la falta de enlaces y perfiles externos (Doctoralia, ficha de Google verificada). Las guías de explicación con fuente son las que Copilot cita.
