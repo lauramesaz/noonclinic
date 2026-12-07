@@ -1220,3 +1220,13 @@ html:not(.js) #test { display: none; }
   .boton { line-height: 1.35; text-align: center; }  /* "Pedir el valor por WhatsApp" parte en dos renglones: centrados y con aire */
 }
 html:not(.js) .cierre.sobre-claro { background-color: #EAE3D6; }  /* sin JavaScript el fondo de seda no llega: el texto oscuro sigue leyéndose */
+
+/* 7-dic-2026 · Quién te acompaña: el otro médico de noon, en una línea con foto redonda */
+.esp-otro { display: flex; gap: 18px; align-items: center; margin-top: 36px; padding-top: 26px; border-top: 1px solid var(--linea); max-width: 560px; }
+.esp-otro-foto { flex: none; width: 68px; height: 68px; border-radius: 50%; overflow: hidden; }
+.esp-otro-foto img, .esp-otro-foto .monograma { width: 100%; height: 100%; object-fit: cover; object-position: center top; font-size: 22px; }
+.esp-otro-foto .monograma::after { inset: 4px; border-radius: 50%; }
+.esp-otro p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--tenue); }
+.esp-otro b { display: block; font: 300 20px/1.2 var(--display); color: var(--txt); }
+.esp-otro-rol { display: block; font: 400 10.5px var(--display); letter-spacing: .24em; text-transform: uppercase; color: var(--champagne); margin: 6px 0 8px; }
+.esp-otro a { color: var(--txt); }

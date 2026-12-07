@@ -562,16 +562,32 @@ def esp_de(area):
     return [e for e in ESPECIALISTAS if e["area"] == area]
 
 
+# 7-dic-2026 (Laura: "noon es Fernando y Valeria"): "Quién te acompaña" = los 2 médicos de noon en cada ficha.
+# Quien hace tu procedimiento va grande; el otro, en una línea, para lo que tu caso pueda necesitar además.
+ACOMPANA = {"cirugia": ("Tus controles son con él hasta el alta. Si algo te preocupa entre un control y otro, escríbenos por WhatsApp.",
+                        "Si además quieres cuidar tu piel o complementar con un tratamiento sin cirugía, te valora ella."),
+            "estetica": ("En cada control revisa cómo responde tu piel y ajusta el plan contigo.",
+                         "Si lo que buscas pide cirugía, te valora él, el cirujano plástico de noon.")}
+
+
 def bloque_especialista(area, texto):
     es = esp_de(area)
     if not es:
         return ""
     e = es[0]
+    otra = "estetica" if area == "cirugia" else "cirugia"
+    o = (esp_de(otra) or [None])[0]
+    mas, linea_otro = ACOMPANA.get(area, ("", ""))
+    otro = ""
+    if o:
+        otro = ('<div class="esp-otro"><span class="esp-otro-foto">%s</span><p><b>%s</b><span class="esp-otro-rol">%s</span>%s '
+                '<a href="especialistas.html#%s">Conocer a %s</a></p></div>' % (
+                    foto_esp(o), o["nombre"], o["rol"], linea_otro, o["slug"], "la doctora" if o["nombre"].startswith("Dra.") else "el doctor"))
     return '''<section class="esp-bloque" id="especialista"><div class="esp-in">
   <figure class="rev">%s</figure>
-  <div class="texto rev"><p class="ceja">Tu especialista</p><h2>%s</h2><p class="rol">%s</p><p class="sub">%s</p>
-  <a class="enlace" href="especialistas.html#%s">%s</a></div>
-</div></section>''' % (foto_esp(e), e["nombre"], e["rol"], texto, e["slug"], conocer_a(e))
+  <div class="texto rev"><p class="ceja">Quién te acompaña</p><h2>%s</h2><p class="rol">%s</p><p class="sub">%s %s</p>
+  <a class="enlace" href="especialistas.html#%s">%s</a>%s</div>
+</div></section>''' % (foto_esp(e), e["nombre"], e["rol"], texto, mas, e["slug"], conocer_a(e), otro)
 
 
 def conocer_a(e):
