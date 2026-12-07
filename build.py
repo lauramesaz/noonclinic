@@ -789,6 +789,10 @@ def preguntas_cx(c):
     return preguntas
 
 
+VALORACION_CX = ('<p class="sub rev"><strong>Tu valoración cuesta $200.000</strong> y no es solo una cita: sales con tu plan, '
+                 'tu presupuesto por escrito y tu fecha posible de cirugía.</p>')
+
+
 def bloque_precio(c, en=None):
     """Bloque breve "¿Cuánto cuesta…?": la misma respuesta de la pregunta de precio de la ficha + botón de WhatsApp. Sin cifras.
     en = textos de la ficha en inglés (fichas_en.py): el mismo bloque, "How much does … cost in Medellín?" (ronda 3, 9-nov-2026)."""
@@ -802,6 +806,8 @@ def bloque_precio(c, en=None):
     boton = "https://wa.me/" + WHATSAPP + "?text=" + quote(MENSAJE_WA_VALOR % con_articulo(c))
     guia = GUIA_PRECIO.get(c["slug"])
     pista = ('<p class="pista rev">Antes de comparar cotizaciones: <a href="%s.html">%s</a>.</p>' % guia) if guia and guia[0] not in respuesta else ""
+    # 7-dic-2026 (Laura: "ejecuta todo", al aprobar la frase de la valoración): solo en las cirugías en español. Sin "se abona" (en promoción no se abona).
+    pista = VALORACION_CX + pista
     return seccion("Precio", "¿Cuánto cuesta %s?" % con_articulo(c),
                    '<p class="sub rev">%s</p>%s<div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Pedir el valor por WhatsApp</a>'
                    '<a class="boton" href="formas-de-pago.html">Cómo se paga</a></div>' % (respuesta, pista, boton), sid="precio")

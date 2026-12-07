@@ -42,8 +42,9 @@ o limpieza según §8.
 - **Un solo precio de noon permitido:** el que Laura ya publicó, **criolipólisis a $800.000 por
   zona, por sesión, con la valoración médica aparte** (tal cual, sin "desde" ni redondeos, y siempre
   enlazando a `criolipolisis.html`). Ningún otro precio de noon: ni cirugías, ni los "desde" de las
-  promos, ni la valoración (la de $200.000 solo entra si Laura la aprueba: tarea N13 del plan; hasta
-  entonces no se escribe). Si el tema es costo, se habla de qué incluye, qué no y por qué el valor se
+  promos. **Valoración de cirugía: $200.000 — APROBADA por Laura el 7-dic-2026**; ya sale en el
+  bloque "¿Cuánto cuesta…?" de cada cirugía en español (VALORACION_CX en build.py): NO quitarla. Escribirla
+  solo así, sin decir si se abona (en promoción no se abona). Nunca junto al valor de Pereira. Si el tema es costo, se habla de qué incluye, qué no y por qué el valor se
   define en la valoración.
 - Nunca comparar con otras clínicas por nombre. Nunca descalificar a médicos de EE. UU.
 - Especialistas reales: Dr. Fernando Ruiz (cirujano plástico) y Dra. Valeria Enciso (médica
