@@ -197,8 +197,21 @@ Medellín" en title/h1 (es de la ficha en inglés). No nombrar Florida ni Puerto
 | L6 | how much is plastic surgery in Colombia vs the US | cuánto cuesta operarse en Colombia frente a EE. UU. | ASPS: honorario promedio del cirujano por cirugía (`hechos.md`) | Dueña: `/plastic-surgery-medellin#cost` y la guía de precio I. MEJORAR la guía de precio en inglés, no escribir otra | en pausa (ya tiene dueña) |
 | L7 | medical records to bring for surgery abroad | qué papeles llevar para operarte en otro país | CDC: copias de historia clínica, exámenes y lista de medicamentos con nombre genérico; pedir copias traducidas al volver | Ojo con B4 (qué llevar): si la cubre, MEJORAR B4 | pendiente |
 
+## M. Artículos que explican (7-dic-2026, RECETA COPILOT de `RUTINA.md`; solo español, Colombia; van PRIMERO los jueves)
+Por qué: Copilot (la IA de Bing) citó 125 veces en 6 días los artículos que EXPLICAN de Seravena y 0 veces a noon. Búsqueda real
+de cada fila: autocompletado de Google Colombia del 7-dic-2026. `dueno.py` corrido el 7-dic (porcentaje de la página más parecida;
+ninguna responde la pregunta "qué es"): igual se corre otra vez el día de escribir. Sin precios de noon.
+
+| # | Keyword ES | Title sugerido | Ficha dueña y madre (enlazar) | Ángulo y fuentes | Búsqueda real (7-dic) | Público | Estado |
+|---|---|---|---|---|---|---|---|
+| M1 | qué es la diástasis abdominal | Diástasis abdominal: qué es y cómo se sabe | abdominoplastia (y mommy-makeover); madre cirugia-plastica | Qué es (separación de los rectos), por qué pasa (embarazo, peso), cómo se reconoce, qué sí resuelve el ejercicio y cuándo es tema de cirugía; fuentes: StatPearls, MedlinePlus, ASPS | "que es la diastasis abdominal postparto", "… sintomas", "… en hombres"; `dueno.py`: Libre | colombia | pendiente |
+| M2 | fibrosis después de una lipo | Fibrosis después de la lipo: qué es | liposuccion (y lipo-360); madre cirugia-plastica | Qué es, por qué sale, cómo se siente, qué ayuda a prevenirla (controles, prenda, drenaje indicado por el cirujano) y cuándo consultar; sin prometer que no aparece; fuentes: revisiones con enlace (PubMed), ASPS | "que causa la fibrosis despues de una liposuccion", "que hacer con la fibrosis despues de una liposuccion"; `dueno.py`: 67 % cuando-puedo-volar-despues-de-una-lipo (no la responde) | colombia | pendiente |
+| M3 | qué es un seroma después de una cirugía | Seroma después de operarte: qué es | abdominoplastia y liposuccion; madre cirugia-plastica | Qué es (líquido que se acumula), en qué cirugías es más común, señales para avisarle al cirujano el mismo día y cómo se maneja; fuentes: StatPearls, ASPS | "que es el seroma y como se cura", "que es el seroma en una herida"; `dueno.py`: 67 % cuantos-dias-quedarse (no la responde) | colombia | pendiente |
+| M4 | qué es la contractura capsular | Contractura capsular: qué es y sus grados | mamoplastia-de-aumento (y recambio de implantes si existe ficha); madre cirugia-plastica | Qué es la cápsula, la escala de Baker (tabla de 4 grados), señales y cuándo consultar; fuentes: FDA (riesgos de implantes mamarios), StatPearls, ASPS. NO repite la recuperación del aumento de senos (enlázala) | "que es la contractura capsular", "… en el seno"; `dueno.py`: 33 % guías de aumento de senos | colombia | pendiente |
+| M5 | diferencia entre lipo y lipoescultura | Lipo o lipoescultura: ¿qué cambia? | liposuccion y lipo-360; madre cirugia-plastica | Qué es cada término, qué tienen en común, qué cambia (sacar grasa frente a moldear y a veces transferir) y qué preguntar en la valoración; fuentes: ASPS, ISAPS. Si al escribir la ficha liposuccion ya lo responde, se MEJORA la ficha (día B) | "diferencia entre lipo y lipoescultura", "… lipo 360 y lipoescultura"; `dueno.py`: 25 % fichas de lipo | colombia | pendiente |
+
 ## Lista de turnos 4 (desde el 30-nov-2026, va PRIMERO, alternando con la 3)
-Lunes = L (en orden: L2, L3, L5, L7) · jueves = K (K2, K3). L1 y las demás "mejora" van en los días de mejora (B).
+Lunes = L (en orden: L2, L3, L5, L7) · jueves = desde el 7-dic-2026 primero M (M1, M2, M3, M4, M5) y después K (K2, K3). L1 y las demás "mejora" van en los días de mejora (B).
 
 ## Lista de turnos (después de E3, en este orden)
 F1 · H1 · G1 · F2 · I1 · H2 · G2 · F3 · H3 · G4 · F4 · G3 · H4 · G7 · I2 · F5 · I3 · H6 · G5 · H5 · F6 · G6

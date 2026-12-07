@@ -1,4 +1,4 @@
-# noon Clinic · Agencia SEO · RUTINA (desde el 30-nov-2026)
+# noon Clinic · Agencia SEO · RUTINA (desde el 30-nov-2026; RECETA COPILOT desde el 7-dic-2026)
 
 > Encargo completo del robot del blog de noon (rutina en la nube `trig_0177ExTuSwV2FNVP5XZbj5D4`, cron `30 13 * * *` UTC =
 > 8:30 a. m. de Colombia). La nube solo dice: "lee `_agencia-seo/RUTINA.md` y síguelo". **Este archivo manda** sobre el encargo
@@ -36,8 +36,9 @@ internacional"), `temas.md`, `registro.md`, `notas-humanizador.md` (multas: lée
 ## 2) RITMO (hora de Colombia: `TZ=America/Bogota date +%u`, 1 = lunes … 7 = domingo). Haz SOLO lo que toca
 
 - **LUNES (1) y JUEVES (4): (A) UN artículo nuevo, solo si pasa la REGLA DEL DATO PROPIO** (abajo). Lunes = el siguiente tema
-  `pendiente` de la sección L (lista de turnos 4: L2, L3, L5, L7); jueves = el siguiente `pendiente` de la lista de turnos 3
-  (K2, K3) y después la lista de turnos 2. Si el tema no pasa la regla del dato propio, o `dueno.py` dice que ya tiene dueña,
+  `pendiente` de la sección L (lista de turnos 4: L2, L3, L5, L7), escrito con la RECETA COPILOT; jueves = **desde el
+  7-dic-2026, el siguiente `pendiente` de la sección M ("Artículos que explican", con la RECETA COPILOT)**; cuando M se acabe,
+  la lista de turnos 3 (K2, K3) y después la lista de turnos 2. Si el tema no pasa la regla del dato propio, o `dueno.py` dice que ya tiene dueña,
   márcalo `en pausa (motivo)` y **ese día es de mejora (B)**: no se inventa otro tema para cumplir.
 - **MARTES (2), MIÉRCOLES (3) y VIERNES (5): (B) mejora o actualización de UN artículo existente** (ver "MEJORA (B)").
   Aquí entra la limpieza del Policía (humanizado de una pieza vieja de `humanizados.md`). Desde el 7-dic-2026, si
@@ -69,6 +70,34 @@ Cada guía tiene su página madre y la madre lista todas sus guías. El build lo
 Todo artículo nuevo o mejorado enlaza además **dentro del texto** a su madre (y a su ficha dueña, como siempre). Después del build,
 comprueba con `grep` que el artículo aparece en el HTML de su madre y que su página dice "Esta guía es parte de…" / "This guide is
 part of…". Si es de estética y no tiene `"categoria": "estetica"`, agrégala.
+
+## RECETA COPILOT: EL ARTÍCULO QUE EXPLICA (desde el 7-dic-2026, aprobada por Laura)
+**Por qué:** en Bing, la IA de Copilot citó 125 veces en 6 días a Seravena (web hermana) y 0 veces a noon, aunque noon tiene
+74 páginas en Bing. Lo que Copilot cita no son guías de precio ni de viaje: son las que EXPLICAN algo con fuentes ("qué es el
+eco doppler venoso", "manchas en los tobillos: causas", "cómo leer el informe"). Toda pieza nueva (A) se escribe así, y los
+jueves salen primero los temas de la sección M de `temas.md`:
+1. **Forma de la pregunta.** El H1 es la pregunta que la gente escribe ("Qué es la diástasis abdominal", "Fibrosis después
+   de una lipo: qué es y por qué sale"). Cada H2 también es una pregunta corta (qué es, por qué pasa, cómo se reconoce, qué
+   la empeora, cómo se trata, cuándo consultar, en qué se diferencia de…). El title sigue en 46 caracteres o menos.
+2. **Respuesta directa arriba.** Justo debajo del H1, un párrafo de 2 o 3 líneas que responde la pregunta completa, sin
+   rodeos: es el párrafo que la IA copia. Cada H2 empieza igual: la respuesta en una frase y luego el detalle.
+3. **Fuentes de verdad.** Mínimo 3 fuentes abiertas y serias (MedlinePlus/NIH, StatPearls, FDA, ASPS, ISAPS, Minsalud,
+   INVIMA, sociedades médicas, revisiones o guías con enlace), todas antes en `hechos.md`. Enlazadas en el texto donde se usa
+   el dato y además en una sección final `<h2>Fuentes</h2>` (nombre de la fuente, título y año). Esa lista ES el dato propio
+   (REGLA DEL DATO PROPIO). Nunca blogs de otras clínicas como fuente.
+4. **Una tabla o lista que ordene:** tipos, causas, señales de alarma, "es / no es" o una comparación, con fuente y fecha.
+5. **Preguntas frecuentes** al final: 3 a 5 preguntas reales (las que el Redactor vio en "otras preguntas de los usuarios"),
+   respuesta de 2 a 3 frases.
+6. **Del explicar al vender, sin empujar:** en el primer tercio, el enlace a la ficha dueña y a la página madre; al final, un
+   párrafo corto sobre cuándo conviene una valoración en noon (Medellín) y enlace a `valoracion`. Sin precios (la única
+   excepción sigue siendo criolipólisis $800.000 por zona), sin promesas, sin antes/después, sin nombres de medicamentos de
+   fórmula.
+7. **Lo que NO cambia:** todas las Reglas duras, `dueno.py` antes de escribir, la cadena completa (Redactor, Policía, Verificador
+   que confirma que las fuentes abren y dicen lo que se cita, Juez, Policía final) y la evidencia en `registro.md`. El Juez SEO
+   suma un punto: respuesta directa arriba, H2 en pregunta y sección Fuentes con 3 o más enlaces que abren; si falta uno, no
+   llega a 85.
+8. **Si una página propia ya responde la pregunta** (guía o ficha, aunque sea en una pregunta), no se escribe otra: ese día es
+   de mejora (B) sobre esa página, agregándole la respuesta directa y las fuentes; el tema queda `en pausa (ya tiene dueña: <slug>)`.
 
 ## PIEZA NUEVA (A, lunes y jueves)
 
