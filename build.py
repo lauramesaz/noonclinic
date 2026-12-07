@@ -1137,6 +1137,9 @@ FAQ_ESP = [
      "La valoración es con el especialista del área: el Dr. Fernando Ruiz si lo que buscas es una cirugía, y la Dra. Valeria Enciso si es un tratamiento de medicina "
      "estética. Si no sabes cuál te conviene, escríbenos por WhatsApp con lo que quieres mejorar y te orientamos para agendar con quien corresponde."),
 ]
+VALERIA_PRINCIPAL = "https://theskinhaus.com.co/dra-valeria-enciso"
+
+
 def persona_ld(e):
     """Médico de noon como Person (+ IndividualPhysician el cirujano: el médico como persona, no el consultorio). Solo lo publicado:
     nombre, rol, foto, sede, teléfono y lo que hace; sin registros, formación ni años. 7-dic-2026: tipo de médico, especialidad
@@ -1149,7 +1152,9 @@ def persona_ld(e):
             "description": "%s de noon Clinic en Medellín. %s" % (e["rol"], " ".join(DETALLE_ESP.get(e["slug"], [])[:1])),
             "workLocation": {"@type": "Place", "name": "noon Clinic · Torre Médica El Tesoro 2, consultorio 1860", "address": CLINICA_LD["address"]},
             "knowsAbout": [x["nombre"] for x in (CIRUGIAS_NOON if e["area"] == "cirugia" else TRATAMIENTOS)],
-            **({"image": DOMINIO + "/" + "assets/equipo/%s.jpg" % e["slug"]} if os.path.exists(os.path.join(AQUI, "assets", "equipo", e["slug"] + ".jpg")) else {})}
+            **({"image": DOMINIO + "/" + "assets/equipo/%s.jpg" % e["slug"]} if os.path.exists(os.path.join(AQUI, "assets", "equipo", e["slug"] + ".jpg")) else {}),
+            # 7-dic-2026 (Laura: "ejecuta todo" → su nombre debe llevar a The Skin Haus): solo en los datos invisibles, su página principal es la de Pereira.
+            **({"mainEntityOfPage": VALERIA_PRINCIPAL, "sameAs": [VALERIA_PRINCIPAL, "https://www.instagram.com/dra.valeriaenciso/"]} if not cx else {})}
 
 
 def lo_que_hace(e):
