@@ -13,7 +13,7 @@ Vuelos y aerolíneas cambian: revisar esta tabla cada 3 meses (próxima: enero 2
 - Estadía de referencia (de la web, `otra-ciudad.html`): rostro 1–2 semanas; senos 1–2 semanas;
   contorno corporal y combinadas 2–3 semanas; medicina estética mismo día o pocos días.
   El regreso lo autoriza el especialista. Viajar acompañada si es cirugía. Tiquetes flexibles.
-- La web NO publica precios de procedimientos. Excepciones: criolipólisis $800.000 por zona y la valoración de cirugía $200.000 (aprobada por Laura el 7-dic-2026, sin decir si se abona).
+- La web NO publica precios de procedimientos. Excepciones: criolipólisis $800.000 por zona y la valoración de cirugía $200.000 (aprobada por Laura el 7-dic-2026, sin decir si se abona). Y desde el 7-dic-2026 las fichas en español de aumento de senos, mastopexia (3) y lipotransferencia muestran el precio de fin de año de promos/ (hasta el 15-ene-2027; lo pone build.py, precio_fin_de_ano).
 - **Confirmado por Laura (2-oct-2026):** los quirófanos de Q2 son **habilitados** (se puede decir
   "salas de cirugía habilitadas" / "licensed operating rooms"; NO decir "acreditadas").
 - **Confirmado por Laura (2-oct-2026):** noon hace **seguimiento a distancia** cuando la paciente ya

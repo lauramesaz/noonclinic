@@ -42,7 +42,9 @@ o limpieza según §8.
 - **Un solo precio de noon permitido:** el que Laura ya publicó, **criolipólisis a $800.000 por
   zona, por sesión, con la valoración médica aparte** (tal cual, sin "desde" ni redondeos, y siempre
   enlazando a `criolipolisis.html`). Ningún otro precio de noon: ni cirugías, ni los "desde" de las
-  promos. **Valoración de cirugía: $200.000 — APROBADA por Laura el 7-dic-2026**; ya sale en el
+  promos. (Las FICHAS en español de aumento, mastopexia ×3 y lipotransferencia sí muestran el precio de
+  fin de año desde el 7-dic-2026, puesto por build.py `precio_fin_de_ano` con orden de Laura: NO quitarlo; se apaga solo el 15-ene-2027.
+  Las guías de la agencia siguen sin esos precios.) **Valoración de cirugía: $200.000 — APROBADA por Laura el 7-dic-2026**; ya sale en el
   bloque "¿Cuánto cuesta…?" de cada cirugía en español (VALORACION_CX en build.py): NO quitarla. Escribirla
   solo así, sin decir si se abona (en promoción no se abona). Nunca junto al valor de Pereira. Si el tema es costo, se habla de qué incluye, qué no y por qué el valor se
   define en la valoración.

@@ -808,9 +808,28 @@ def bloque_precio(c, en=None):
     pista = ('<p class="pista rev">Antes de comparar cotizaciones: <a href="%s.html">%s</a>.</p>' % guia) if guia and guia[0] not in respuesta else ""
     # 7-dic-2026 (Laura: "ejecuta todo", al aprobar la frase de la valoración): solo en las cirugías en español. Sin "se abona" (en promoción no se abona).
     pista = VALORACION_CX + pista
+    pista = precio_fin_de_ano(c["slug"]) + pista
     return seccion("Precio", "¿Cuánto cuesta %s?" % con_articulo(c),
                    '<p class="sub rev">%s</p>%s<div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Pedir el valor por WhatsApp</a>'
                    '<a class="boton" href="formas-de-pago.html">Cómo se paga</a></div>' % (respuesta, pista, boton), sid="precio")
+
+
+def precio_fin_de_ano(slug):
+    """7-dic-2026 (Laura: "publica todas las mejoras"): el precio de fin de año que noon YA publica en promos/ y en inglés
+    (landing_promos.PROMOS, dictado por Laura el 1-oct), también en la ficha en español. Se apaga solo el 15-ene-2027 (internacional.promos_vigentes)."""
+    import internacional as INT, landing_promos as LP
+    de = dict(INT.PROMO_DE, **{"mastopexia-sin-implantes": ["mastopexia-sin-implantes"], "mastopexia-con-implantes": ["mastopexia-con-implantes"]})
+    if not INT.promos_vigentes() or slug not in de:
+        return ""
+    y = lambda xs: ", ".join(xs[:-1]) + " y " + xs[-1]
+    nombres = {"mamoplastia-de-aumento": "Aumento de senos", "mastopexia-sin-implantes": "Mastopexia sin implantes",
+               "mastopexia-con-implantes": "Mastopexia con implantes", "lipo": "Lipo con lipotransferencia y masajes"}
+    filas = []
+    for k in de[slug]:
+        p = LP.PROMOS[k]
+        filas.append('%s: %s<strong>%s</strong>. Incluye %s. <a href="promos/%s.html">Ver la promo</a>' % (
+            nombres[k], "desde " if p["desde"] else "", p["precio"], y([LP.INC[i].lower() for i in p["incluye"]]), k))
+    return ('<p class="sub rev"><strong>Precio de fin de año</strong>, para cirugías antes del %s.<br>%s</p>' % (LP.VIGENCIA, "<br>".join(filas)))
 
 
 # 7-dic-2026: las 2 guías de precio de la agencia, enlazadas desde el bloque "¿Cuánto cuesta…?" de las cirugías relacionadas
