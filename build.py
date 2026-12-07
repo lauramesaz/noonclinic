@@ -205,6 +205,7 @@ PIE_EN = """<footer class="pie">
   </div>
 </footer>
 """
+TIPO_MEDICO = ["Person", "IndividualPhysician"]  # 7-dic-2026: los médicos de noon, como personas y como médicos (schema.org)
 CLINICA_LD = {"@context": "https://schema.org", "@type": "MedicalClinic", "@id": DOMINIO + "/#clinica", "name": "noon Clinic",
               "alternateName": ["noon", "noon Clinic Medellín", "Clínica noon"], "url": DOMINIO + "/", "logo": DOMINIO + "/assets/logo-noon-cuadrado.png",
               "image": DOMINIO + "/assets/clinica/recepcion.jpg", "telephone": TELEFONO, "medicalSpecialty": "PlasticSurgery",
@@ -569,8 +570,20 @@ def bloque_especialista(area, texto):
     return '''<section class="esp-bloque" id="especialista"><div class="esp-in">
   <figure class="rev">%s</figure>
   <div class="texto rev"><p class="ceja">Tu especialista</p><h2>%s</h2><p class="rol">%s</p><p class="sub">%s</p>
-  <a class="enlace" href="especialistas.html#%s">Conocer al especialista</a></div>
-</div></section>''' % (foto_esp(e), e["nombre"], e["rol"], texto, e["slug"])
+  <a class="enlace" href="especialistas.html#%s">%s</a></div>
+</div></section>''' % (foto_esp(e), e["nombre"], e["rol"], texto, e["slug"], conocer_a(e))
+
+
+def conocer_a(e):
+    """Texto del enlace a la ficha del médico. 7-dic-2026: con el nombre solo el Dr. Fernando Ruiz (que Google asocie cada cirugía
+    con quien la hace); lo de la Dra. Valeria Enciso no se toca sin el sí de Laura."""
+    return "Conocer al " + e["nombre"] if e["area"] == "cirugia" else "Conocer al especialista"
+
+
+def enlace_medico(area="cirugia"):
+    """El nombre del médico del área, enlazado a su ficha en /especialistas (hoy solo se usa para cirugía)."""
+    e = esp_de(area)[0]
+    return '<a href="especialistas.html#%s">%s</a>' % (e["slug"], e["nombre"])
 
 
 def explorador():
@@ -787,9 +800,20 @@ def bloque_precio(c, en=None):
                        '<p class="sub rev">%s</p><div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Ask for a quote on WhatsApp</a></div>' % (respuesta, boton), sid="precio")
     respuesta = next(r for q, r in preguntas_cx(c) if q.startswith("¿Cuánto cuesta"))
     boton = "https://wa.me/" + WHATSAPP + "?text=" + quote(MENSAJE_WA_VALOR % con_articulo(c))
+    guia = GUIA_PRECIO.get(c["slug"])
+    pista = ('<p class="pista rev">Antes de comparar cotizaciones: <a href="%s.html">%s</a>.</p>' % guia) if guia and guia[0] not in respuesta else ""
     return seccion("Precio", "¿Cuánto cuesta %s?" % con_articulo(c),
-                   '<p class="sub rev">%s</p><div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Pedir el valor por WhatsApp</a>'
-                   '<a class="boton" href="formas-de-pago.html">Cómo se paga</a></div>' % (respuesta, boton), sid="precio")
+                   '<p class="sub rev">%s</p>%s<div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Pedir el valor por WhatsApp</a>'
+                   '<a class="boton" href="formas-de-pago.html">Cómo se paga</a></div>' % (respuesta, pista, boton), sid="precio")
+
+
+# 7-dic-2026: las 2 guías de precio de la agencia, enlazadas desde el bloque "¿Cuánto cuesta…?" de las cirugías relacionadas
+# (en abdominoplastia y aumento de senos ya salen dentro de la respuesta de precio: ahí no se repiten).
+_GUIA_ABDO = ("abdominoplastia-en-medellin-que-debe-incluir-el-precio", "qué debe incluir el precio de una abdominoplastia")
+_GUIA_SENOS = ("aumento-de-senos-que-incluye-el-precio-y-que-preguntar", "aumento de senos: qué incluye el precio y qué preguntar")
+GUIA_PRECIO = {"abdominoplastia": _GUIA_ABDO, "mini-abdominoplastia": _GUIA_ABDO, "lipoabdominoplastia-con-transferencia-glutea": _GUIA_ABDO,
+               "mommy-makeover": _GUIA_ABDO, "cirugia-post-bariatrica": _GUIA_ABDO,
+               "mamoplastia-de-aumento": _GUIA_SENOS, "mastopexia": _GUIA_SENOS, "mastopexia-con-implantes": _GUIA_SENOS, "recambio-de-implantes": _GUIA_SENOS}
 
 
 def ver_tambien(p):
@@ -816,11 +840,17 @@ ACTUALIZADO = '<p class="actualizado rev"><!--FECHA--></p>' if VISTA else ""
 ACTUALIZADO_EN = '<p class="actualizado rev"><!--FECHA-EN--></p>' if VISTA else ""
 
 
+def medico_ld():
+    """7-dic-2026: el cirujano que hace la cirugía (Dr. Fernando Ruiz), en el JSON-LD de cada ficha de cirugía."""
+    e = esp_de("cirugia")[0]
+    return {"@type": TIPO_MEDICO, "@id": DOMINIO + "/especialistas#" + e["slug"], "name": e["nombre"], "jobTitle": e["rol"], "url": DOMINIO + "/especialistas#" + e["slug"]}
+
+
 def esquema_ficha(p, cat_n, hub, hub_n, tipo, preguntas=None):
     url = DOMINIO + "/" + p["slug"]
     out = [{"@context": "https://schema.org", "@type": "MedicalWebPage", "url": url, "name": p["nombre"], "inLanguage": "es-CO",
             "about": {"@type": tipo, "name": p["nombre"], "description": " ".join(p["que_es"])},
-            "publisher": {"@id": DOMINIO + "/#clinica"}, "dateModified": "__FECHA__"},
+            "publisher": {"@id": DOMINIO + "/#clinica"}, "dateModified": "__FECHA__", **({"mentions": medico_ld()} if p["slug"] in CX_N else {})},
            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                {"@type": "ListItem", "position": 1, "name": "noon Clinic", "item": DOMINIO + "/"},
                {"@type": "ListItem", "position": 2, "name": hub_n, "item": DOMINIO + "/" + hub},
@@ -845,11 +875,11 @@ def en_corto(titulo, texto, ceja="En corto"):
 def corto_cx(c):
     d = c["datos"]
     return en_corto(c["nombre"] + ", <em>en corto</em>.",
-                    "En noon Clinic (%s), la valoración y la cirugía de %s están a cargo del Dr. Fernando Ruiz, cirujano plástico: el mismo especialista "
+                    "En noon Clinic (%s), la valoración y la cirugía de %s están a cargo del %s, cirujano plástico: el mismo especialista "
                     "de la primera consulta al alta, y siempre en salas de cirugía habilitadas (%s), nunca en un consultorio. %s "
                     "Como guía: duración, %s; anestesia, %s; incapacidad aproximada, %s. Todo empieza con una valoración presencial en Medellín, "
                     "donde te dicen si es para ti y recibes tu plan por escrito." % (
-                        SEDE_CORTA, G.minus(c["nombre"]), SEDE_QX, c["corto"], d[0].lower() if not d[0][:2].isupper() else d[0], d[1].lower(), d[2].lower()))
+                        SEDE_CORTA, G.minus(c["nombre"]), enlace_medico("cirugia"), SEDE_QX, c["corto"], d[0].lower() if not d[0][:2].isupper() else d[0], d[1].lower(), d[2].lower()))
 
 
 def corto_me(t):
@@ -1102,23 +1132,35 @@ FAQ_ESP = [
      "estética. Si no sabes cuál te conviene, escríbenos por WhatsApp con lo que quieres mejorar y te orientamos para agendar con quien corresponde."),
 ]
 def persona_ld(e):
-    """Médico de noon como Person (solo lo publicado: nombre, rol, foto, sede y lo que hace; sin registros ni formación)."""
-    return {"@type": "Person", "@id": DOMINIO + "/especialistas#" + e["slug"], "name": e["nombre"], "jobTitle": e["rol"],
+    """Médico de noon como Person (+ IndividualPhysician el cirujano: el médico como persona, no el consultorio). Solo lo publicado:
+    nombre, rol, foto, sede, teléfono y lo que hace; sin registros, formación ni años. 7-dic-2026: tipo de médico, especialidad
+    (solo cirugía plástica, que es una especialidad de schema.org), practicesAt, dirección y ciudad, para las búsquedas por nombre."""
+    cx = e["area"] == "cirugia"  # 7-dic-2026: solo el Dr. Fernando Ruiz se refuerza; la Dra. Valeria queda como estaba (decide Laura)
+    return {"@type": TIPO_MEDICO if cx else "Person", "@id": DOMINIO + "/especialistas#" + e["slug"], "name": e["nombre"], "jobTitle": e["rol"],
             "url": DOMINIO + "/especialistas#" + e["slug"], "worksFor": {"@id": DOMINIO + "/#clinica"},
+            **({"practicesAt": {"@id": DOMINIO + "/#clinica"}, "medicalSpecialty": "https://schema.org/PlasticSurgery", "address": CLINICA_LD["address"],
+                "telephone": TELEFONO, "areaServed": {"@type": "City", "name": "Medellín"}} if cx else {}),
             "description": "%s de noon Clinic en Medellín. %s" % (e["rol"], " ".join(DETALLE_ESP.get(e["slug"], [])[:1])),
             "workLocation": {"@type": "Place", "name": "noon Clinic · Torre Médica El Tesoro 2, consultorio 1860", "address": CLINICA_LD["address"]},
             "knowsAbout": [x["nombre"] for x in (CIRUGIAS_NOON if e["area"] == "cirugia" else TRATAMIENTOS)],
             **({"image": DOMINIO + "/" + "assets/equipo/%s.jpg" % e["slug"]} if os.path.exists(os.path.join(AQUI, "assets", "equipo", e["slug"] + ".jpg")) else {})}
 
 
+def lo_que_hace(e):
+    """7-dic-2026: cada cirugía enlazada desde la ficha del Dr. Fernando Ruiz (y cada ficha de cirugía enlaza de vuelta a él)."""
+    if e["area"] != "cirugia":
+        return ""  # la Dra. Valeria queda como estaba
+    return '<p class="pista">Cirugías que valora y opera: %s.</p>' % ", ".join('<a href="%s.html">%s</a>' % (c["slug"], c["nombre"]) for c in CIRUGIAS_NOON)
+
+
 fichas = ""
 for i, e in enumerate(ESPECIALISTAS):
     area = ("cirugia-plastica.html", "Ver cirugías") if e["area"] == "cirugia" else ("medicina-estetica.html", "Ver tratamientos")
     fichas += '''<section class="esp-ficha%s" id="%s"><figure class="rev">%s</figure><div class="texto rev">
-  <p class="ceja">%s</p><h2>%s</h2><p class="sub">%s</p>%s
+  <p class="ceja">%s</p><h2>%s</h2><p class="sub">%s</p>%s%s
   <div class="botones izq"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Agendar con %s</a><a class="boton" href="%s">%s</a></div>
 </div></section>''' % (" inv" if i % 2 else "", e["slug"], foto_esp(e), e["rol"], e["nombre"], e["bio"], lineas([(x,) for x in (e["detalle"] or DETALLE_ESP.get(e["slug"], []))]) if (e["detalle"] or DETALLE_ESP.get(e["slug"])) else "",
-                       wa("Hola, quiero agendar una valoración con %s en noon Clinic." % e["nombre"]), e["nombre"].split()[0] + " " + e["nombre"].split()[-1], area[0], area[1])
+                       lo_que_hace(e), wa("Hola, quiero agendar una valoración con %s en noon Clinic." % e["nombre"]), e["nombre"].split()[0] + " " + e["nombre"].split()[-1], area[0], area[1])
 pagina("especialistas.html", "Especialistas", "Conoce a los especialistas de noon Clinic: Dr. Fernando Ruiz, cirujano plástico, y Dra. Valeria Enciso, médica estética.",
        hero("seda-noche", "Especialistas", "Médicos especializados.<br>Decisiones <em>personales</em>.", "Te escuchamos antes de proponer, te explicamos sin dramatizar y decidimos contigo.")
        + en_corto("Quién te atiende, <em>en corto</em>.",
