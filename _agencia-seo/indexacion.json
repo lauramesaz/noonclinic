@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "urls": {
   "https://noon.clinic/": {
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-12-04"
+   "rastreo": "2026-12-08"
   },
   "https://noon.clinic/abdominoplastia": {
    "en_google": true,
@@ -159,7 +159,7 @@
   },
   "https://noon.clinic/breast-lift-with-implants-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -183,7 +183,7 @@
   },
   "https://noon.clinic/chemical-peel-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -387,7 +387,7 @@
   },
   "https://noon.clinic/facelift-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -429,7 +429,7 @@
   },
   "https://noon.clinic/hifu-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -545,7 +545,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-12-04"
+   "rastreo": "2026-12-08"
   },
   "https://noon.clinic/lipo-360-medellin": {
    "en_google": true,
@@ -758,8 +758,8 @@
    "rastreo": "2026-11-15"
   },
   "https://noon.clinic/nutrition-medellin": {
-   "en_google": true,
-   "estado": "Enviada e indexada",
+   "en_google": false,
+   "estado": "Rastreada: actualmente sin indexar",
    "grupo": "en",
    "rastreo": "2026-11-29"
   },
@@ -843,7 +843,7 @@
   },
   "https://noon.clinic/plastic-surgery-in-colombia-from-boston": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
@@ -903,7 +903,7 @@
   },
   "https://noon.clinic/prp-medellin": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
@@ -1009,6 +1009,12 @@
    "grupo": "paginas",
    "rastreo": "2026-11-24"
   },
+  "https://noon.clinic/seguro-de-viaje-para-operarse-en-el-exterior": {
+   "en_google": true,
+   "estado": "Enviada e indexada",
+   "grupo": "guias",
+   "rastreo": "2026-12-07"
+  },
   "https://noon.clinic/senales-de-alerta-al-operarse-en-el-exterior": {
    "en_google": true,
    "estado": "Enviada e indexada",
@@ -1059,7 +1065,7 @@
   },
   "https://noon.clinic/thigh-lift-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -1080,6 +1086,12 @@
    "estado": "Enviada e indexada",
    "grupo": "paginas",
    "rastreo": "2026-11-23"
+  },
+  "https://noon.clinic/travel-insurance-for-plastic-surgery-abroad": {
+   "en_google": true,
+   "estado": "Enviada e indexada",
+   "grupo": "en",
+   "rastreo": "2026-12-07"
   },
   "https://noon.clinic/traveling-with-a-companion-for-surgery-abroad": {
    "en_google": true,
@@ -1125,7 +1137,7 @@
   },
   "https://noon.clinic/what-to-pack-for-plastic-surgery-in-colombia": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -1137,7 +1149,7 @@
   },
   "https://noon.clinic/where-to-stay-in-medellin-to-recover-after-surgery": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
