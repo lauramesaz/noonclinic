@@ -47,4 +47,7 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 - 2026-12-07 · 1 Redactor (ES) y 2 Adaptador (EN) · **Cierre que repite el gancho de la entrada y contraste "X, no Y" en el cuerpo** (`seguro-de-viaje-para-operarse-en-el-exterior` / `travel-insurance-for-plastic-surgery-abroad`: "documentos, no explicaciones de memoria" / "paperwork rather than your memory"; cierre con "antes de reservar el tiquete" / "before you book the ticket", ya dicho en la entrada). Cerrar con una acción nueva.
 
+- 2026-12-09 · 2 Adaptador (EN) · **"actually" en la entrada y apertura con "X doesn't… It…"** (`plastic-surgery-in-colombia-from-boston`: "Safety doesn't depend on the country. It depends on…", "WhatsApp is for information, not approvals"). Decir la afirmación una vez.
+- 2026-12-09 · 1 Redactor (ES) · **Cierre de entrada tipo folleto** ("la ruta, los tiempos y la vuelta a casa claros"). Escribirlo como lo diría una persona.
+
 ## Resueltas
