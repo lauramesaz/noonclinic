@@ -1,17 +1,17 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-10",
  "urls": {
   "https://noon.clinic/": {
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-12-08"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/abdominoplastia": {
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/abdominoplastia-en-colombia-viniendo-de-estados-unidos": {
    "en_google": true,
@@ -125,7 +125,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-12-01"
+   "rastreo": "2026-12-10"
   },
   "https://noon.clinic/brazilian-butt-lift-medellin": {
    "en_google": true,
@@ -159,13 +159,13 @@
   },
   "https://noon.clinic/breast-lift-with-implants-medellin": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
   "https://noon.clinic/breast-lift-without-implants-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -236,10 +236,10 @@
    "rastreo": "2026-10-03"
   },
   "https://noon.clinic/cirugia-plastica-en-medellin-desde-atlanta": {
-   "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "en_google": true,
+   "estado": "Enviada e indexada",
    "grupo": "guias",
-   "rastreo": ""
+   "rastreo": "2026-12-10"
   },
   "https://noon.clinic/cirugia-plastica-en-medellin-desde-miami": {
    "en_google": true,
@@ -269,7 +269,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-08"
   },
   "https://noon.clinic/collagen-biostimulators-medellin": {
    "en_google": true,
@@ -299,7 +299,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-14"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/criolipolisis-o-liposuccion-cual-te-conviene": {
    "en_google": true,
@@ -387,7 +387,7 @@
   },
   "https://noon.clinic/facelift-medellin": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
@@ -411,7 +411,7 @@
   },
   "https://noon.clinic/guides": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -429,7 +429,7 @@
   },
   "https://noon.clinic/hifu-medellin": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
@@ -437,7 +437,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/hilos-tensores-o-lifting-facial": {
    "en_google": true,
@@ -467,7 +467,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "en",
-   "rastreo": "2026-11-10"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/is-it-safe-to-get-plastic-surgery-in-colombia": {
    "en_google": true,
@@ -503,7 +503,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-14"
+   "rastreo": "2026-12-10"
   },
   "https://noon.clinic/laser-hair-removal-medellin": {
    "en_google": true,
@@ -527,7 +527,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/limpieza-facial-medica": {
    "en_google": true,
@@ -563,7 +563,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-17"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/lipoabdominoplasty-with-bbl-medellin": {
    "en_google": false,
@@ -575,7 +575,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/liposuccion": {
    "en_google": true,
@@ -605,25 +605,25 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/mamoplastia-de-aumento": {
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/mamoplastia-de-reduccion": {
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/manchas-y-melasma": {
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-08"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/manejo-medico-del-peso": {
    "en_google": true,
@@ -635,7 +635,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-14"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/mastopexia-con-implantes": {
    "en_google": true,
@@ -665,7 +665,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-12-01"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/melasma-por-que-aparece-y-como-se-trata": {
    "en_google": true,
@@ -707,7 +707,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/mini-abdominoplastia-o-abdominoplastia-completa": {
    "en_google": true,
@@ -755,11 +755,11 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-08"
   },
   "https://noon.clinic/nutrition-medellin": {
-   "en_google": false,
-   "estado": "Rastreada: actualmente sin indexar",
+   "en_google": true,
+   "estado": "Enviada e indexada",
    "grupo": "en",
    "rastreo": "2026-11-29"
   },
@@ -791,7 +791,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-08"
   },
   "https://noon.clinic/otra-ciudad": {
    "en_google": true,
@@ -803,7 +803,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/papada-sin-cirugia": {
    "en_google": true,
@@ -1001,7 +1001,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/seguridad": {
    "en_google": true,
@@ -1055,7 +1055,7 @@
    "en_google": true,
    "estado": "Enviada e indexada",
    "grupo": "paginas",
-   "rastreo": "2026-11-15"
+   "rastreo": "2026-12-09"
   },
   "https://noon.clinic/thanksgiving-plastic-surgery-trip-medellin": {
    "en_google": true,
@@ -1065,13 +1065,13 @@
   },
   "https://noon.clinic/thigh-lift-medellin": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
   "https://noon.clinic/thread-lift-medellin": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -1149,7 +1149,7 @@
   },
   "https://noon.clinic/where-to-stay-in-medellin-to-recover-after-surgery": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
