@@ -24,9 +24,9 @@ costos ocultos y mala coordinación. noon ya tiene guías para casi todo eso. Po
    - "qué costos no incluye el precio de una cirugía en Colombia" (revisar antes `de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia`). Ninguna cifra que no esté en `hechos.md`.
 2. **No escribir más páginas de ciudad de EE. UU. ni nuevos pares ES/EN que repitan una página existente.** En enero (T11)
    naziseo une las 6 de ciudades en una guía "desde EE. UU." y los 5 pares repetidos en inglés.
-3. **No escribir de toxina botulínica, ácido hialurónico, bioestimuladores ni melasma** hasta que Laura decida el reparto
-   con Skin Haus (T12). Mientras tanto, la estética de noon solo se mejora en lo que se compara con cirugía (hilos o lifting,
-   criolipólisis o lipo, lipopapada sin cirugía).
+3. **La medicina estética en Medellín pesa igual que la cirugía (Laura, 11-dic-2026).** Se puede escribir y mejorar sobre toxina
+   botulínica, ácido hialurónico, bioestimuladores, melasma y los demás tratamientos de noon, siempre con `dueno.py` primero:
+   si la búsqueda ya tiene dueña, se mejora esa página y no se crea otra.
 
 ## ORDEN DEL 13-NOV-2026 (Laura): FRENAR páginas nuevas parecidas a las que ya existen
 
