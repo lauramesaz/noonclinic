@@ -50,4 +50,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 - 2026-12-09 · 2 Adaptador (EN) · **"actually" en la entrada y apertura con "X doesn't… It…"** (`plastic-surgery-in-colombia-from-boston`: "Safety doesn't depend on the country. It depends on…", "WhatsApp is for information, not approvals"). Decir la afirmación una vez.
 - 2026-12-09 · 1 Redactor (ES) · **Cierre de entrada tipo folleto** ("la ruta, los tiempos y la vuelta a casa claros"). Escribirlo como lo diría una persona.
 
+- 2026-12-11 · 1 Redactor (ES) · **H2 con contraste "X, no Y" y cierre que repite la entrada** (`hilos-tensores-que-esperar-y-cuanto-dura-el-efecto`: "se apaga de a poco, no de un día para otro"; "No es X:" en FAQ). Además causas sin fuente ("suele ser la diferencia", "es probable"): decir solo lo que dice la fuente.
+
 ## Resueltas
