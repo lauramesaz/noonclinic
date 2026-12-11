@@ -9,6 +9,25 @@ pareja ES + EN, alternando con K (ver `RUTINA.md`).**
 **Desde el 7-nov-2026 solo se escriben temas `colombia`** (`INSTRUCCIONES.md` §0). Las secciones A–E
 ya están publicadas y se quedan como están.
 
+## Prioridad del plan (naziseo, desde el 11-dic-2026)
+
+Sale del plan de 6 meses del 10-dic-2026 (32 búsquedas de pacientes extranjeros y 28 desde Medellín). Lo que más temen los
+pacientes que vienen de afuera: cirujano falso, infecciones (CDC, jun-2026), trombos al volar, quedarse sin control al volver,
+costos ocultos y mala coordinación. noon ya tiene guías para casi todo eso. Por eso, sin romper la ORDEN del 13-nov
+(una pieza nueva solo si `dueno.py` dice que la búsqueda está libre):
+
+1. **Primero las preguntas largas de pacientes que aún no tienen dueña.** Antes de cada una: `python3 _agencia-seo/dueno.py "<pregunta>"`.
+   Candidatas (revisar una por una; si ya tiene dueña, se mejora esa página y no se escribe otra):
+   - "cómo verificar que un cirujano plástico en Colombia es real" (si sale libre; si no, mejorar la dueña con los pasos ReTHUS, SCCP y quirófano habilitado).
+   - "riesgo de trombosis al volar después de una cirugía plástica" (revisar antes `cuando-puedo-volar-despues-de-una-lipo`).
+   - "qué pasa si tengo una complicación al volver a Estados Unidos" (revisar antes `controles-despues-de-operarme-en-colombia-al-volver-a-estados-unidos`).
+   - "qué costos no incluye el precio de una cirugía en Colombia" (revisar antes `de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia`). Ninguna cifra que no esté en `hechos.md`.
+2. **No escribir más páginas de ciudad de EE. UU. ni nuevos pares ES/EN que repitan una página existente.** En enero (T11)
+   naziseo une las 6 de ciudades en una guía "desde EE. UU." y los 5 pares repetidos en inglés.
+3. **No escribir de toxina botulínica, ácido hialurónico, bioestimuladores ni melasma** hasta que Laura decida el reparto
+   con Skin Haus (T12). Mientras tanto, la estética de noon solo se mejora en lo que se compara con cirugía (hilos o lifting,
+   criolipólisis o lipo, lipopapada sin cirugía).
+
 ## ORDEN DEL 13-NOV-2026 (Laura): FRENAR páginas nuevas parecidas a las que ya existen
 
 Search Console (11-oct a 7-nov): 186 páginas, 8 clics, ninguna búsqueda sin la marca en primera página y 10 búsquedas
