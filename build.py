@@ -1172,7 +1172,7 @@ FAQ_ESP = [
      "La valoración es con el especialista del área: el Dr. Fernando Ruiz si lo que buscas es una cirugía, y la Dra. Valeria Enciso si es un tratamiento de medicina "
      "estética. Si no sabes cuál te conviene, escríbenos por WhatsApp con lo que quieres mejorar y te orientamos para agendar con quien corresponde."),
 ]
-VALERIA_PRINCIPAL = "https://theskinhaus.com.co/dra-valeria-enciso"
+VALERIA_PRINCIPAL = DOMINIO + "/especialistas#valeria-enciso"   # 12-dic-2026: su ficha en noon (noon y The Skin Haus son empresas distintas; no se enlazan)
 
 
 def persona_ld(e):
@@ -1188,8 +1188,8 @@ def persona_ld(e):
             "workLocation": {"@type": "Place", "name": "noon Clinic · Torre Médica El Tesoro 2, consultorio 1860", "address": CLINICA_LD["address"]},
             "knowsAbout": [x["nombre"] for x in (CIRUGIAS_NOON if e["area"] == "cirugia" else TRATAMIENTOS)],
             **({"image": DOMINIO + "/" + "assets/equipo/%s.jpg" % e["slug"]} if os.path.exists(os.path.join(AQUI, "assets", "equipo", e["slug"] + ".jpg")) else {}),
-            # 7-dic-2026 (Laura: "ejecuta todo" → su nombre debe llevar a The Skin Haus): solo en los datos invisibles, su página principal es la de Pereira.
-            **({"mainEntityOfPage": VALERIA_PRINCIPAL, "sameAs": [VALERIA_PRINCIPAL, "https://www.instagram.com/dra.valeriaenciso/"]} if not cx else {})}
+            # 12-dic-2026: su página principal es su ficha en noon y sameAs solo sus perfiles personales (Laura, 11-dic: noon y The Skin Haus son empresas distintas).
+            **({"mainEntityOfPage": DOMINIO + "/especialistas", "sameAs": ["https://www.instagram.com/dra.valeriaenciso/"]} if not cx else {})}
 
 
 def lo_que_hace(e):
