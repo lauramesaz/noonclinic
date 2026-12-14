@@ -25,7 +25,9 @@ def script(mensajes):
     if (!/^https:\/\/wa\.me\/\d/.test(h)) return;
     var fila = a.closest(".pr-cx[data-slug]");
     var cx = fila ? fila.getAttribute("data-slug") : document.body.getAttribute("data-cx") || "";
-    var t = "text=" + encodeURIComponent(M[cx] || M[""]);
+    // 14-dic-2026: conserva el código de la página "(ref. NO-XXX)" que va al final del mensaje (codigos_wa.py)
+    var ref = (h.match(/(%%20|\+)(\(|%%28)ref\.(%%20|\+)[A-Z0-9-]+(\)|%%29)/) || [""])[0];
+    var t = "text=" + encodeURIComponent(M[cx] || M[""]) + ref;
     var nuevo = /[?&]text=/.test(h) ? h.replace(/([?&])text=[^&]*/, "$1" + t) : h + (h.indexOf("?") > -1 ? "&" : "?") + t;
     if (nuevo !== h) a.setAttribute("href", nuevo);
   }

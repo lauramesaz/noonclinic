@@ -1564,6 +1564,12 @@ print("Página de la bio de Instagram: %s." % _ig(sys.modules[__name__]))
 from guias import generar as _guias
 print("Guías internacionales: %d." % _guias(sys.modules[__name__]))
 
+# ================================================================ CÓDIGO DE PÁGINA EN WHATSAPP (14-dic-2026; ver codigos_wa.py)
+# Al final, sobre el HTML ya escrito (las fechas del sitemap ya se calcularon): "(ref. NO-XXX)" al final de cada mensaje.
+import codigos_wa as _CW
+_cw = _CW.poner(AQUI, guias=[g["slug"] + ".html" for g in G.leer()])
+print("Códigos de WhatsApp: %d códigos en %d páginas." % (len(_cw), sum(len(v) for v in _cw.values())))
+
 print("Listo. %d páginas · %d cirugías · %d tratamientos · %d preguntas." % (len(HECHAS), len(CIRUGIAS_NOON), len(TRATAMIENTOS), len(FAQ_NOON)))
 
 # ================================================================ CAPACITACIÓN COMERCIAL (interna, con código)
