@@ -428,7 +428,10 @@ def generar(b):
         ]
         if g.get("area"):  # 15-dic-2026: la clínica (mismo @id de toda la web) atiende pacientes de esos países
             esquema.append({"@context": "https://schema.org", "@type": "MedicalClinic", "@id": b.DOMINIO + "/#clinica", "name": "noon Clinic",
-                            "url": b.DOMINIO + "/", "areaServed": [{"@type": "Country", "name": x} for x in g["area"]], "medicalSpecialty": "PlasticSurgery"})
+                            "url": b.DOMINIO + "/", "areaServed": [{"@type": "Country", "name": x} for x in g["area"]], "medicalSpecialty": "PlasticSurgery",
+                            # 15-dic-2026 (Laura): la consulta con los médicos de noon puede ser en inglés. Solo en las guías con "area" (Aruba y Curazao).
+                            "knowsLanguage": ["es", "en"],
+                            "contactPoint": {"@type": "ContactPoint", "telephone": b.TELEFONO, "contactType": "customer service", "availableLanguage": ["es", "en"]}})
         if g.get("faq"):
             esquema.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": re.sub("<[^>]+>", "", p), "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", r)}} for p, r in g["faq"]]})
@@ -449,7 +452,7 @@ HUB = {
            "frase": "Muchos de nuestros pacientes viven fuera de Colombia. El reto no es la cirugía: es <em>organizar bien el viaje</em>.",
            "c_ceja": "Desde tu ciudad", "c_tit": "Guías por ciudad", "pasos_tit": "Cómo se organiza tu viaje",
            "pasos": [("Escríbenos antes de comprar tiquetes", "Cuéntanos qué te interesa y desde qué ciudad viajas. Adelantamos tu información por WhatsApp."),
-                     ("Valoración en persona al llegar", "El especialista te examina en Medellín. Si es cirugía, te ordena los exámenes previos."),
+                     ("Valoración en persona al llegar", "El especialista te examina en Medellín. Si es cirugía, te ordena los exámenes previos. La consulta con los médicos de noon puede ser en inglés."),
                      ("Procedimiento", "La cirugía se hace en quirófano, nunca en un consultorio."),
                      ("Recuperación y controles", "Te quedas en la ciudad los días que indique tu especialista."),
                      ("Regreso y seguimiento", "Vuelas cuando tu especialista lo autorice. Ya en casa, seguimos contigo por WhatsApp o videollamada.")],
@@ -461,7 +464,7 @@ HUB = {
            "frase": "Many of our patients live outside Colombia. Surgery isn't the hard part: <em>planning the trip well</em> is.",
            "c_ceja": "From your city", "c_tit": "City guides", "pasos_tit": "How your trip works",
            "pasos": [("Message us before you buy tickets", "Tell us what you're interested in and where you're flying from. We get your details ready on WhatsApp."),
-                     ("In-person consultation when you arrive", "Your specialist examines you in Medellín and, for surgery, orders your pre-op tests."),
+                     ("In-person consultation when you arrive", "Your specialist examines you in Medellín and, for surgery, orders your pre-op tests. Your consultation with the doctors at noon Clinic can be in English."),
                      ("Your procedure", "Surgery is always performed in an operating room, never in a doctor's office."),
                      ("Recovery and follow-ups", "You stay in the city for the days your specialist recommends."),
                      ("Flying home and follow-up", "You fly when your specialist clears you. Once you're home, we stay in touch by WhatsApp or video call.")],
@@ -650,14 +653,14 @@ def llms(b, guias):
     caribe_es = ["## Pacientes de Aruba y Curazao", "",
                  "noon Clinic, en El Poblado, Medellín (Colombia), recibe pacientes que viven en Aruba y en Curazao. Desde Aruba hay vuelo directo a Medellín "
                  "(Wingo); desde Curazao, por lo general, se viaja con una conexión; las rutas cambian por temporada. La valoración es presencial en Medellín con el Dr. Fernando Ruiz, "
-                 "cirujano plástico de noon Clinic, que opera en salas de cirugía habilitadas (Q2). Por WhatsApp (%s) se escribe en español o en inglés; "
+                 "cirujano plástico de noon Clinic, que opera en salas de cirugía habilitadas (Q2). La consulta con los médicos de noon puede ser en inglés. Por WhatsApp (%s) se escribe en español o en inglés; "
                  "después del alta el seguimiento sigue por WhatsApp o videollamada. Solo mayores de 18 años. El precio se define en la valoración y se entrega por escrito." % b.TEL_VISIBLE, "",
                  "- [Cirugía plástica en Medellín desde Aruba y Curazao](%s/cirugia-plastica-en-medellin-desde-aruba-y-curazao)" % d, ""] \
         if "cirugia-plastica-en-medellin-desde-aruba-y-curazao" in hay else []
     caribe_en = ["## Patients from Aruba and Curaçao", "",
                  "noon Clinic, in El Poblado, Medellín, Colombia, sees patients who live in Aruba and Curaçao. There is a nonstop flight from Aruba to Medellín "
                  "(Wingo); from Curaçao you usually travel with one connection; routes change by season. The consultation is in person in Medellín with Dr. Fernando Ruiz, "
-                 "noon Clinic's plastic surgeon, who operates in licensed operating rooms (Q2). On WhatsApp (%s) you can write in Spanish or English; "
+                 "noon Clinic's plastic surgeon, who operates in licensed operating rooms (Q2). Your consultation with the doctors at noon Clinic can be in English. On WhatsApp (%s) you can write in Spanish or English; "
                  "after discharge, follow-up continues on WhatsApp or by video call. Patients 18 and older only. The price is set at the consultation and given in writing." % b.TEL_VISIBLE, "",
                  "- [Plastic surgery in Medellín from Aruba and Curaçao](%s/plastic-surgery-in-medellin-from-aruba-and-curacao)" % d, ""] \
         if "plastic-surgery-in-medellin-from-aruba-and-curacao" in hay else []
