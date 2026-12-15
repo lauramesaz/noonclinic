@@ -2,7 +2,7 @@
 
 Lo actualiza cada mañana la agencia con el usuario robot de Search Console (solo lectura). build.py usa indexacion.json para darles más enlaces internos a las que Google todavía no tiene.
 
-## Revisión del 2026-12-11
+## Revisión del 2026-12-15
 
 **Total:** 176 de 194 páginas en Google.
 
@@ -12,8 +12,8 @@ Lo actualiza cada mañana la agencia con el usuario robot de Search Console (sol
 
 ## Por qué no están las demás
 
-- Descubierta: actualmente sin indexar: 10
-- Google no reconoce esta URL: 8
+- Google no reconoce esta URL: 13
+- Descubierta: actualmente sin indexar: 5
 
 ### Faltan · Páginas en inglés (18)
 
