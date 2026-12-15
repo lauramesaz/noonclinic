@@ -371,7 +371,16 @@ def generar(b):
         msj = (t["wa"] % nombre_ciudad) if nombre_ciudad else t["wa_gen"]
         procs = [x for x in (enlace_proc(s, g["lang"]) for s in g.get("procedimientos", [])) if x]
         rel = relacionadas(g)
-        cuerpo = b.hero(g.get("fondo", "seda-horizonte"), g["ceja"], g["h1"], g.get("intro", ""))
+        # T29a (15-dic-2026): "arriba" = línea bajo la entrada que lleva a la página dueña cuando Google trae a quien no es el público de
+        # la guía (ej. "¿Vives en Colombia?…"); "cta_arriba" = botón de WhatsApp en la primera pantalla (el código lo pone codigos_wa.py).
+        arriba = '<p class="pista rev">%s</p>' % g["arriba"] if g.get("arriba") else ""
+        if g.get("cta_arriba"):
+            # misma tarjeta de vidrio de las fichas (.hc): en celular la portada se ajusta y el botón queda a la vista sin tapar el menú
+            en = g["lang"] == "en"
+            arriba += '<div class="hc"><div class="hc-tarjeta"><a class="boton lleno" href="%s" target="_blank" rel="noopener">%s</a><p class="hc-nota">%s</p></div></div>' % (
+                b.wa(en=en), "Message us on WhatsApp" if en else "Escribir por WhatsApp",
+                "We reply on WhatsApp within minutes, during business hours." if en else "Te respondemos en minutos por WhatsApp, en horario de atención.")
+        cuerpo = b.hero(g.get("fondo", "seda-horizonte"), g["ceja"], g["h1"], g.get("intro", ""), "alto" if arriba else "medio", arriba)
         cuerpo += '''<section class="sec marfil articulo-sec"><div class="sec-in solo articulo">
   <p class="art-meta"><a href="%s">%s</a> · %s · %s %s</p>
   %s

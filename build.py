@@ -982,7 +982,7 @@ pagina("cirugia-plastica.html", "Cirugía plástica", "Cirugía plástica en noo
        hero("seda-burdeos", "Cirugía plástica", "Cirugía plástica<br>en <em>Medellín</em>.", "Con criterio: cada cirugía empieza entendiendo qué quieres lograr y qué quieres preservar.", "alto")
        + en_corto("Cirugía plástica, <em>en corto</em>.",
                   "En noon Clinic, en Medellín, las cirugías plásticas las valora y las opera el Dr. Fernando Ruiz, cirujano plástico: %d cirugías de rostro, "
-                  "senos, contorno corporal, combinadas e íntima. La valoración es presencial en la %s, y la cirugía se hace en salas de cirugía "
+                  "senos, contorno corporal (como la <a href=\"liposuccion.html\">liposucción en Medellín</a>), combinadas e íntima. La valoración es presencial en la %s, y la cirugía se hace en salas de cirugía "
                   "habilitadas (%s), nunca en un consultorio. El precio depende de tu caso: lo recibes por escrito, con tu plan, después de la valoración." % (
                       len(CIRUGIAS_NOON), SEDE_CORTA, SEDE_QX))
        + filtro_hub(CATEGORIAS_CX, "Busca una cirugía: nariz, abdomen, senos…")
@@ -995,6 +995,60 @@ pagina("cirugia-plastica.html", "Cirugía plástica", "Cirugía plástica en noo
        + cierre(), alterna=FE.HUB_CX if FE.FICHAS_EN else None)
 
 # ================================================================ UNA PÁGINA POR CIRUGÍA
+# 15-dic-2026: /liposuccion es la página principal de "liposucción en Medellín". Refuerzo: entrada en palabras de paciente, tabla para comparar con las
+# otras opciones publicadas, lipo ultrasónica/VASER/láser explicada con la ASPS sin decir que noon la ofrece, y preguntas reales.
+# Va aquí y no en datos_noon_seo.py para no cambiar la huella ?v= de todas las páginas (build.py no entra en _HUELLA).
+# Datos: fichas publicadas (datos de cada procedimiento) y _agencia-seo/hechos.md. Sin precios de cirugía ni promesas.
+_ASPS_LIPO = "https://www.plasticsurgery.org/cosmetic-procedures/liposuction"
+_TABLA_LIPO = ('<div class="tabla-caja rev"><table><thead><tr><th>Opción</th><th>Para qué sirve</th><th>Cómo se hace</th><th>Incapacidad aprox.</th><th>Resultado final</th></tr></thead><tbody>'
+               '<tr><td>Liposucción</td><td>Grasa localizada en una o varias zonas</td><td>Cirugía de 2 a 5 horas, con anestesia general o raquídea</td><td>2 a 3 semanas</td><td>3 a 6 meses</td></tr>'
+               '<tr><td><a href="lipo-360.html">Lipo 360</a></td><td>Abdomen, cintura y espalda en una sola cirugía</td><td>Cirugía de 2 a 5 horas, con anestesia general o raquídea</td><td>2 a 3 semanas</td><td>3 a 6 meses</td></tr>'
+               '<tr><td><a href="abdominoplastia.html">Abdominoplastia</a></td><td>Piel que sobra, grasa y músculo del abdomen</td><td>Cirugía de 3 a 4 horas, con anestesia general</td><td>2 a 3 semanas</td><td>6 a 12 meses</td></tr>'
+               '<tr><td><a href="criolipolisis.html">Criolipólisis</a></td><td>Grasa localizada en una zona puntual, si prefieres no operarte</td><td>Sin cirugía: frío controlado, de 1 a 3 sesiones por zona</td><td>Sin incapacidad</td><td>Entre la semana 8 y la 12</td></tr>'
+               '</tbody></table></div>')
+REFUERZO_FICHA = {
+    "liposuccion": {
+        "intro": ("Saca la grasa que no cede con dieta ni ejercicio en abdomen, cintura, espalda, brazos o muslos. Es para ti si tu peso está "
+                  "estable y tu piel es firme; para bajar de peso o tensar piel suelta, la lipo no sirve."),
+        "texto_especialista": "Tu valoración es con el mismo cirujano que te opera: cirujano plástico, estético y reconstructivo.",
+        # el plegable viejo "Las técnicas que describe la ASPS" repite la sección nueva de técnicas: se quita solo en esta ficha
+        "quitar_todo": ["Las técnicas que describe la ASPS"],
+        "secciones": [
+            ("Compara", "¿Lipo u <em>otra opción</em>?", _TABLA_LIPO
+             + '<p class="pista rev">Equipo médico de noon. Son los tiempos de guía de cada ficha; los exactos te los da tu cirujano en la valoración.</p>', "",
+             "Para la grasa localizada hay más de un camino. Así se comparan las opciones que hacemos en noon.", "compara"),
+            ("Técnicas", "Lipo ultrasónica, <em>VASER</em> o láser",
+             '<p class="sub rev">¿Llegaste buscando lipo ultrasónica o VASER? Son técnicas de la misma cirugía: según la <a href="%s/procedure">ASPS</a>, '
+             'la de ultrasonido usa vibraciones que generan energía para disolver la grasa antes de aspirarla, la VASER es una versión más reciente de '
+             'esa técnica y la de láser hace lo mismo con un láser.</p>'
+             '<p class="sub rev">Esa energía trae un riesgo propio: entre los riesgos de la lipo, la <a href="%s/safety">ASPS</a> nombra la quemadura '
+             'térmica con la técnica de ultrasonido. Qué técnica conviene en tu caso, y con cuál trabaja el Dr. Fernando Ruiz, te lo explica él '
+             'en la valoración presencial, después de examinarte.</p>' % (_ASPS_LIPO, _ASPS_LIPO), "marfil", "", "tecnicas"),
+        ],
+        "faq": [
+            ("¿Cuándo se ve el resultado de la liposucción?",
+             'La hinchazón baja despacio, así que el resultado final se ve entre los 3 y los 6 meses, como tiempo de guía; en cada control tu cirujano '
+             'revisa cómo vas. Lo explicamos paso a paso en <a href="liposuccion-cuando-se-ve-el-resultado-final.html">cuándo se ve el resultado final de la lipo</a>.'),
+            ("¿Quién no es buena candidata para una liposucción?",
+             'Según la <a href="%s/candidates">ASPS</a>, la mejor candidata está cerca de su peso ideal, con piel firme y elástica, buena salud '
+             'y sin fumar ni vapear. Si lo que buscas es bajar de peso o tensar piel flácida, la lipo no es para ti. La indicación final la da tu '
+             'cirujano en la valoración.' % _ASPS_LIPO),
+            ("¿Qué riesgos tiene la liposucción?",
+             'Como toda cirugía, tiene riesgos. La <a href="%s/safety">ASPS</a> nombra, entre otros, los de la anestesia, morados e inflamación, '
+             'infección, contornos irregulares, cambios en la sensibilidad, trombosis venosa profunda y, con la técnica de ultrasonido, quemaduras '
+             'térmicas. Antes de decidir, tu cirujano te los explica uno a uno y firmas un consentimiento informado.' % _ASPS_LIPO),
+            ("¿Cómo sé si la clínica está habilitada?",
+             'En el <a href="https://prestadores.minsalud.gov.co/habilitacion/">REPS</a>, el registro oficial del Ministerio de Salud, consultas si la '
+             'clínica o la sede quirúrgica está habilitada. En noon, la lipo se hace siempre en salas de cirugía habilitadas (Q2), nunca en un consultorio.'),
+        ],
+    },
+}
+for _s, _r in REFUERZO_FICHA.items():
+    CX_N[_s]["faq_nuevas"] = list(CX_N[_s].get("faq_nuevas", [])) + _r["faq"]
+    CX_N[_s].update({k: v for k, v in _r.items() if k not in ("faq", "quitar_todo")})
+    if _r.get("quitar_todo"):
+        CX_N[_s]["todo"] = [t for t in CX_N[_s].get("todo", []) if t[0] not in _r["quitar_todo"]]
+
 for c in CIRUGIAS_NOON:
     cat_n, cat_d, f = CAT_CX[c["cat"]]
     f = FONDO_ITEM[c["slug"]]
@@ -1002,16 +1056,17 @@ for c in CIRUGIAS_NOON:
     otras = [x for x in CIRUGIAS_NOON if x["cat"] == c["cat"] and x["slug"] != c["slug"]]
     msj = "Hola, quiero agendar mi valoración para %s en noon Clinic." % c["nombre"].lower()
     pagina(c["slug"] + ".html", c["nombre"], c["corto"],
-           hero(f, "Cirugía plástica · " + cat_n, c.get("h1") or c["nombre"] + " en <em>Medellín</em>", c["corto"], "alto", accion_hero(c, True, "Dr. Fernando Ruiz", msj))
+           hero(f, "Cirugía plástica · " + cat_n, c.get("h1") or c["nombre"] + " en <em>Medellín</em>", c.get("intro") or c["corto"], "alto", accion_hero(c, True, "Dr. Fernando Ruiz", msj))
            + datos_barra([("Duración", d[0]), ("Anestesia", d[1]), ("Incapacidad aprox.", d[2]), ("Resultado final", d[3])])
-           + subnav([("que-es", "Qué es"), ("para-ti", "Para ti"), ("recuperacion", "Recuperación")] + ([("todo", "Antes de decidir")] if c.get("todo") else []) + [("precio", "Precio"), ("especialista", "Especialista"), ("preguntas", "Preguntas")])
+           + subnav([("que-es", "Qué es"), ("para-ti", "Para ti")] + [(x[5], x[0]) for x in c.get("secciones", [])] + [("recuperacion", "Recuperación")] + ([("todo", "Antes de decidir")] if c.get("todo") else []) + [("precio", "Precio"), ("especialista", "Especialista"), ("preguntas", "Preguntas")])
            + corto_cx(c)
            + frase("El procedimiento", c["que_es"][0], c["que_es"][1] if len(c["que_es"]) > 1 else "", "media", sid="que-es")
            + seccion("Es para ti si", "Lo que buscas", lineas([(x,) for x in c["ideal"]]) + '<p class="pista rev">La indicación final la da tu cirujano en la valoración.</p>' + ver_tambien(c), sid="para-ti")
+           + "".join(seccion(*x) for x in c.get("secciones", []))
            + seccion("Recuperación", "Paso a paso", linea_tiempo(c["recuperacion"]) + '<p class="pista rev">Tiempos de guía. Tu cirujano te da los exactos.</p>', sid="recuperacion")
            + todo_sobre(c)
            + bloque_precio(c)
-           + bloque_especialista("cirugia", "Tu valoración de %s es con el especialista que te opera." % c["nombre"].lower())
+           + bloque_especialista("cirugia", c.get("texto_especialista") or "Tu valoración de %s es con el especialista que te opera." % c["nombre"].lower())
            + seccion("Preguntas", "Sobre " + c["nombre"].lower(), faq([("", q, r, []) for q, r in preguntas_cx(c)]) + '<a class="enlace rev" href="preguntas-frecuentes.html">Todas las preguntas</a>' + ACTUALIZADO, "marfil", sid="preguntas")
            + G.bloque_lecturas(G.de_procedimiento(GUIAS, c["slug"]), "Blog", "Lecturas <em>relacionadas</em>.", sid="lecturas")
            + (seccion("También en " + cat_n.lower(), "Otras cirugías", catalogo(otras, "cx")) if otras else "")
@@ -1031,13 +1086,43 @@ for k, n, d, f in CATEGORIAS_ME:
     if k == "tecnologias":  # la landing de criolipólisis no está en el catálogo: se suma como una fila más
         cat_html = cat_html.replace("</ul>", FILA_CRIO + "</ul>")
     bloques_me += '<section class="sec cat-bloque" id="%s"><div class="sec-in"><header class="sec-cab"><p class="ceja rev">Medicina estética</p><h2 class="rev">%s</h2><p class="sub rev">%s</p></header><div class="sec-cuerpo">%s</div></div></section>' % (k, n, d, cat_html)
+# T28a (15-dic-2026): /medicina-estetica para "medicina estética en Medellín": para quién sí y para quién no, cada dato con su fuente.
+_FDA_RELLENOS = "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers"
+_AAD_FIRMEZA = "https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin"
+PARA_QUIEN_ME = lineas([
+    ("Sí: buscas un cambio sutil, sin cirugía",
+     'Suavizar líneas de expresión, devolver volumen o mejorar la calidad de tu piel. La <a href="https://www.plasticsurgery.org/cosmetic-procedures/botulinum-toxin">ASPS</a> '
+     'explica que la toxina botulínica reduce de forma temporal las líneas finas, y la <a href="https://www.fda.gov/consumers/articulos-para-el-consumidor-en-espanol/que-hacer-y-que-no-hacer-con-los-rellenos-dermicos-para-las-arrugas-los-labios-y-otras-partes">FDA</a>, '
+     'la agencia de salud de EE. UU., recuerda que el ácido hialurónico es un relleno temporal.'),
+    ("Sí: estás sana, no fumas y esperas resultados realistas",
+     'Es el perfil que describe la <a href="https://www.plasticsurgery.org/cosmetic-procedures/dermal-fillers/candidates">ASPS</a> para los rellenos. Si buscas tensar la piel, '
+     'la <a href="%s">AAD</a> dice que el resultado es mejor si mantienes un peso saludable, te proteges del sol y la flacidez es poca.' % _AAD_FIRMEZA),
+    ("No por ahora: estás embarazada o lactando",
+     'La <a href="%s">FDA</a> aclara que no se conoce la seguridad de los rellenos en esa etapa, y la '
+     '<a href="https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-preparation">AAD</a> pide contarle al médico si hay embarazo antes de la toxina botulínica.' % _FDA_RELLENOS),
+    ("No por ahora: tienes la piel inflamada o con infección en la zona",
+     'Según la <a href="%s">FDA</a>, el relleno se aplaza hasta controlar la inflamación.' % _FDA_RELLENOS),
+    ("Otra opción: lo que te molesta es mucha piel suelta",
+     'La <a href="%s">AAD</a> advierte que el tensado sin cirugía puede no servir, y la '
+     '<a href="https://www.plasticsurgery.org/news/articles/say-goodbye-to-turkey-neck-reclaiming-your-neckline-with-plastic-surgery">ASPS</a> explica que los tratamientos '
+     'no invasivos dan resultados sutiles que no igualan a la cirugía. En ese caso te valora el <a href="especialistas.html#fernando-ruiz">Dr. Fernando Ruiz</a>, cirujano plástico.' % _AAD_FIRMEZA),
+    ("Siempre: con médico y producto con registro",
+     'Los <a href="https://www.cdc.gov/botulism/prevention/botulinum-toxin-injections.html">CDC</a> piden que la toxina botulínica la aplique un profesional de la salud '
+     'con licencia y que el producto venga de una fuente autorizada; en Colombia, el <a href="https://www.invima.gov.co/alertas-sanitarias/botulinum-toxin-type-a-cosmetic">INVIMA</a> '
+     'pide verificar el registro sanitario antes de usarlo.'),
+])
 pagina("medicina-estetica.html", "Medicina estética", "Medicina estética en noon Clinic: toxina botulínica, ácido hialurónico, bioestimuladores, piel, láser, HIFU y bienestar.",
-       hero("seda-champan", "Medicina estética", "Medicina estética<br>en <em>Medellín</em>.", "Realzar lo tuyo, sin cambiar quién eres: tratamientos médicos no quirúrgicos.", "alto")
+       hero("seda-champan", "Medicina estética", "Medicina estética<br>en <em>Medellín</em>.",
+            "Tratamientos médicos sin cirugía para el rostro, la piel y el cuerpo, con la Dra. Valeria Enciso. Son para ti si buscas un cambio sutil; "
+            "si lo que quieres corregir pide cirugía, te lo decimos.", "alto",
+            '<div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Quiero mi valoración</a></div>' % wa())
        + en_corto("Medicina estética, <em>en corto</em>.",
                   "En noon Clinic, en Medellín, los tratamientos de medicina estética los valora y los hace la Dra. Valeria Enciso, médica estética: %d tratamientos "
                   "sin cirugía (inyectables, piel, tecnologías y bienestar), además de criolipólisis. Atiende en la %s. Cada tratamiento empieza con "
                   "una valoración para definir qué necesita tu piel y qué no; si un tratamiento no tiene sentido para ti, te lo decimos." % (len(TRATAMIENTOS), SEDE_CORTA))
-       + filtro_hub(CATEGORIAS_ME, "Busca un tratamiento: botox, manchas, láser…")
+       + seccion("Para quién", "Para quién sí y <em>para quién no</em>.", PARA_QUIEN_ME
+                 + '<p class="pista rev">Equipo médico de noon. La indicación final la da tu médica en la valoración.</p>', sid="para-quien")
+       + filtro_hub(CATEGORIAS_ME, "Busca un tratamiento: toxina botulínica, manchas, láser…")
        + cinta([t["nombre"] for t in TRATAMIENTOS], "suave")
        + bloques_me
        + bloque_especialista("estetica", "Cada tratamiento empieza con una valoración para definir qué necesita tu piel y qué no.")

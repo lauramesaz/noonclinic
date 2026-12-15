@@ -12,8 +12,9 @@ SEO = {
     'cirugia-plastica.html': ('Cirugía plástica en Medellín: rostro y cuerpo',
                                'Cirugía plástica en Medellín de rostro, senos y contorno corporal: rinoplastia, mamoplastia, lipo, abdominoplastia y más, siempre en quirófano habilitado.'),
     # medicina estética en Medellín
+    # 15-dic-2026 (T28a): sin la palabra de marca en la descripción; dice quién atiende y para quién sí y para quién no.
     'medicina-estetica.html': ('Medicina estética en Medellín, sin cirugía',
-                                'Bótox, ácido hialurónico, bioestimuladores, láser, HIFU, peelings y sueroterapia en Medellín. Cada plan parte de una valoración con la médica estética.'),
+                                'Medicina estética en Medellín con la Dra. Valeria Enciso: toxina botulínica, ácido hialurónico, bioestimuladores, láser y piel. Para quién sí y para quién no.'),
     # cirujano plástico en Medellín
     'especialistas.html': ('Cirujano plástico y médica estética en Medellín',
                             'Conoce al Dr. Fernando Ruiz, cirujano plástico, y a la Dra. Valeria Enciso, médica estética, del equipo noon Clinic en Medellín. La valoración es presencial.'),
@@ -69,8 +70,9 @@ SEO = {
     'ginecomastia.html': ('Ginecomastia en Medellín: pecho masculino',
                            'Cirugía para hombres que retira el exceso de tejido mamario y grasa del pecho, con liposucción, resección de la glándula o ambas. Te valoramos en Medellín.'),
     # liposucción en Medellín (13-nov-2026: la búsqueda real es "liposucción medellín"; antes "Lipo en Medellín: liposucción y lipoescultura")
+    # 15-dic-2026 (T29a): /liposuccion es la dueña de "liposucción en Medellín" (Google mostraba la guía de EE. UU.); el título se queda.
     'liposuccion.html': ('Liposucción en Medellín: lipo y lipoescultura',
-                          'Retira la grasa localizada de abdomen, cintura, espalda, brazos o muslos para definir el contorno. Moldea; no es para bajar de peso. Valoración en Medellín.'),
+                          'Liposucción en Medellín con el Dr. Fernando Ruiz, cirujano plástico: para quién sí y para quién no, recuperación, riesgos y valoración de $200.000.'),
     # lipotransferencia glútea en Medellín
     'lipotransferencia-glutea.html': ('Lipotransferencia glútea en Medellín (BBL)',
                                        'Transferencia de grasa a glúteos: se toma grasa de abdomen o espalda con lipo y, purificada, se pasa a los glúteos para dar volumen. Te valoramos en Medellín.'),
