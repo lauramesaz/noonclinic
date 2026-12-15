@@ -72,6 +72,8 @@ def codigo(ruta_rel, es_guia, en):
     if slug.startswith("promos/"):
         t = next((c for p, c in TEMAS if re.search(p, slug[7:])), "")
         return ("NO-P-" + t) if t else "NO-PROMO"
+    if re.search(r"aruba|curazao|curacao", slug):  # 15-dic-2026: pacientes de Aruba y Curazao, código propio
+        return "NO-CARIBE" + ("-EN" if en else "")
     t = next((c for p, c in TEMAS if re.search(p, slug)), "WEB")
     c = ("NO-G-" if es_guia else "NO-") + t + ("-EN" if en else "")
     return c[:12]

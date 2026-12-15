@@ -340,7 +340,7 @@ def pagina(archivo, titulo, descripcion, cuerpo, lang="es", alterna=None, esquem
 <script src="assets/noon.js?v=%(v)s" defer></script>
 </body>
 </html>
-""" % {"titulo": escape(titulo + (" · noon Clinic" if archivo != "index.html" else "")), "desc": escape(descripcion), "cuerpo": cuerpo,
+""" % {"titulo": escape(titulo + (" · noon Clinic" if archivo != "index.html" and not titulo.endswith(" · noon") else "")), "desc": escape(descripcion), "cuerpo": cuerpo,
        "fuentes": FUENTES, "precarga": precarga, "vista": " vista-nueva" if VISTA else "",
        "menu_cx": menu_cx, "menu_me": menu_me, "menu": menu, "v": V, "wa": wa(WA_EN if en else "Hola, quiero agendar mi cita de valoración en noon Clinic."), "tel": TELEFONO,
        "medicion": HEAD_MEDICION_WEB, "lang": lang, "seo": seo, "idioma": idioma, "menu_html": menu_html, "pie_html": pie_html % {"menu_cx": menu_cx, "menu_me": menu_me, "wa": wa(WA_EN if en else "Hola, quiero agendar mi cita de valoración en noon Clinic."), "tel": TELEFONO,
@@ -1212,6 +1212,7 @@ pagina("about-noon-clinic.html", "Plastic surgery clinic in Medellín, Colombia"
            ('<a href="plastic-surgery-medellin.html">Plastic surgery in Medellín, Colombia</a>', "The complete guide for international patients: doctors, procedures, trip, stay, safety and cost."),
            ('<a href="plastic-surgery-in-colombia-facts-and-figures.html">Plastic surgery in Colombia: 2026 facts and figures</a>', "ISAPS, Migración Colombia and ASPS figures, each with its source."),
            ('<a href="international-patients.html">International patients</a>', "How a trip to Medellín for surgery works, step by step."),
+           ('<a href="plastic-surgery-in-medellin-from-aruba-and-curacao.html">Plastic surgery in Medellín from Aruba and Curaçao</a>', "Nonstop from Aruba, usually one connection from Curaçao: dates, stay and who operates."),
            ('<a href="is-it-safe-to-get-plastic-surgery-in-colombia.html">Is it safe to get plastic surgery in Colombia?</a>', "What to check before you choose a clinic."),
            ('<a href="how-to-choose-a-plastic-surgeon-in-medellin.html">How to choose a plastic surgeon in Medellín</a>', "Credentials, operating rooms and red flags."),
            ('<a href="how-long-to-stay-in-colombia-after-plastic-surgery.html">How long to stay after surgery</a>', "Recovery time before you fly home."),
@@ -1286,7 +1287,8 @@ def lo_que_hace(e):
     """7-dic-2026: cada cirugía enlazada desde la ficha del Dr. Fernando Ruiz (y cada ficha de cirugía enlaza de vuelta a él)."""
     if e["area"] != "cirugia":
         return ""  # la Dra. Valeria queda como estaba
-    return '<p class="pista">Cirugías que valora y opera: %s.</p>' % ", ".join('<a href="%s.html">%s</a>' % (c["slug"], c["nombre"]) for c in CIRUGIAS_NOON)
+    return ('<p class="pista">Cirugías que valora y opera: %s.</p>' % ", ".join('<a href="%s.html">%s</a>' % (c["slug"], c["nombre"]) for c in CIRUGIAS_NOON)
+            + '<p class="pista">También recibe pacientes de fuera de Colombia: <a href="cirugia-plastica-en-medellin-desde-aruba-y-curazao.html">cirugía plástica en Medellín desde Aruba y Curazao</a>.</p>')
 
 
 fichas = ""
@@ -1504,6 +1506,8 @@ pagina("que-es-noon-clinic.html", "Qué es noon Clinic y dónde queda en Medell�
             "La valoración también es presencial en Medellín; te ayudamos a cuadrar las fechas de valoración, procedimiento y controles."),
            ('<a href="pacientes-internacionales.html">Si vives fuera de Colombia</a>',
             "Planeamos contigo las fechas de valoración, procedimiento y controles. Después del alta seguimos contigo por WhatsApp o videollamada."),
+           ('<a href="cirugia-plastica-en-medellin-desde-aruba-y-curazao.html">Si vives en Aruba o Curazao</a>',
+            "Desde Aruba hay vuelo directo a Medellín; desde Curazao, por lo general, con una conexión. Por WhatsApp nos escribes en español o en inglés."),
        ]) + '<a class="enlace rev" href="otra-ciudad.html">Si vienes de lejos</a>'
          + '<a class="enlace rev" href="plastic-surgery-medellin.html" hreflang="en" lang="en">Plastic surgery in Medellín, Colombia (English)</a>'
          + '<a class="enlace rev" href="cirugia-estetica-en-colombia-en-cifras.html">Cirugía estética en Colombia en cifras 2026</a>', "marfil", sid="para-quien")
@@ -1546,7 +1550,8 @@ pagina("otra-ciudad.html", "Si vienes de lejos", "Cómo tratarte en noon Clinic 
            ("Regreso a casa", "Viajas cuando tu especialista lo autorice.")]))
        + dividir("foto-espera", '<p class="ceja">Guía de estadía</p><h2>¿Cuántos días me quedo?</h2>%s<p class="pista">Tiempos de referencia. El regreso lo autoriza tu especialista.</p>%s' % (lineas([
            ("Cirugía de rostro", "Entre 1 y 2 semanas."), ("Cirugía de senos", "Entre 1 y 2 semanas."), ("Contorno corporal y combinadas", "Entre 2 y 3 semanas."), ("Medicina estética", "Por lo general, el mismo día o pocos días.")]),
-           '<p class="pista ver-tambien">¿Vives en Bogotá, Cali o la Costa? <a href="operarte-en-medellin-desde-bogota-cali-o-barranquilla.html">Así se organiza tu viaje a Medellín</a></p>' if VISTA else ""))
+           ('<p class="pista ver-tambien">¿Vives en Bogotá, Cali o la Costa? <a href="operarte-en-medellin-desde-bogota-cali-o-barranquilla.html">Así se organiza tu viaje a Medellín</a></p>' if VISTA else "")
+           + '<p class="pista ver-tambien">¿Vives en Aruba o Curazao? <a href="cirugia-plastica-en-medellin-desde-aruba-y-curazao.html">Cirugía plástica en Medellín desde Aruba y Curazao</a></p>'))
        + seccion("Recomendaciones", "Para tu viaje", lineas([("Viaja acompañada", "Si es cirugía, necesitas un adulto contigo los primeros días."),
                                                                ("Hospédate cerca", "Entre más cerca de la clínica y de tus controles, más cómoda tu recuperación."),
                                                                ("Tiquetes flexibles", "La fecha de regreso depende de tu evolución, no del calendario."),

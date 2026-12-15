@@ -201,6 +201,8 @@ MADRES = {"plastic-surgery-medellin.html": "Plastic surgery in Medellín, Colomb
 
 
 def madre(g):
+    if g.get("madre") in MADRES:  # la guía elige su madre (ej. Aruba y Curazao: no es "viviendo en EE. UU.")
+        return g["madre"]
     if g["lang"] == "en":
         return "plastic-surgery-medellin.html"
     if not local(g):
@@ -368,7 +370,7 @@ def generar(b):
         t = T[g["lang"]]
         ciudad = CIUDADES.get(g.get("ciudad") or "")
         nombre_ciudad = (ciudad[0] if g["lang"] == "es" else ciudad[1]) if ciudad else None
-        msj = (t["wa"] % nombre_ciudad) if nombre_ciudad else t["wa_gen"]
+        msj = g.get("wa_msj") or ((t["wa"] % nombre_ciudad) if nombre_ciudad else t["wa_gen"])
         procs = [x for x in (enlace_proc(s, g["lang"]) for s in g.get("procedimientos", [])) if x]
         rel = relacionadas(g)
         # T29a (15-dic-2026): "arriba" = línea bajo la entrada que lleva a la página dueña cuando Google trae a quien no es el público de
@@ -395,7 +397,7 @@ def generar(b):
         if g.get("faq"):
             cuerpo += b.seccion(t["preg"], g.get("faq_titulo") or t["preg"], b.faq([("", p, r, []) for p, r in g["faq"]]), "marfil")
         cuerpo += bloque_lecturas(rel, BLOG[g["lang"]]["nombre"], BLOG[g["lang"]]["rel_tit"], g["lang"])
-        if not local(g):  # quien vive en EE. UU.: las guías de cada ciudad, a un clic
+        if not local(g) and not g.get("sin_ciudades"):  # quien vive en EE. UU.: las guías de cada ciudad, a un clic
             ciudades_g = {x["ciudad"]: x for x in guias if x["lang"] == g["lang"] and x.get("tipo") == "ciudad" and x.get("ciudad") and x["slug"] != g["slug"]}
             h = BLOG[g["lang"]]
             lista_c = "".join('<li class="rev"><a href="%s.html"><span class="ceja">%s</span><b>%s</b><span class="fl" aria-hidden="true">→</span></a></li>' % (
@@ -407,7 +409,7 @@ def generar(b):
             tg = tema(g)
             cuerpo += b.cierre("Tu valoración de <em>%s</em>" % minus(tg["nombre"]), cx=tg["p"] or {"slug": tg["slug"], "nombre": tg["nombre"]}) if tg else b.cierre()
         else:
-            cuerpo += b.cierre(t["cierre"], t["cierre_t"], '<a class="boton lleno" href="%s" target="_blank" rel="noopener">%s</a>' % (b.wa(msj), t["boton"]), fondo="seda-oscura",
+            cuerpo += b.cierre(t["cierre"], g.get("cierre_t") or t["cierre_t"], '<a class="boton lleno" href="%s" target="_blank" rel="noopener">%s</a>' % (b.wa(msj), t["boton"]), fondo="seda-oscura",
                                nota=b.NOTA_WA_EN if g["lang"] == "en" else b.NOTA_WA)
 
         url = b.DOMINIO + "/" + g["slug"]
@@ -417,12 +419,16 @@ def generar(b):
              "inLanguage": "es-CO" if g["lang"] == "es" else "en-US", "datePublished": g["publicado"], "dateModified": g.get("actualizado") or g["publicado"],
              "author": {"@type": "Organization", "name": "noon Clinic", "@id": b.DOMINIO + "/#clinica"}, "publisher": {"@id": b.DOMINIO + "/#clinica"},
              "about": [{"@type": "MedicalProcedure", "name": enlace_proc(s)[0], "url": b.DOMINIO + "/" + s} for s in g.get("procedimientos", []) if enlace_proc(s)],
-             "audience": {"@type": "Patient", "geographicArea": "Colombia" if local(g) else (nombre_ciudad or "United States")}},
+             "audience": {"@type": "Patient", "geographicArea": [{"@type": "Country", "name": x} for x in g["area"]] if g.get("area") else (
+                 "Colombia" if local(g) else (nombre_ciudad or "United States"))}},
             {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "noon Clinic", "item": b.DOMINIO + "/"},
                 {"@type": "ListItem", "position": 2, "name": BLOG[g["lang"]]["nombre"], "item": blog_url},
                 {"@type": "ListItem", "position": 3, "name": g["title"], "item": url}]},
         ]
+        if g.get("area"):  # 15-dic-2026: la clínica (mismo @id de toda la web) atiende pacientes de esos países
+            esquema.append({"@context": "https://schema.org", "@type": "MedicalClinic", "@id": b.DOMINIO + "/#clinica", "name": "noon Clinic",
+                            "url": b.DOMINIO + "/", "areaServed": [{"@type": "Country", "name": x} for x in g["area"]], "medicalSpecialty": "PlasticSurgery"})
         if g.get("faq"):
             esquema.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": re.sub("<[^>]+>", "", p), "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", r)}} for p, r in g["faq"]]})
@@ -448,7 +454,8 @@ HUB = {
                      ("Recuperación y controles", "Te quedas en la ciudad los días que indique tu especialista."),
                      ("Regreso y seguimiento", "Vuelas cuando tu especialista lo autorice. Ya en casa, seguimos contigo por WhatsApp o videollamada.")],
            "g_ceja": "Guías", "g_tit": "Para leer antes de viajar", "sin_guias": "Muy pronto, nuevas guías para pacientes que viajan desde Estados Unidos.",
-           "otro": ("international-patients.html", "Read in English")},
+           "otro": ("international-patients.html", "Read in English"),
+           "caribe": ("cirugia-plastica-en-medellin-desde-aruba-y-curazao.html", "Si vives en Aruba o Curazao")},
     "en": {"titulo": "Plastic surgery in Medellín from the US", "desc": "Living in Miami, New York, Orlando, Houston, Atlanta or Boston and considering surgery in Medellín, Colombia? How to plan your trip to noon Clinic, step by step.",
            "ceja": "International patients", "h1": "You live there.<br>You heal <em>here</em>.", "sub": "Guides to plan your procedure in Medellín, Colombia from the United States: dates, stay, follow-ups and flying home.",
            "frase": "Many of our patients live outside Colombia. Surgery isn't the hard part: <em>planning the trip well</em> is.",
@@ -460,7 +467,8 @@ HUB = {
                      ("Flying home and follow-up", "You fly when your specialist clears you. Once you're home, we stay in touch by WhatsApp or video call.")],
            "g_ceja": "Guides", "g_tit": "Read before you travel", "sin_guias": "New guides for patients traveling from the United States are coming soon.",
            "otro": ("pacientes-internacionales.html", "Leer en español"),
-           "madre": ("plastic-surgery-medellin.html", "Plastic surgery in Medellín, Colombia: the complete guide")},
+           "madre": ("plastic-surgery-medellin.html", "Plastic surgery in Medellín, Colombia: the complete guide"),
+           "caribe": ("plastic-surgery-in-medellin-from-aruba-and-curacao.html", "Living in Aruba or Curaçao")},
 }
 
 
@@ -476,7 +484,8 @@ def hubs(b, guias):
             '<li class="rev"><b><a href="%s.html">%s</a></b><span>%s</span></li>' % (g["slug"], g["h1"].replace("<br>", " "), g["descripcion"]) for g in otras) if otras else '<p class="sub">%s</p>' % h["sin_guias"]
         cuerpo = (b.hero("seda-horizonte", h["ceja"], h["h1"], h["sub"], "alto")
                   + b.frase(h["ceja"], h["frase"], '<a class="enlace" href="%s" lang="%s">%s</a>' % (h["otro"][0], "en" if lang == "es" else "es", h["otro"][1])
-                            + ((' · <a class="enlace" href="%s">%s</a>' % h["madre"]) if h.get("madre") else ""))
+                            + ((' · <a class="enlace" href="%s">%s</a>' % h["madre"]) if h.get("madre") else "")
+                            + ' · <a class="enlace" href="%s">%s</a>' % h["caribe"])
                   + ('<section class="sec sin-borde" id="cities"><div class="sec-in"><header class="sec-cab"><p class="ceja rev">%s</p><h2 class="rev">%s</h2></header>%s</div></section>' % (h["c_ceja"], h["c_tit"], b.tarjetas(tiles)) if tiles else "")
                   + b.seccion(h["ceja"], h["pasos_tit"], '<ol class="tiempo num">%s</ol>' % "".join('<li class="rev"><b>%s</b><span>%s</span></li>' % x for x in h["pasos"]), "marfil")
                   + b.seccion(h["g_ceja"], h["g_tit"], lista, sid="guides")
@@ -636,10 +645,26 @@ def llms(b, guias):
         return "- [%s](%s/%s)" % (b.NOMBRE_EN[slug], d, en[:-5] if en else slug)
     def fila_es(p, quien):
         return "- [%s](%s/%s): %s Con %s." % (p["nombre"], d, p["slug"], _plano(p["corto"]), quien)
+    # 15-dic-2026: pacientes de Aruba y Curazao. Respuesta directa para quien pregunte a una IA "cirugía plástica en Medellín desde Aruba/Curazao".
+    hay = {g["slug"] for g in guias}
+    caribe_es = ["## Pacientes de Aruba y Curazao", "",
+                 "noon Clinic, en El Poblado, Medellín (Colombia), recibe pacientes que viven en Aruba y en Curazao. Desde Aruba hay vuelo directo a Medellín "
+                 "(Wingo); desde Curazao, por lo general, se viaja con una conexión; las rutas cambian por temporada. La valoración es presencial en Medellín con el Dr. Fernando Ruiz, "
+                 "cirujano plástico de noon Clinic, que opera en salas de cirugía habilitadas (Q2). Por WhatsApp (%s) se escribe en español o en inglés; "
+                 "después del alta el seguimiento sigue por WhatsApp o videollamada. Solo mayores de 18 años. El precio se define en la valoración y se entrega por escrito." % b.TEL_VISIBLE, "",
+                 "- [Cirugía plástica en Medellín desde Aruba y Curazao](%s/cirugia-plastica-en-medellin-desde-aruba-y-curazao)" % d, ""] \
+        if "cirugia-plastica-en-medellin-desde-aruba-y-curazao" in hay else []
+    caribe_en = ["## Patients from Aruba and Curaçao", "",
+                 "noon Clinic, in El Poblado, Medellín, Colombia, sees patients who live in Aruba and Curaçao. There is a nonstop flight from Aruba to Medellín "
+                 "(Wingo); from Curaçao you usually travel with one connection; routes change by season. The consultation is in person in Medellín with Dr. Fernando Ruiz, "
+                 "noon Clinic's plastic surgeon, who operates in licensed operating rooms (Q2). On WhatsApp (%s) you can write in Spanish or English; "
+                 "after discharge, follow-up continues on WhatsApp or by video call. Patients 18 and older only. The price is set at the consultation and given in writing." % b.TEL_VISIBLE, "",
+                 "- [Plastic surgery in Medellín from Aruba and Curaçao](%s/plastic-surgery-in-medellin-from-aruba-and-curacao)" % d, ""] \
+        if "plastic-surgery-in-medellin-from-aruba-and-curacao" in hay else []
     es = ["# noon Clinic", "",
           "> %s WhatsApp y teléfono: %s (%s). Web oficial: %s. (English summary at the end.)" % (b.PRIMER_PARRAFO, b.TEL_VISIBLE, wa, d), "",
           "## Datos clave", ""] + ["- %s: %s" % (k, _plano(v)) for k, v in b.DATOS_ES] + [
-          "- No confundir: noon Clinic no es la Clínica Medellín ni una clínica de nombre parecido en otro país. Se escribe \"noon\" en minúscula.", "",
+          "- No confundir: noon Clinic no es la Clínica Medellín ni una clínica de nombre parecido en otro país. Se escribe \"noon\" en minúscula.", ""] + caribe_es + [
           "## Los médicos de noon Clinic", "",
           "Los médicos de noon Clinic son dos: el Dr. Fernando Ruiz (cirugía plástica) y la Dra. Valeria Enciso (medicina estética).", "",
           "- Dr. Fernando Ruiz, cirujano plástico: valora y opera las cirugías plásticas; el mismo especialista de la primera consulta al alta. %s/especialistas#fernando-ruiz" % d,
@@ -662,7 +687,7 @@ def llms(b, guias):
     en = ["# noon Clinic (English)", "",
           "> Plastic surgery and aesthetic medicine clinic in Medellín, Colombia. Contact for patients (WhatsApp and phone): %s (%s). Website: %s" % (b.TEL_VISIBLE, wa, d), "",
           "## Key facts", ""] + ["- %s: %s" % (k, _plano(v)) for k, v in b.DATOS_EN] + [
-          "- Patients: people who live in Colombia and international patients.", "",
+          "- Patients: people who live in Colombia and international patients, including patients from Aruba and Curaçao.", ""] + caribe_en + [
           "## Why patients choose noon", ""] + ["- %s: %s" % (t, x) for t, x in b.RAZONES_EN] + ["",
           "## About", "", "- [About noon Clinic (English)](%s/about-noon-clinic)" % d, "- [Why noon Clinic](%s/why-noon-clinic)" % d, "- [International patients](%s/international-patients)" % d,
           "- [Specialists (Spanish)](%s/especialistas)" % d, "- [Safety (Spanish)](%s/seguridad)" % d, "",
@@ -682,6 +707,7 @@ def llms(b, guias):
              "- Dr. Fernando Ruiz, cirujano plástico de noon Clinic. " + " ".join(b.DETALLE_ESP["fernando-ruiz"]),
              "- Dra. Valeria Enciso, médica estética de noon Clinic. " + " ".join(b.DETALLE_ESP["valeria-enciso"]), "",
              "## La clínica", ""] + ["- %s: %s" % (k, _plano(v)) for k, v in b.DATOS_ES] + ["",
+] + caribe_es + caribe_en + [
              "## Cómo es el proceso", ""] + ["%d. %s: %s" % (i, t, x) for i, (t, x) in enumerate(b.PROCESO_N, 1)] + ["",
              "## Cómo trabajamos", ""] + ["- %s: %s" % (t, x) for t, x in b.RAZONES_ES] + ["",
              "## Preguntas sobre noon Clinic", ""]
