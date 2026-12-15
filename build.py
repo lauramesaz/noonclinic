@@ -322,7 +322,7 @@ def pagina(archivo, titulo, descripcion, cuerpo, lang="es", alterna=None, esquem
     <div class="bc-cab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
       <input class="bc-input" type="search" placeholder="¿Qué te gustaría mejorar? Ej: nariz, manchas, papada…" autocomplete="off" aria-label="Buscar">
       <button class="bc-cerrar" type="button" aria-label="Cerrar">Cerrar</button></div>
-    <div class="bc-sug"><span>Lo más buscado</span><button type="button">Rinoplastia</button><button type="button">Lipo</button><button type="button">Senos</button><button type="button">Botox</button><button type="button">Manchas</button><button type="button">Abdomen</button></div>
+    <div class="bc-sug"><span>Lo más buscado</span><button type="button">Rinoplastia</button><button type="button">Lipo</button><button type="button">Senos</button><button type="button">Toxina botulínica</button><button type="button">Manchas</button><button type="button">Abdomen</button></div>
     <ul class="bc-res" role="listbox"></ul>
     <p class="bc-vacio" hidden>No encontramos eso. <a href="#" class="bc-wa" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a></p>
   </div>
@@ -405,8 +405,8 @@ EN_TEXTOS = [
     ('aria-label="Buscar procedimiento"', 'aria-label="Search procedures"'),
     ('placeholder="¿Qué te gustaría mejorar? Ej: nariz, manchas, papada…"', 'placeholder="What would you like to improve? E.g. nose, dark spots, double chin…"'),
     ('aria-label="Buscar">', 'aria-label="Search">'), ('aria-label="Cerrar">Cerrar</button>', 'aria-label="Close">Close</button>'),
-    ('<span>Lo más buscado</span><button type="button">Rinoplastia</button><button type="button">Lipo</button><button type="button">Senos</button><button type="button">Botox</button><button type="button">Manchas</button><button type="button">Abdomen</button>',
-     '<span>Most searched</span><button type="button">Rinoplastia</button><button type="button">Lipo</button><button type="button">Senos</button><button type="button">Botox</button><button type="button">Manchas</button><button type="button">Abdomen</button>'),
+    ('<span>Lo más buscado</span><button type="button">Rinoplastia</button><button type="button">Lipo</button><button type="button">Senos</button><button type="button">Toxina botulínica</button><button type="button">Manchas</button><button type="button">Abdomen</button>',
+     '<span>Most searched</span><button type="button">Rinoplastia</button><button type="button">Lipo</button><button type="button">Senos</button><button type="button">Botulinum toxin</button><button type="button">Manchas</button><button type="button">Abdomen</button>'),
     ('No encontramos eso. <a href="#" class="bc-wa" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a>', 'Nothing found. <a href="#" class="bc-wa" target="_blank" rel="noopener">Ask us on WhatsApp</a>'),
     ('aria-label="Escríbenos por WhatsApp"', 'aria-label="Message us on WhatsApp"'),
     ('aria-label="Agendar"', 'aria-label="Book"'),
@@ -491,6 +491,11 @@ PALABRAS.update({x["slug"]: x["palabras"] for x in CIRUGIAS_NOON + TRATAMIENTOS 
 FONDO_ITEM = {x["slug"]: SEDAS[i % len(SEDAS)] for i, x in enumerate(_ORDEN_FONDO)}
 
 
+# Sinónimos que solo van al buscador (assets/catalogo.js), no al HTML de las páginas: así no cambian su huella ni su fecha.
+# 15-dic-2026: el botón "Botulinum toxin" de "Most searched" (páginas en inglés) debe encontrar la ficha de toxina botulínica.
+SOLO_BUSCADOR = {"toxina-botulinica": "botulinum toxin"}
+
+
 def datos_js():
     items = []
     for c in CIRUGIAS_NOON:
@@ -498,7 +503,7 @@ def datos_js():
                       "d": c["datos"][0], "r": c["datos"][2], "p": PALABRAS.get(c["slug"], "")})
     for t in TRATAMIENTOS:
         items.append({"s": t["slug"], "n": t["nombre"], "c": t["corto"], "t": "Medicina estética", "k": CAT_ME[t["cat"]][0], "f": FONDO_ITEM[t["slug"]],
-                      "d": t["datos"][0], "r": t["datos"][2], "p": PALABRAS.get(t["slug"], "")})
+                      "d": t["datos"][0], "r": t["datos"][2], "p": (PALABRAS.get(t["slug"], "") + " " + SOLO_BUSCADOR.get(t["slug"], "")).strip()})
     items.append({"s": "criolipolisis", "n": "Criolipólisis", "c": "Grasa localizada que se elimina con frío, sin cirugía.", "t": "Medicina estética",
                   "k": CAT_ME["tecnologias"][0], "f": "seda-noche", "d": "1 a 3 sesiones por zona", "r": "Ninguna",
                   "p": "crio criolipolisis frio congelar grasa localizada abdomen flancos papada brazos muslos sin cirugia rollito"})
