@@ -168,7 +168,7 @@ SEO = {
                                        'Mastopexia sin implantes en Medellín: levanta el seno caído con tu propio tejido si te gusta tu volumen. Riesgos, cicatrices y valoración presencial.'),
     # Labios con ácido hialurónico
     'labios-con-acido-hialuronico.html': ('Labios con ácido hialurónico en Medellín',
-                                           'Relleno de labios con ácido hialurónico para dar volumen, definir el contorno e hidratar. Es temporal y se reabsorbe. Valoración presencial en Medellín.'),
+                                           '¿Labios con ácido hialurónico en Medellín? Para quién sí y para quién no, de qué depende el precio y cómo saber si es seguro. Con la Dra. Valeria Enciso.'),
     # Ojeras con ácido hialurónico
     'ojeras-con-acido-hialuronico.html': ('Ácido hialurónico para ojeras en Medellín',
                                            'Ácido hialurónico para ojeras hundidas en Medellín: qué ojeras mejora, cuáles no, sus riesgos y los cuidados. Valoración presencial con la médica estética.'),

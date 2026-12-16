@@ -1043,11 +1043,92 @@ REFUERZO_FICHA = {
         ],
     },
 }
+# T28b (16-dic-2026): /labios-con-acido-hialuronico para "ácido hialurónico en Medellín" y "precio de labios con ácido hialurónico".
+# Sin cifra: noon no publica el precio de los labios; se explica de qué depende. El resto del rostro va en /acido-hialuronico (no se canibaliza).
+# Fuentes: _agencia-seo/hechos.md (bloques "Ácido hialurónico" y "Labios con ácido hialurónico").
+_FDA_ES_RELLENOS = "https://www.fda.gov/consumers/articulos-para-el-consumidor-en-espanol/que-hacer-y-que-no-hacer-con-los-rellenos-dermicos-para-las-arrugas-los-labios-y-otras-partes"
+_FDA_RELLENOS = "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers"
+_FDA_FOLLETO_LABIOS = "https://www.accessdata.fda.gov/cdrh_docs/pdf17/P170002S030D.pdf"
+_FDA_PLUMAS = "https://www.fda.gov/news-events/press-announcements/la-fda-advierte-al-publico-y-los-profesionales-de-la-salud-que-no-utilicen-dispositivos-sin-aguja"
+_ASPS_RELLENOS = "https://www.plasticsurgery.org/cosmetic-procedures/dermal-fillers"
+_ASPS_LABIOS = "https://www.plasticsurgery.org/news/articles/from-gloss-to-surgery-every-lip-augmentation-option-ranked"
+_ASPS_BESO = "https://www.plasticsurgery.org/news/articles/this-kiss-this-kiss-exploring-the-love-story-patients-have-with-lip-fillers"
+_AAD_RELLENOS = "https://www.aad.org/public/cosmetic/wrinkles/fillers-faqs"
+_INVIMA_AH = "https://www.invima.gov.co/biblioteca/preview/101499"
+_INVIMA_REGISTROS = "https://www.invima.gov.co/consulta-registros-sanitarios"
+_PRECIO_LABIOS = ('No publicamos un precio fijo porque depende de tu caso. Cambia según cuánto producto necesitas y, según la '
+                  '<a href="%s">información para pacientes</a> de un relleno de labios aprobado por la FDA, esa cantidad depende de qué tan llenos son '
+                  'tus labios y de lo que buscas. También cuenta si es tu primera vez o un retoque sobre un relleno anterior. Tu médica lo define al '
+                  'examinarte, y después de la valoración presencial con la Dra. Valeria Enciso en Medellín recibes el presupuesto por escrito, con tu plan.' % _FDA_FOLLETO_LABIOS)
+_PRECIO_LABIOS_FAQ = ('Depende de cuánto producto necesites, de si es tu primera vez o un retoque y de lo que defina tu médica al examinarte. Por eso no '
+                      'publicamos un precio fijo: te lo damos por escrito después de la valoración presencial con la Dra. Valeria Enciso en Medellín.')
+REFUERZO_FICHA["labios-con-acido-hialuronico"] = {
+    "intro": ("Si sientes que tus labios son finos, perdieron volumen o no tienen contorno, el ácido hialurónico puede darles volumen, definir su forma e hidratarlos sin cirugía. Es temporal: el cuerpo lo va absorbiendo. "
+              "En Medellín lo aplica la Dra. Valeria Enciso, médica estética de noon, después de valorarte."),
+    # el plegable "Para quién no es, o cuándo conviene esperar" queda dentro de la sección nueva "Para quién sí y para quién no"
+    "quitar_todo": ["Para quién no es, o cuándo conviene esperar"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: tus labios son finos, perdieron volumen o quieres definir su contorno",
+             'La <a href="%s">FDA</a>, la agencia de salud de EE. UU., incluye aumentar el volumen de los labios entre los usos aprobados de los '
+             'rellenos dérmicos, y la <a href="%s">ASPS</a> explica que el ácido hialurónico es el relleno de labios más popular.' % (_FDA_ES_RELLENOS, _ASPS_LABIOS)),
+            ("Sí: estás sana, no fumas y esperas un cambio realista",
+             'Es el perfil que describe la <a href="%s/candidates">ASPS</a> para los rellenos. Cuenta con repetirlo: según la '
+             '<a href="%s">ASPS</a>, el relleno de labios no es permanente y para mantenerlo hacen falta nuevas sesiones.' % (_ASPS_RELLENOS, _ASPS_BESO)),
+            ("Con calma: si tus labios son muy finos",
+             'La <a href="%s">Academia Estadounidense de Dermatología (AAD)</a> aconseja ir de a poco en labios muy finos, sin buscar un '
+             'cambio drástico, para que el resultado se vea natural.' % _AAD_RELLENOS),
+            ("No por ahora: estás embarazada o lactando",
+             'La <a href="%s">FDA</a> aclara que no se conoce la seguridad de los rellenos en el embarazo ni en la lactancia.' % _FDA_RELLENOS),
+            ("No por ahora: tienes la piel inflamada o con infección en la zona",
+             'Según la <a href="%s">FDA</a>, el relleno se aplaza hasta controlar la inflamación. Si te salen fuegos (herpes labial), cuéntaselo a tu '
+             'médica: la <a href="%s">información para pacientes</a> de un relleno de labios aprobado advierte que la inyección puede provocar un brote.' % (_FDA_RELLENOS, _FDA_FOLLETO_LABIOS)),
+            ("Antes, cuéntale a tu médica: alergias o problemas de coagulación",
+             'La <a href="%s">FDA</a> advierte que los rellenos pueden no ser adecuados para ti si tienes un trastorno de la coagulación o algunas alergias, '
+             'y en su <a href="%s">página sobre rellenos</a> pide avisar si eres alérgica a la lidocaína u otros anestésicos locales.' % (_FDA_ES_RELLENOS, _FDA_RELLENOS)),
+        ]) + '<p class="pista rev">Texto del equipo médico de noon.</p>', "", "", "para-quien"),
+        ("Precio", "¿Cuánto cuestan los labios con ácido hialurónico?",
+         '<p class="sub rev">%s</p><div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Pedir el valor por WhatsApp</a>'
+         '<a class="boton" href="formas-de-pago.html">Cómo se paga</a></div>' % (
+             _PRECIO_LABIOS, "https://wa.me/" + WHATSAPP + "?text=" + quote(MENSAJE_WA_VALOR % "los labios con ácido hialurónico")), "marfil", "", "precio"),
+        ("Seguridad", "Cómo saber si te lo aplican <em>de forma segura</em>", lineas([
+            ("Que lo aplique un profesional de la salud autorizado, en un entorno clínico",
+             'La <a href="%s">FDA</a> pide que los rellenos los aplique un profesional de la salud autorizado, con aguja o cánula y en un entorno '
+             'clínico, y la <a href="%s">AAD</a> advierte que los efectos graves son más probables cuando quien inyecta no tiene formación médica. '
+             'En noon lo hace la <a href="especialistas.html#valeria-enciso">Dra. Valeria Enciso</a>, médica estética.' % (_FDA_PLUMAS, _AAD_RELLENOS)),
+            ("Nunca con plumas sin aguja",
+             'La <a href="%s">FDA</a> advirtió en 2021 que no se usen las llamadas plumas de hialurón ni otros aparatos sin aguja para rellenar '
+             'labios: se han reportado lesiones graves, algunas permanentes, en la piel, los labios y los ojos. Tampoco hay rellenos aprobados para '
+             'aplicarse en casa.' % _FDA_PLUMAS),
+            ("Pide el nombre del producto y revisa su registro INVIMA",
+             'En 2016 el <a href="%s">INVIMA</a> alertó por un ácido hialurónico falsificado detectado en Medellín y pidió exigir registro sanitario '
+             'vigente, verificarlo en su <a href="%s">consulta de registros sanitarios</a> y no comprar rellenos por internet.' % (_INVIMA_AH, _INVIMA_REGISTROS)),
+            ("Que te pregunten por tu salud y te expliquen los riesgos",
+             'Según la <a href="%s/consultation">ASPS</a>, en la consulta te preguntan por tus enfermedades, alergias, medicamentos y rellenos '
+             'anteriores, y antes del tratamiento firmas un <a href="%s/safety">consentimiento informado</a>.' % (_ASPS_RELLENOS, _ASPS_RELLENOS)),
+            ("Señales que piden atención médica inmediata",
+             'Dolor que aumenta en vez de bajar, cambios en la visión, piel blanca, gris o azulada cerca de la zona, o signos de derrame cerebral. '
+             'Lo indican la <a href="%s">FDA</a> y la <a href="%s">información para pacientes</a> de un relleno de labios aprobado: '
+             'en ese caso no esperes al control.' % (_FDA_RELLENOS, _FDA_FOLLETO_LABIOS)),
+        ], numerar=True) + '<p class="pista rev">Esta lista te sirve para elegir dónde hacerte el tratamiento, sea en noon o en otro lugar.</p>', "", "", "seguro"),
+    ],
+    "faq": [
+        ("¿Cuánto cuestan los labios con ácido hialurónico en Medellín?", _PRECIO_LABIOS_FAQ),
+        ("¿Quién no debe ponerse ácido hialurónico en los labios?",
+         'Conviene esperar si estás embarazada o lactando, porque la <a href="%s">FDA</a> aclara que no se conoce su seguridad en esa etapa, o si '
+         'tienes la piel inflamada o con infección en la zona. Si tienes alergias o un trastorno de la coagulación, cuéntaselo a tu médica '
+         'antes: la indicación la da ella en la valoración.' % _FDA_RELLENOS),
+        ("¿Cómo sé si el ácido hialurónico que me van a poner es legal?",
+         'Pide el nombre del producto y verifica su registro sanitario en la <a href="%s">consulta oficial del INVIMA</a>. El INVIMA recomienda no '
+         'comprar rellenos por internet y que los aplique un profesional de la salud capacitado.' % _INVIMA_REGISTROS),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
-    CX_N[_s]["faq_nuevas"] = list(CX_N[_s].get("faq_nuevas", [])) + _r["faq"]
-    CX_N[_s].update({k: v for k, v in _r.items() if k not in ("faq", "quitar_todo")})
+    _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
+    _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
+    _p.update({k: v for k, v in _r.items() if k not in ("faq", "quitar_todo")})
     if _r.get("quitar_todo"):
-        CX_N[_s]["todo"] = [t for t in CX_N[_s].get("todo", []) if t[0] not in _r["quitar_todo"]]
+        _p["todo"] = [t for t in _p.get("todo", []) if t[0] not in _r["quitar_todo"]]
 
 for c in CIRUGIAS_NOON:
     cat_n, cat_d, f = CAT_CX[c["cat"]]
@@ -1137,13 +1218,14 @@ for t in TRATAMIENTOS:
     otras = [x for x in TRATAMIENTOS if x["cat"] == t["cat"] and x["slug"] != t["slug"]]
     msj = "Hola, quiero agendar una valoración para %s en noon Clinic." % t["nombre"].lower()
     pagina(t["slug"] + ".html", t["nombre"], t["corto"],
-           hero(f, "Medicina estética · " + cat_n, t.get("h1") or t["nombre"] + " en <em>Medellín</em>", t["corto"], "medio", accion_hero(t, False, "Dra. Valeria Enciso", msj))
+           hero(f, "Medicina estética · " + cat_n, t.get("h1") or t["nombre"] + " en <em>Medellín</em>", t.get("intro") or t["corto"], "medio", accion_hero(t, False, "Dra. Valeria Enciso", msj))
            + datos_barra([("Sesiones", d[0]), ("Duración", d[1]), ("Recuperación", d[2]), ("Resultado", d[3])])
-           + subnav([("que-es", "Qué es"), ("para-ti", "Indicado para")] + ([("test", "¿Soy candidata?")] if t["slug"] in TESTS_CANDIDATA else []) + [("especialista", "Especialista"), ("preguntas", "Preguntas")])
+           + subnav([("que-es", "Qué es"), ("para-ti", "Indicado para")] + ([("test", "¿Soy candidata?")] if t["slug"] in TESTS_CANDIDATA else []) + [(x[5], x[0]) for x in t.get("secciones", [])] + [("especialista", "Especialista"), ("preguntas", "Preguntas")])
            + corto_me(t)
            + frase("El tratamiento", t["que_es"][0], t["que_es"][1] if len(t["que_es"]) > 1 else "", "media", sid="que-es")
            + seccion("Indicado para", "Lo que buscas", lineas([(x,) for x in t["ideal"]]) + '<p class="pista rev">La indicación final la da tu médica en la valoración.</p>' + ver_tambien(t), sid="para-ti")
            + test_candidata(t["slug"], G.minus(t["nombre"]))
+           + "".join(seccion(*x) for x in t.get("secciones", []))
            + bloque_especialista("estetica", "Tu valoración y tu tratamiento de %s los realiza la médica estética de noon." % t["nombre"].lower())
            + todo_sobre(t)
            + seccion("Preguntas", "Sobre " + t["nombre"].lower(), faq([("", q, r, []) for q, r in list(t["faq"]) + list(t.get("faq_nuevas", []))]) + ACTUALIZADO, "marfil", sid="preguntas")
