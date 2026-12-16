@@ -684,3 +684,6 @@ AQUÍ y en `internacional.py` (las páginas se rehacen solas en el build).
 
 ## Volar tras cirugía: CDC (verificado 15-dic-2026, WebFetch)
 - CDC, "Medical Tourism: Travel to Another Country for Medical Care", sección "Air Travel" (https://wwwnc.cdc.gov/travel/page/medical-tourism): "Flying after surgery can increase the risk for blood clots, including deep vein thrombosis." y "Delaying air travel for 10-14 days following major surgeries, particularly those involving the chest, will minimize risks associated with changes in atmospheric pressure." La página no da guía aparte para cirugías menores. En noon la fecha la autoriza el especialista; el CDC y la ASPS se citan solo como referencia general (ASPS: 5 a 7 días cuerpo, 7 a 10 cara; CDC: 10 a 14 días tras cirugías mayores). Los rangos difieren: se muestran lado a lado, nunca como regla.
+
+## Guía de Houston: volar tras cirugía (reverificado 16-dic-2026)
+- Mismos datos CDC/ASPS de la sección "Volar tras cirugía: CDC" (15-dic-2026), aplicados a `cirugia-plastica-en-colombia-desde-houston` y su par EN. Rangos lado a lado, nunca como regla; la fecha la autoriza el especialista.
