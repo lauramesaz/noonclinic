@@ -1123,12 +1123,91 @@ REFUERZO_FICHA["labios-con-acido-hialuronico"] = {
          'comprar rellenos por internet y que los aplique un profesional de la salud capacitado.' % _INVIMA_REGISTROS),
     ],
 }
+# T29b (17-dic-2026): /mamoplastia-de-aumento es la dueña de "aumento de senos en Medellín" (Google mostraba /mommy-makeover y la guía de EE. UU.).
+# Precio: solo el de fin de año que noon ya publica (landing_promos.PROMOS, también en el bloque de precio de esta ficha) y solo mientras está vigente.
+# Fuentes abiertas el 17-dic-2026 (WebFetch): FDA "Things to Consider…" (vigente 03/08/2023), FDA "Risks and Complications…" (vigente 12/15/2023),
+# ASPS Breast Augmentation (introducción, candidates, safety). Ver _agencia-seo/hechos.md, bloque "Mamoplastia de aumento". Sin marcas de implantes.
+import internacional as _INT_MAM, landing_promos as _LP_MAM
+_FDA_IMPL_ANTES = "https://www.fda.gov/medical-devices/breast-implants/things-consider-getting-breast-implants"
+_FDA_IMPL_RIESGOS = "https://www.fda.gov/medical-devices/breast-implants/risks-and-complications-breast-implants"
+_ASPS_AUM = "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation"
+_PRECIO_MAM = ""
+if _INT_MAM.promos_vigentes():
+    _PRECIO_MAM = (" Precio de fin de año: <strong>%s</strong>, con los implantes incluidos, para cirugías antes del %s."
+                   % (_LP_MAM.PROMOS["mamoplastia-de-aumento"]["precio"], _LP_MAM.VIGENCIA))
+REFUERZO_FICHA["mamoplastia-de-aumento"] = {
+    "h1": "Aumento de senos en <em>Medellín</em>",
+    "intro": ("¿Sientes tus senos pequeños o perdieron volumen después de un embarazo? Para un aumento de senos en noon Clinic, en Medellín, el mismo especialista te valora y te opera: "
+              "el Dr. Fernando Ruiz, cirujano plástico, en salas de cirugía habilitadas." + _PRECIO_MAM),
+    # el plegable "Para quién no es" queda completo dentro de la sección nueva "Para quién sí y para quién no"
+    "quitar_todo": ["Para quién no es"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: sientes tus senos pequeños para tu cuerpo, o perdieron forma y volumen",
+             'Después de un embarazo, al bajar de peso o con los años. También si un seno es más grande que el otro. Son los casos que describe la '
+             '<a href="%s/candidates">ASPS</a>, la Sociedad Estadounidense de Cirujanos Plásticos.' % _ASPS_AUM),
+            ("Sí: estás sana, tus senos ya terminaron de desarrollarse y esperas un cambio realista",
+             'Así describe la <a href="%s/candidates">ASPS</a> a la buena candidata.' % _ASPS_AUM),
+            ("No por ahora: estás embarazada o lactando",
+             'Primero termina esa etapa: la <a href="%s/candidates">ASPS</a> pide no estar embarazada ni lactando. Si planeas un embarazo más adelante, cuéntaselo a tu cirujano en la valoración.' % _ASPS_AUM),
+            ("Otra cirugía: lo que te molesta es que el seno está caído",
+             'El implante da volumen, pero según la <a href="%s">ASPS</a> no corrige un seno muy caído: a veces hace falta un levantamiento, en la misma '
+             'cirugía o en otra. Eso es la <a href="mastopexia.html">mastopexia</a>.' % _ASPS_AUM),
+            ("No: lo haces por otra persona",
+             'Tiene que ser una decisión tuya, aunque alguien más se ofrezca a pagarla. Así lo plantea la <a href="%s/candidates">ASPS</a>.' % _ASPS_AUM),
+        ]) + '<p class="pista rev">Equipo médico de noon. La indicación final la da tu cirujano en la valoración.</p>', "", "", "para-quien"),
+        ("Implantes", "Implantes: <em>lo que conviene saber</em>", lineas([
+            ("No duran toda la vida",
+             'La <a href="%s">FDA</a>, la agencia que regula los implantes en EE. UU., dice que no son dispositivos para toda la vida: entre más años los '
+             'tienes, más probable es que haya que retirarlos o cambiarlos. La <a href="%s/safety">ASPS</a> agrega que puede hacer falta otra cirugía '
+             'para cambiar uno o los dos.' % (_FDA_IMPL_ANTES, _ASPS_AUM)),
+            ("Las complicaciones más comunes",
+             'Según la <a href="%s">FDA</a>, son la contractura capsular (el seno se endurece alrededor del implante), volver a operarse '
+             'y retirar el implante.' % _FDA_IMPL_ANTES),
+            ("Controles aunque te sientas bien",
+             'La mayoría de las rupturas de los implantes de silicona no dan síntomas y, por lo general, no cambian cómo se ve o se siente el implante. Por eso la '
+             '<a href="%s">FDA</a> habla de controles con resonancia o ecografía: la resonancia es el método más efectivo para encontrarlas. '
+             'Cuándo hacerlos te lo indica tu cirujano.' % _FDA_IMPL_RIESGOS),
+            ("BIA-ALCL: qué es y qué vigilar",
+             'Es un linfoma asociado a los implantes: según la <a href="%s">FDA</a>, un cáncer del sistema inmune. Aparece con más frecuencia con '
+             'implantes texturizados que con lisos. Si notas hinchazón o dolor que no se quitan, habla con tu cirujano para que te revise. '
+             'La <a href="%s/safety">ASPS</a> lo incluye en la lista de riesgos junto con otros cánceres muy raros en la cápsula del implante.' % (_FDA_IMPL_RIESGOS, _ASPS_AUM)),
+        ], numerar=True) + '<p class="pista rev">El tipo, el tamaño y el perfil del implante los define tu cirujano contigo en la valoración, según tus medidas.</p>',
+         "marfil", "", "implantes"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">FDA: Things to Consider Before Getting Breast Implants</a>' % _FDA_IMPL_ANTES, "Consultada el 17 de diciembre de 2026."),
+        ('<a href="%s">FDA: Risks and Complications of Breast Implants</a>' % _FDA_IMPL_RIESGOS, "Consultada el 17 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Breast Augmentation</a>, <a href="%s/candidates">candidatas</a> y <a href="%s/safety">riesgos</a>' % (_ASPS_AUM, _ASPS_AUM, _ASPS_AUM),
+         "Consultadas el 17 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿El aumento de senos me levanta los senos caídos?",
+         'No. Según la <a href="%s">ASPS</a>, el aumento no corrige un seno muy caído y a veces hace falta un levantamiento, en la misma cirugía o en '
+         'otra. Si lo que te molesta es la caída, se evalúa la <a href="mastopexia.html">mastopexia</a>, con o sin implantes. Lo define tu cirujano '
+         'al examinarte.' % _ASPS_AUM),
+        ("¿Qué controles necesito si tengo implantes de silicona?",
+         'Además de los controles después de la cirugía, la <a href="%s">FDA</a> explica que la resonancia o la ecografía sirven para buscar rupturas, porque la mayoría '
+         'de las rupturas no dan síntomas. Cada cuánto, te lo indica tu cirujano.' % _FDA_IMPL_RIESGOS),
+        ("¿Quién hace el aumento de senos en noon y dónde?",
+         'El Dr. Fernando Ruiz, cirujano plástico. La valoración ($200.000) es con él, en persona, en la Torre Médica El Tesoro 2, en El Poblado (Medellín), '
+         'y él mismo te opera en salas de cirugía habilitadas (Q2).'),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
     _p.update({k: v for k, v in _r.items() if k not in ("faq", "quitar_todo")})
     if _r.get("quitar_todo"):
         _p["todo"] = [t for t in _p.get("todo", []) if t[0] not in _r["quitar_todo"]]
+# T29b: /mommy-makeover le pasa a /mamoplastia-de-aumento el enlace "aumento de senos en Medellín" (aquí y no en datos_noon.py, para no cambiar la huella ?v=).
+CX_N["mommy-makeover"]["todo"] = [(h, t.replace('Senos con poco volumen: <a href="mamoplastia-de-aumento.html">aumento con implantes</a>.',
+                                                 'Senos con poco volumen: <a href="mamoplastia-de-aumento.html">aumento de senos en Medellín</a>, con implantes.'))
+                                  for h, t in CX_N["mommy-makeover"]["todo"]]
+# T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
+CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
+                                                              "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")
+                                                 if q.startswith("¿Cuánto cuesta") else r) for q, r in CX_N["mamoplastia-de-aumento"]["faq_nuevas"]]
 
 for c in CIRUGIAS_NOON:
     cat_n, cat_d, f = CAT_CX[c["cat"]]
@@ -1149,6 +1228,7 @@ for c in CIRUGIAS_NOON:
            + bloque_precio(c)
            + bloque_especialista("cirugia", c.get("texto_especialista") or "Tu valoración de %s es con el especialista que te opera." % c["nombre"].lower())
            + seccion("Preguntas", "Sobre " + c["nombre"].lower(), faq([("", q, r, []) for q, r in preguntas_cx(c)]) + '<a class="enlace rev" href="preguntas-frecuentes.html">Todas las preguntas</a>' + ACTUALIZADO, "marfil", sid="preguntas")
+           + (seccion("Fuentes", "Fuentes", c["fuentes"], sid="fuentes") if c.get("fuentes") else "")  # T29b (17-dic-2026)
            + G.bloque_lecturas(G.de_procedimiento(GUIAS, c["slug"]), "Blog", "Lecturas <em>relacionadas</em>.", sid="lecturas")
            + (seccion("También en " + cat_n.lower(), "Otras cirugías", catalogo(otras, "cx")) if otras else "")
            + cierre(c["nombre"], c.get("cierre_txt", "Todo empieza con tu valoración presencial en Medellín: te decimos si es para ti y recibes tu plan por escrito."),

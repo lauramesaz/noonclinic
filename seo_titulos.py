@@ -55,8 +55,9 @@ SEO = {
     'lipopapada.html': ('Lipopapada en Medellín: liposucción de papada',
                          'Liposucción de la papada por incisiones mínimas bajo el mentón y detrás de las orejas, para definir el cuello si la piel es elástica. Se valora en Medellín.'),
     # aumento de senos en Medellín
+    # 17-dic-2026 (T29b): /mamoplastia-de-aumento es la dueña de "aumento de senos en Medellín"; el título se queda.
     'mamoplastia-de-aumento.html': ('Aumento de senos en Medellín: mamoplastia',
-                                     'Mamoplastia de aumento con implantes para dar volumen y mejorar la forma. Tamaño, perfil y ubicación del implante los decides con el cirujano en Medellín.'),
+                                     'Aumento de senos en Medellín con el Dr. Fernando Ruiz, cirujano plástico: quién es buena candidata, qué saber de los implantes y cómo es la valoración.'),
     # mastopexia en Medellín
     'mastopexia.html': ('Mastopexia en Medellín: levantamiento de senos',
                          'Levanta el seno caído: retira piel sobrante, da nueva forma al tejido y sube areola y pezón, con o sin implantes. Valoración con el cirujano en Medellín.'),
