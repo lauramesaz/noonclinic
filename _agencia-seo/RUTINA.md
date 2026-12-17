@@ -171,7 +171,7 @@ zona, por sesión, con la valoración médica aparte (tal cual, enlazando a `cri
 cirugías, ni la valoración, ni los 'desde' de las promos: esos solo van en las páginas que ya los tienen). Sin promesas, días para
 volar nunca como regla, valoración presencial, nada de testimonios ni frases tipo 'lo que vemos en consulta'. No inventes servicios,
 técnicas ni credenciales de noon (de los médicos solo lo publicado: Dr. Fernando Ruiz, cirujano plástico, estético y reconstructivo
-inscrito en ReTHUS; Dra. Valeria Enciso, médica estética). David Luna NO es cirujano: nunca lo nombres así. No nombres medicamentos
+(en texto NUEVO nunca «inscrito en ReTHUS» ni mandar a verificarlo allí: decisión del plan SEO del 15-dic); Dra. Valeria Enciso, médica estética). David Luna NO es cirujano: nunca lo nombres así. No nombres medicamentos
 de fórmula médica. Cada búsqueda tiene una página dueña: el title de una guía nunca es '<procedimiento> en Medellín' ni empieza así.
 Al menos 1 enlace a una fuente oficial de `hechos.md`. No toques `build.py` (salvo la lista "PÁGINAS VIEJAS" para una fusión),
 `guias.py`, `fichas_en.py`, `internacional.py`, `seo_titulos.py`, `datos.py`, `datos_noon.py`, `datos_noon_seo.py`, `datos_noon_en.py`,
@@ -198,3 +198,7 @@ fuerces nada: deja todo en una rama 'agencia/<fecha>' con push y explica el moti
 Para Laura, en español sencillo sin jerga (máximo 6 líneas): qué tocó hoy (pieza nueva A, mejora B, fusión, limpieza o nada por
 ser fin de semana) y por qué; el título y el enlace https://noon.clinic/<slug> si hubo pieza, mejora o fusión; cuál fue el dato
 propio y su fuente; qué guía se limpió; cuántas páginas de noon ya tiene Google (de `indexacion.md`) y si hubo algún problema.
+
+
+## Lecciones del plan SEO
+- 17-dic-2026: en texto nuevo no se escribe «inscrito en ReTHUS» del Dr. Fernando Ruiz (se habla de la clínica habilitada). Toda `<table>` de una guía va dentro de `<div class="tabla-caja">…</div>` o en el celular se corta.

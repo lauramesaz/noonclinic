@@ -643,7 +643,7 @@ AQUÍ y en `internacional.py` (las páginas se rehacen solas en el build).
 - **ASPS, briefing paper de turismo de cirugía cosmética** (reconfirmado 30-nov): la infección es la complicación más común en pacientes que
   se operan en el exterior; esperar 5 a 7 días (cuerpo) y 7 a 10 días (cara) antes de volar.
 - **Credencial ya publicada por noon** (noon.clinic/promos/holidays y /promos): el Dr. Fernando Ruiz es cirujano plástico, estético y
-  reconstructivo, inscrito en ReTHUS. Es lo ÚNICO que se dice de su formación. Nada de años, universidad ni sociedades.
+  reconstructivo. (Desde el 15-dic, en texto NUEVO no se escribe «inscrito en ReTHUS» hasta volver a comprobarlo.) Es lo ÚNICO que se dice de su formación. Nada de años, universidad ni sociedades.
 - **Precios "desde" de noon que se pueden citar** (BRIEF de la ronda 2, Laura): SOLO los de fin de año de `landing_promos.py`, en pesos,
   con lo que incluyen, diciendo "para cirugías antes del 15 de enero de 2027", y SOLO hasta esa fecha. En las guías de la agencia sigue la
   regla de `INSTRUCCIONES.md` §1 (único precio: criolipólisis), salvo que `RUTINA.md` diga otra cosa.
