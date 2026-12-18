@@ -70,7 +70,7 @@ Decir siempre "aproximado" en duraciones y "revisa horarios vigentes".
 | Fort Lauderdale (FLL) | Sí | Avianca, JetBlue | (no confirmada: no decir cifra) |
 | Nueva York (JFK) | Sí | Avianca | unas 5 h 30 |
 | Newark (EWR) | No a MDE; sí a Bogotá | United a BOG | — |
-| Orlando (MCO) | Sí | Avianca (de temporada); Frontier anunció vuelo diario desde el 10-dic-2026 | (no confirmada) |
+| Orlando (MCO) | Sí | Avianca (de temporada); Frontier opera vuelo diario desde el 10-dic-2026 (verificado 18-dic-2026) | (no confirmada) |
 | Tampa (TPA) | No a MDE; sí a Bogotá | Avianca a BOG | — |
 | Houston (IAH) | Sí | United | unas 4 h 40 |
 | Atlanta (ATL) | No a MDE; sí a Bogotá | Delta a BOG | — |
