@@ -52,4 +52,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 - 2026-12-11 · 1 Redactor (ES) · **H2 con contraste "X, no Y" y cierre que repite la entrada** (`hilos-tensores-que-esperar-y-cuanto-dura-el-efecto`: "se apaga de a poco, no de un día para otro"; "No es X:" en FAQ). Además causas sin fuente ("suele ser la diferencia", "es probable"): decir solo lo que dice la fuente.
 
+- 2026-12-18 · 1 Redactor (ES) y 2 Adaptador (EN) · **Title de 50 caracteres (límite 46) y contrastes "X, no Y" en el cuerpo** (`cirugia-plastica-en-medellin-desde-orlando` / `plastic-surgery-in-medellin-from-orlando`: "calma, no fiestas", "no se toma por calendario: la toma…", "isn't set by a chart. Your surgeon…"; "actually" suelto). Decir la afirmación una vez.
+
 ## Resueltas
