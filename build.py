@@ -1194,6 +1194,74 @@ REFUERZO_FICHA["mamoplastia-de-aumento"] = {
          'y él mismo te opera en salas de cirugía habilitadas (Q2).'),
     ],
 }
+# T29c (18-dic-2026): /bichectomia es la dueña de "bichectomía en Medellín". Sin precio: noon no publica cifra de bichectomía (la promo dice
+# "Precio según tu caso"); el bloque de precio explica de qué depende y lleva el botón de WhatsApp. Sin ReTHUS (decisión 15-dic).
+# Fuentes abiertas el 18-dic-2026 (WebFetch): ASPS Buccal Fat Removal (introducción, candidates, safety, recovery, procedure), artículo ASPS
+# "Hollow cheeks" (27-feb-2024) y 2 revisiones sistemáticas en PubMed Central (Med Oral Patol Oral Cir Bucal 2018 y 2021). Ver hechos.md.
+_ASPS_BICH = "https://www.plasticsurgery.org/cosmetic-procedures/buccal-fat-removal"
+_ASPS_BICH_PIEL = "https://www.plasticsurgery.org/news/articles/hollow-cheeks-a-focus-on-buccal-fat-removal"
+_REV_BICH_2021 = "https://pmc.ncbi.nlm.nih.gov/articles/PMC8254881/"
+_REV_BICH_2018 = "https://pmc.ncbi.nlm.nih.gov/articles/PMC6051676/"
+REFUERZO_FICHA["bichectomia"] = {
+    "intro": ("¿Te molestan los cachetes porque los sientes muy llenos? La bichectomía retira parte de la grasa de las bolas de Bichat, por dentro de la boca "
+              "y sin cicatriz visible, para afinar las mejillas. Si tu cara ya es delgada, no es para ti. La recuperación es corta: de 3 a 5 días de incapacidad "
+              "aproximada, comida blanda al comienzo y el resultado final entre los 3 y los 6 meses. En noon Clinic, en Medellín, te valora y te opera el "
+              "Dr. Fernando Ruiz, cirujano plástico, en salas de cirugía habilitadas."),
+    # los plegables "Para quién es y para quién no" y "Riesgos que debes conocer" quedan completos dentro de las 2 secciones nuevas
+    "quitar_todo": ["Para quién es y para quién no", "Riesgos que debes conocer"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: el volumen de tus mejillas te molesta",
+             'Es uno de los criterios de la <a href="%s/candidates">ASPS</a>, la Sociedad Estadounidense de Cirujanos Plásticos.' % _ASPS_BICH),
+            ("Sí: estás sana, con un peso estable, no fumas y esperas un cambio realista",
+             'Son los otros criterios de la <a href="%s/candidates">ASPS</a>.' % _ASPS_BICH),
+            ("No: tu cara ya es delgada o angosta",
+             'Según la <a href="%s">ASPS</a>, la bichectomía no suele hacerse en caras delgadas y angostas, porque retirar esa grasa puede hacer que la cara '
+             'se vea más demacrada con los años.' % _ASPS_BICH),
+            ("Con lifting: tu piel ya perdió firmeza",
+             'En un <a href="%s">artículo de la ASPS</a>, un cirujano plástico explica que funciona mejor cuando la grasa de Bichat se palpa y la piel tiene '
+             'buena elasticidad. En personas mayores o con menos elasticidad hace falta combinarla con un <a href="lifting-facial.html">lifting facial</a>.' % _ASPS_BICH_PIEL),
+            ("No: lo haces por otra persona o para parecerte a una imagen ideal",
+             'Tiene que ser una decisión tuya. Así lo plantea la <a href="%s/candidates">ASPS</a>.' % _ASPS_BICH),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>',
+         "", "", "para-quien"),
+        ("Conviene saber", "Lo que <em>conviene saber</em>", lineas([
+            ("Es una cirugía y tiene riesgos",
+             'La <a href="%s/safety">ASPS</a> nombra los riesgos de la anestesia, sangrado, hematoma, acumulación de líquido (seroma), infección, mala '
+             'cicatrización, asimetría, lesión de un conducto salival, lesión de ramas del nervio facial con debilidad temporal o permanente de músculos de '
+             'la cara, adormecimiento u otros cambios de sensibilidad, dolor persistente, inflamación prolongada, trombosis venosa profunda y complicaciones '
+             'del corazón y los pulmones, y un resultado con cambios mínimos que puede requerir otra cirugía. Antes de decidir te los explicamos uno a uno y '
+             'firmas un consentimiento informado.' % _ASPS_BICH),
+            ("Lo que muestran los estudios",
+             'Una <a href="%s">revisión sistemática de 2021</a>, publicada en la revista Medicina Oral, Patología Oral y Cirugía Bucal, reunió 134 bichectomías '
+             'y encontró 7 complicaciones. Las más comunes fueron dificultad para abrir la boca (trismo, 3 casos) y parálisis transitoria de una rama del '
+             'nervio facial (2 casos). Los autores advierten que la evidencia sobre su eficacia es escasa y de baja calidad.' % _REV_BICH_2021),
+            ("Cómo es la recuperación",
+             'Los primeros días comes blando o líquido, según te indique tu cirujano: la <a href="%s/recovery">ASPS</a> habla de dieta líquida por varios '
+             'días o más. La inflamación baja a lo largo de varias semanas.' % _ASPS_BICH),
+        ], numerar=True) + '<p class="pista rev">Equipo médico de noon. Los tiempos exactos te los da tu cirujano según tu caso.</p>',
+         "marfil", "", "conviene-saber"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">ASPS: Buccal Fat Removal</a>, <a href="%s/candidates">candidatos</a>, <a href="%s/safety">riesgos</a> y <a href="%s/recovery">recuperación</a>'
+         % (_ASPS_BICH, _ASPS_BICH, _ASPS_BICH, _ASPS_BICH), "Consultadas el 18 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Hollow cheeks: A focus on buccal fat removal</a>' % _ASPS_BICH_PIEL, "Artículo del 27 de febrero de 2024. Consultado el 18 de diciembre de 2026."),
+        ('<a href="%s">Traboulsi-Garet B. y otros. Buccal fat pad excision for cheek refinement: A systematic review</a>' % _REV_BICH_2021,
+         "Med Oral Patol Oral Cir Bucal, 2021. Consultado el 18 de diciembre de 2026."),
+        ('<a href="%s">Moura L. B. y otros. Buccal fat pad removal to improve facial aesthetics: an established technique?</a>' % _REV_BICH_2018,
+         "Med Oral Patol Oral Cir Bucal, 2018. Consultado el 18 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿La bichectomía puede dejar la cara hundida con los años?",
+         'Depende de tu cara y de cuánto se retire. La <a href="%s">ASPS</a> explica que no suele hacerse en caras delgadas y angostas, porque la cara puede '
+         'verse más demacrada con la edad, y una <a href="%s">revisión de 2018</a> advierte que retirar de más puede dar un resultado desfavorable y que el '
+         'efecto a largo plazo no está claro. Por eso tu cirujano mira cuánta grasa tienes antes de decidir cuánto retirar, o si conviene operarte.'
+         % (_ASPS_BICH, _REV_BICH_2018)),
+        ("¿Quién hace la bichectomía en noon y dónde?",
+         'El Dr. Fernando Ruiz, cirujano plástico. La valoración ($200.000) es con él, en persona, en la Torre Médica El Tesoro 2, en El Poblado (Medellín), '
+         'y él mismo te opera en salas de cirugía habilitadas (Q2), nunca en un consultorio.'),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -1204,6 +1272,24 @@ for _s, _r in REFUERZO_FICHA.items():
 CX_N["mommy-makeover"]["todo"] = [(h, t.replace('Senos con poco volumen: <a href="mamoplastia-de-aumento.html">aumento con implantes</a>.',
                                                  'Senos con poco volumen: <a href="mamoplastia-de-aumento.html">aumento de senos en Medellín</a>, con implantes.'))
                                   for h, t in CX_N["mommy-makeover"]["todo"]]
+# T29c (18-dic-2026): 4 fichas de rostro le pasan a /bichectomia el enlace "bichectomía en Medellín" (aquí y no en datos_noon*.py, para no cambiar la huella ?v=).
+def _enlace_bich(slug, campo, viejo, nuevo):
+    _x = CX_N[slug]
+    _hecho = [(a, b.replace(viejo, nuevo)) for a, b in _x[campo]]
+    assert _hecho != _x[campo], "T29c: no se encontró el texto en %s" % slug
+    _x[campo] = _hecho
+_enlace_bich("lipopapada", "faq_nuevas", "para afinar el tercio medio del rostro. En la valoración se mira de dónde viene lo que te molesta.",
+             'para afinar el tercio medio del rostro. Si el volumen está en los cachetes, mira la <a href="bichectomia.html">bichectomía en Medellín</a>. '
+             'En la valoración se mira de dónde viene lo que te molesta.')
+_enlace_bich("mentoplastia", "todo", '<li>Si lo que te molesta es la nariz, se evalúa la <a href="rinoplastia.html">rinoplastia</a>',
+             '<li>Si lo que te molesta son las mejillas llenas, se evalúa la <a href="bichectomia.html">bichectomía en Medellín</a>, que no es para todas las caras.</li>'
+             '<li>Si lo que te molesta es la nariz, se evalúa la <a href="rinoplastia.html">rinoplastia</a>')
+_enlace_bich("lifting-facial", "todo", 'Si conviene combinarlos en la misma cirugía lo decide tu cirujano.',
+             'La <a href="https://www.plasticsurgery.org/cosmetic-procedures/buccal-fat-removal/procedure">ASPS</a> explica también que a veces la grasa de las '
+             'mejillas (bolsa de Bichat) se retira durante un lifting, sin incisión dentro de la boca; si eso es lo que buscas, mira la '
+             '<a href="bichectomia.html">bichectomía en Medellín</a>. Si conviene combinarlos en la misma cirugía lo decide tu cirujano.')
+_enlace_bich("rinoplastia-y-mentoplastia", "faq_nuevas", "Se puede evaluar, pero no es un paquete fijo. La bichectomía afina las mejillas",
+             'Se puede evaluar, pero no es un paquete fijo. La <a href="bichectomia.html">bichectomía en Medellín</a> afina las mejillas')
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")

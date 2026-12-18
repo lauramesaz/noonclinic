@@ -44,7 +44,7 @@ SEO = {
                              'Cirugía para la flacidez de mejillas, mandíbula y cuello: reposiciona las capas profundas y retira la piel sobrante. Valoración presencial en Medellín.'),
     # bichectomía en Medellín
     'bichectomia.html': ('Bichectomía en Medellín: afinar las mejillas',
-                          'Retira parte de las bolsas de Bichat para afinar las mejillas, por dentro de la boca y sin cicatriz visible. No es para todos: se valora en Medellín.'),
+                          'Afina las mejillas retirando parte de las bolas de Bichat por dentro de la boca. Para quién sí y para quién no, riesgos, recuperación y valoración en Medellín.'),
     # mentoplastia en Medellín
     'mentoplastia.html': ('Mentoplastia en Medellín: cirugía de mentón',
                            'Cirugía del mentón para proyectarlo o reducirlo, con implante o remodelando el hueso, para equilibrar el perfil. Te valora el cirujano en persona en Medellín.'),
