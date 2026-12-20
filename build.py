@@ -1262,6 +1262,41 @@ REFUERZO_FICHA["bichectomia"] = {
          'y él mismo te opera en salas de cirugía habilitadas (Q2), nunca en un consultorio.'),
     ],
 }
+# T43 (20-dic-2026): /nutricion es la dueña de "nutrición personalizada medellín" (puesto 14,2, unas 60 apariciones en 4 semanas, Colombia).
+# Sin precio: noon no publica cifra de nutrición. Fuente nueva (abierta el 20-dic-2026): NIMH, trastornos de la conducta alimentaria
+# (ver _agencia-seo/hechos.md, bloque "Nutrición"). Lo demás remite a los bloques de «Todo sobre» que ya tienen sus fuentes.
+_NIMH_TCA = "https://www.nimh.nih.gov/health/topics/eating-disorders"
+_PRECIO_NUT = ('Cada plan cuesta distinto, porque cambia cuántas consultas necesitas y cada cuánto son los controles. '
+               'Pregúntalo por WhatsApp y te decimos el valor antes de agendar.')
+REFUERZO_FICHA["nutricion"] = {
+    "intro": ("¿Quieres comer mejor sin dietas de moda, prepararte para una cirugía o mantener tu peso después de operarte? Con la nutrición personalizada "
+              "de noon, la Dra. Valeria Enciso, médica estética, arma contigo en Medellín un plan de comidas que encaje con tu objetivo, tu salud y tus horarios."),
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: quieres cambiar tus hábitos de comida y sostenerlos",
+             'El plan sale de lo que comes hoy y de tus horarios, para que lo puedas seguir entre semana, con el almuerzo del trabajo, y también el fin de semana.'),
+            ("Sí: te vas a operar o ya te operaste",
+             'Si tienes una cirugía programada o te operaste hace poco, el objetivo del plan se fija alrededor de ella. Más abajo, en «Nutrición antes y '
+             'después de una cirugía», está lo que dice la ASPS sobre comer bien y recuperarte.'),
+            ("No es para ti si buscas bajar muchos kilos en pocas semanas",
+             'Aquí el objetivo no es una cifra para una fecha, sino hábitos que puedas sostener. Si alguien te promete muchos kilos en pocas semanas, lee '
+             'antes «Atajos que conviene evitar», más abajo.'),
+            ("Busca apoyo especializado si la comida o el peso te angustian",
+             'Si comer, dejar de comer o el miedo a subir de peso te ocupan buena parte del día, cuéntalo. El <a href="%s">Instituto Nacional de Salud Mental '
+             'de EE. UU. (NIMH)</a> explica que los trastornos de la conducta alimentaria son enfermedades serias que se pueden tratar con éxito, y que detectarlos '
+             'y tratarlos a tiempo es importante para recuperarse por completo. En ese caso un plan de alimentación solo no basta.' % _NIMH_TCA),
+        ]) + '<p class="pista rev">Texto del equipo médico de noon.</p>', "", "", "para-quien"),
+        ("Precio", "¿Cuánto cuesta la nutrición personalizada?",
+         '<p class="sub rev">%s</p><div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Pedir el valor por WhatsApp</a>'
+         '<a class="boton" href="formas-de-pago.html">Cómo se paga</a></div>' % (
+             _PRECIO_NUT, "https://wa.me/" + WHATSAPP + "?text=" + quote(MENSAJE_WA_VALOR % "la nutrición personalizada")), "marfil", "", "precio"),
+    ],
+    "faq": [
+        ("¿Cuánto cuesta la nutrición personalizada en Medellín?",
+         'No hay una tarifa única para todos: cambia con el número de consultas y controles. El valor te lo damos por WhatsApp antes de que agendes, y en '
+         '<a href="formas-de-pago.html">formas de pago</a> ves cómo se paga.'),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
