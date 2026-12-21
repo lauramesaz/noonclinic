@@ -94,6 +94,61 @@ prensa) y con que las fichas en español empiecen a traer visitas.
 3. "mentoplastia y rinoplastia": que siga pasando a /rinoplastia-y-mentoplastia, y "mentoplastia en medellín" a /mentoplastia.
 4. Seguimiento de las 10 fichas: posición frente a la fila del 11-oct a 7-nov.
 
+## Foto del 21-dic-2026 (últimos 28 días: 22-nov al 19-dic)
+
+**Total:** 20 clics · 2.856 impresiones · CTR 0,7 % · posición media 53,0.
+De los 20 clics, 5 son de la búsqueda "noon clinic" (22 impr.), 12 llegan sin búsqueda visible y 3 por búsquedas sin la marca.
+
+**Sin la marca (búsquedas que no dicen "noon"):** 3 clics · 1.499 impresiones en 257 búsquedas distintas ·
+posición media 57,3. Por país: España 2/200 · Georgia 1/1 · Colombia 0/990 · México 0/141 · Estados Unidos 0/55.
+**Búsquedas sin la marca en primera página** (posición media 10 o mejor, 3 o más impresiones): **9** ("diastasis recti" 8,9,
+"¿qué desventajas tienen los hilos tensores?" 8,8, "diastasis de rectos abdominales" 9,2, "precio de labios con acido hialuronico" 8,8,
+"cirugía diastasis abdominal" 8,2, "cirugía diástasis" 8,8, "mastopexia bogota" 9,0, "operacion de diastasis abdominal" 8,3, "que es diastasis" 8,0).
+
+**Países (clics / impresiones, todo):** Colombia 11/2.030 · España 3/264 · EE. UU. 3/137 · Francia 1/4 · Suiza 1/1 · Georgia 1/1 ·
+México 0/172 · Reino Unido 0/24 · Chile 0/22 · Panamá 0/16.
+
+**Búsquedas sin la marca (top 10, impresiones · posición):** melasma 41 · 33 (2 clics) · labioplastia medellin 19 · 31 (1 clic) ·
+blefaroplastia precio medellín 59 · 85 · hilos tensores en senos 44 · 54 · hilos tensores senos 32 · 55 ·
+nutrición personalizada medellín 32 · 13 · mastopexia medellin 30 · 85 · nutricion personalizada medellin 29 · 14 ·
+tratamiento melasma medellin 28 · 87 · cirugia de parpados en medellin 27 · 84.
+
+**Páginas (top 10, clics / impresiones):** / 9/92 · /melasma-por-que-aparece-y-como-se-trata 2/128 · /labioplastia 1/140 ·
+/abdominoplastia 1/129 · /braquioplastia 1/86 · /microagujas 1/57 · /medicina-estetica 1/51 · /especialistas 1/37 ·
+/plastic-surgery-in-colombia-facts-and-figures 1/30 · /hifu 1/20.
+
+**Búsquedas que compiten** (2 o más páginas de noon, 3 o más impresiones): **20 sin la marca** (antes 17; meta del plan: 5 o menos). Las principales:
+- "mentoplastia en medellín" (36): /mentoplastia (pos. 28) · /rinoplastia-y-mentoplastia (63) · /menton-y-mandibula-con-acido-hialuronico (88) · /cirugia-plastica (96).
+- "mastopexia medellin" (37): /mastopexia (91) · /mastopexia-con-implantes (82).
+- "acido hialuronico medellin" (24): /acido-hialuronico (96) · /labios-con-acido-hialuronico (19).
+- "liposuccion en medellin" (20), "liposuccion medellin" (12), "liposucción medellín" (11): /liposuccion (69 a 93) · guía para EE. UU. (4 a 46).
+- "mentoplastia medellin" (17): /menton-y-mandibula-con-acido-hialuronico (28) · /mentoplastia (46) · /rinoplastia-y-mentoplastia (75).
+- Otras: bioestimuladores medellin, mastopexia rionegro, mamoplastia medellin/medellín, aumento de senos medellin, levantamiento de senos medellin, mastopexia en medellin, rhinoplasty/rinoplastia medellin, rinomodelacion, acido hialuronico en medellin, lipopapada (2).
+
+**Cambió de página entre quincenas** (22-nov al 5-dic → 6 al 19-dic): 6 búsquedas.
+"liposuccion medellin" pasó de la guía para EE. UU. a /liposuccion (2 impr.); "mastopexia medellin" pasó de /mastopexia a /mastopexia-con-implantes (17 de 32);
+"mentoplastia medellin" pasó a /menton-y-mandibula-con-acido-hialuronico (6 de 9); "rinoplastia medellin" pasó a la ficha en inglés (1 de 2);
+"aumento de senos medellin" pasó a /mamoplastia-de-aumento (5 de 9); "rinomodelacion medellin" pasó a /acido-hialuronico (2 de 6).
+
+**Cerca de la primera página** (sin contar las que salen solo por "noon clinic"): /diastasis-abdominal-que-es-y-como-se-sabe (18,9; "diastasis recti" 9, 115 impr.),
+/labios-con-acido-hialuronico (17,4; "precio de labios con acido hialuronico" 9), /lipo-en-medellin-para-pacientes-de-estados-unidos (17,1; "liposuccion ultrasonica medellin" 11),
+/skinboosters-o-bioestimuladores-cual-necesita-tu-piel (14,8; "bioestimuladores" 11), /especialistas (13,7), /plastic-surgery-in-colombia-facts-and-figures (16,5),
+/collagen-biostimulators-medellin (13,2; "bioestimuladores medellin" 2), /cuando-puedo-volar-despues-de-una-lipo (9,2), /operarme-en-diciembre-en-colombia (4,3).
+/tu-proceso, /valoracion y /otra-ciudad solo por la marca: no cuentan.
+
+**Seguimiento de las 10 fichas** (posición · impresiones): mentoplastia 30 · 24 · lipotransferencia-glutea 66 · 34 ·
+rinoplastia-y-mentoplastia 55 · 23 · mastopexia-sin-implantes 93 · 1 · braquioplastia 40 · 86 · nutricion 29 · 113 ·
+otoplastia 55 · 28 · liposuccion 81 · 52 · abdominoplastia 74 · 129 · mamoplastia-de-aumento 72 · 94.
+La que más subió: rinoplastia-y-mentoplastia (67 → 55). En el puesto 40 o mejor: 3 de 10 (mentoplastia, braquioplastia en el 40, nutricion; meta al 7-feb-2027: 4).
+
+**Indexación:** 197 páginas en el sitemap, **179 en Google**, 18 todavía no (6 "Google no reconoce esta URL",
+12 "Descubierta: actualmente sin indexar"). Todas son fichas en inglés para EE. UU. (facelift, hifu, prp, thigh-lift, thread-lift,
+chemical-peel, skin-boosters, breast-lift, guides, why-noon-clinic…).
+
+**Lectura:** clics 20 (antes 18) y apariciones 2.856 (antes 1.772). El aumento viene de Colombia (2.030, antes 988); EE. UU. bajó a 137 (antes 153).
+Clics sin la marca: 3 (antes 4). Primera página sin la marca: 9 (antes 5), casi todo la guía de diástasis. Indexadas 179 (antes 176). Fichas en el puesto 40 o mejor: 3 (igual).
+Competencia entre páginas: 20 (antes 17), sube; mastopexia y mentoplastia siguen repartidas.
+
 ## Foto del 14-dic-2026 (últimos 28 días: 15-nov al 12-dic)
 
 **Total:** 18 clics · 1.772 impresiones · CTR 1,0 % · posición media 47,5.
@@ -522,55 +577,3 @@ colombia", "plastic surgery in colombia medellin", "otoplasty columbia sc" (las 
 de la primera página). Nuevas de Colombia: "lipotransferencia medellín" (10, pasó a ser la 3.ª), "mentoplastia en medellín",
 "hilos tensores barranquilla" (6, sube). Sin páginas en posición ≤20 con muchas impresiones y pocos clics, salvo
 /medicina-estetica (posición 9,6, 9 impr.). Las fichas de cirugía siguen en posiciones 60–90.
-
-## Foto del 26-oct-2026 (datos del 30-sep al 24-oct)
-
-**Total:** 4 clics · 186 impresiones · CTR 2,2 % · posición media 59,2.
-
-**Países (clics / impresiones):** Colombia 3/86 · España 1/72 · Estados Unidos 0/16 · México 0/3 ·
-Brasil 0/3 · Costa Rica 0/1 · Venezuela 0/1 · Perú 0/1 · Arabia Saudí 0/1 · Bután 0/1 · Argentina 0/1.
-
-**Consultas principales (clics / impresiones), 32 en total:**
-| Consulta | Clics | Impr. |
-|---|---|---|
-| noon clinic | 2 | 9 |
-| mentoplastia y rinoplastia | 0 | 51 |
-| lipoabdominoplastia con transferencia glutea | 0 | 9 |
-| transferencia de grasa a gluteos | 0 | 8 |
-| lipotransferencia medellín | 0 | 7 |
-| lipotransferencia glutea | 0 | 6 |
-| nutricion personalizada medellin | 0 | 3 |
-| hilos tensores barranquilla | 0 | 3 |
-| lipotransferencia gluteos | 0 | 3 |
-| braquioplastia en medellin | 0 | 2 |
-
-**Páginas principales (clics / impresiones), 30 en total:**
-| Página | Clics | Impr. |
-|---|---|---|
-| / | 3 | 26 |
-| /valoracion | 1 | 4 |
-| /mentoplastia | 0 | 54 |
-| /lipotransferencia-glutea | 0 | 36 |
-| /especialistas | 0 | 17 |
-| /medicina-estetica | 0 | 13 |
-| /ginecomastia | 0 | 11 |
-| /nutricion | 0 | 9 |
-| /plastic-surgery-in-colombia-from-houston | 0 | 7 |
-| /cirugia-plastica | 0 | 5 |
-
-**Indexación (informe de esta semana):** 74 indexadas · 111 sin indexar:
-- 85 "Descubierta: actualmente sin indexar" (Google las conoce pero aún no las lee; sube por las
-  fichas nuevas ES/EN del 20 y 21-oct).
-- 15 "Rastreada: actualmente sin indexar" (Google las leyó y por ahora no las incluye).
-- 6 "Duplicada sin canónica" (/valoracion?cx=…, ya resuelto en la web; se limpia solo).
-- 3 "Página con redirección" y 2 "Alternativa con canónica adecuada" (lo esperado).
-
-**Lectura:** subida pequeña frente a la foto anterior (de 3 a 4 clics, de 129 a 186 impresiones),
-sobre todo desde Colombia (55 → 86). Consultas nuevas, todas de Colombia y en español, de la
-parte de estética y nutrición: "nutricion personalizada medellin" (5 impr. sumando con tilde,
-posición ~60), "braquioplastia en medellin" (3), "hilos tensores barranquilla" (3) y "ginecomastia
-precio". EE. UU. sigue bajo (16 impr., posición ~80), con búsquedas de precio de rinoplastia en
-inglés ("rhinoplasty colombia cost", "how much is a nose job in colombia"). Las páginas generales
-(/, /especialistas, /medicina-estetica, /cirugia-plastica) ya salen en primera página (posición
-5–11); las fichas de cirugía siguen lejos (60–90). Temas que valen: nutrición personalizada en
-Medellín y braquioplastia en Medellín (precio y recuperación).
