@@ -46,8 +46,9 @@ SEO = {
     'bichectomia.html': ('Bichectomía en Medellín: afinar las mejillas',
                           'Afina las mejillas retirando parte de las bolas de Bichat por dentro de la boca. Para quién sí y para quién no, riesgos, recuperación y valoración en Medellín.'),
     # mentoplastia en Medellín
+    # 21-dic-2026 (T29d): /mentoplastia es la dueña de "mentoplastia en Medellín"; el título se queda.
     'mentoplastia.html': ('Mentoplastia en Medellín: cirugía de mentón',
-                           'Cirugía del mentón para proyectarlo o reducirlo, con implante o remodelando el hueso, para equilibrar el perfil. Te valora el cirujano en persona en Medellín.'),
+                           'Mentoplastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: implante o hueso, para quién sí y para quién no, riesgos, recuperación y valoración.'),
     # otoplastia en Medellín
     'otoplastia.html': ('Otoplastia en Medellín: cirugía de orejas',
                          'Acerca las orejas a la cabeza o corrige su forma, con la cicatriz detrás de la oreja. Para adultos y niños desde unos 6 años. Primero, valoración en Medellín.'),

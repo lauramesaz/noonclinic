@@ -1297,6 +1297,93 @@ REFUERZO_FICHA["nutricion"] = {
          '<a href="formas-de-pago.html">formas de pago</a> ves cómo se paga.'),
     ],
 }
+# T29d (21-dic-2026): /mentoplastia es la dueña de "mentoplastia en Medellín" (Search Console, Colombia, 23-nov a 20-dic: puesto 28 en /mentoplastia,
+# 63 en /rinoplastia-y-mentoplastia; "mentoplastia medellin" caía en /menton-y-mandibula-con-acido-hialuronico, que no es cirugía).
+# Sin precio de mentoplastia: noon no publica cifra (promos/mentoplastia dice «Precio según tu caso»); solo la valoración de $200.000. Sin ReTHUS (decisión 15-dic).
+# Fuentes abiertas el 21-dic-2026 (WebFetch): ASPS Chin Surgery (introducción, candidates, safety, recovery, procedure), blog ASPS del Dr. Chidyllo
+# (8-dic-2017), artículo ASPS de papada (2-sep-2025) y FDA Dermal Fillers (vigente 07/06/2023). Ver _agencia-seo/hechos.md, bloque "Mentoplastia en Medellín".
+_ASPS_MENT = "https://www.plasticsurgery.org/cosmetic-procedures/chin-surgery"
+_ASPS_MENT_BLOG = "https://www.plasticsurgery.org/news/blog/plastic-surgery-options-for-patients-with-a-small-or-recessed-chin"
+_ASPS_PAPADA = "https://www.plasticsurgery.org/news/articles/double-chin-liposuction-the-key-to-a-chiseled-jawline"
+_FDA_RELLENO = "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers"
+_TABLA_MENT = ('<div class="tabla-caja rev"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cómo se hace</th><th>Incapacidad aprox.</th><th>Ten en cuenta</th></tr></thead><tbody>'
+               '<tr><td>Mentoplastia con implante</td><td>Le da más proyección al mentón</td>'
+               '<td>Cirugía. Un implante de silicona con forma se coloca sobre el hueso del mentón (<a href="%s">ASPS</a>), por una incisión dentro de la boca o bajo el mentón (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>7 a 10 días</td>'
+               '<td>Tiene riesgos propios del implante: que se desplace o que se forme tejido cicatricial grueso a su alrededor (<a href="%s/safety">ASPS</a>)</td></tr>'
+               '<tr><td>Mentoplastia ósea (genioplastia)</td><td>Lleva el mentón hacia adelante, o lo reduce si sobresale de más</td>'
+               '<td>Cirugía sobre tu propio hueso, sin implante (<a href="%s">ASPS</a>). Para llevarlo adelante, el hueso se corta desde dentro de la boca y se desliza (<a href="%s">blog de la ASPS</a>)</td>'
+               '<td>7 a 10 días</td>'
+               '<td>Es el camino para reducir un mentón. Frente al implante, la cirugía y el posoperatorio son más grandes, y puede quedar adormecimiento del labio, por lo general temporal (<a href="%s">blog de la ASPS</a>)</td></tr>'
+               '<tr><td><a href="menton-y-mandibula-con-acido-hialuronico.html">Relleno con ácido hialurónico</a></td><td>Da algo de proyección sin cirugía. No reduce el mentón</td>'
+               '<td>Sin cirugía: inyecciones, con la médica estética</td>'
+               '<td>Puede quedar inflamación leve de 2 a 5 días</td>'
+               '<td>El efecto es temporal: según la <a href="%s">FDA</a>, algunos rellenos el cuerpo los absorbe con el tiempo, y la <a href="%s">ASPS</a> dice que dura menos. El riesgo que más preocupa es inyectarlo sin querer dentro de un vaso sanguíneo (<a href="%s">FDA</a>)</td></tr>'
+               '</tbody></table></div>') % (_ASPS_MENT, _ASPS_MENT, _ASPS_MENT, _ASPS_MENT, _ASPS_MENT_BLOG, _ASPS_MENT_BLOG, _FDA_RELLENO, _ASPS_MENT, _FDA_RELLENO)
+REFUERZO_FICHA["mentoplastia"] = {
+    "intro": ("¿Sientes que tu mentón se ve corto o que a tu perfil le falta proyección? La mentoplastia es la cirugía del mentón: le da proyección con un "
+              "implante sobre el hueso, o mueve hacia adelante o reduce tu propio hueso. En noon Clinic te valora y te opera el Dr. Fernando Ruiz, "
+              "cirujano plástico, en salas de cirugía habilitadas. Todo empieza con una valoración presencial en Medellín."),
+    # "¿Implante o remodelar el hueso?" queda en la tabla nueva y "Riesgos que debes conocer" completo en "Riesgos, recuperación y tu decisión"
+    "quitar_todo": ["¿Implante o remodelar el hueso?", "Riesgos que debes conocer"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: te molesta tu mentón, o lo sientes corto o con poca proyección",
+             'Y además estás sana o sano, con un peso estable, no fumas y esperas un cambio realista. Son los criterios de la <a href="%s/candidates">ASPS</a>, '
+             'la Sociedad Estadounidense de Cirujanos Plásticos.' % _ASPS_MENT),
+            ("A veces, junto con la nariz",
+             'Si te vas a operar la nariz, tu cirujano puede recomendarte también el mentón: su tamaño puede hacer ver la nariz más grande o más pequeña '
+             '(<a href="%s">ASPS</a>). Lo explicamos en <a href="rinoplastia-y-mentoplastia.html">rinoplastia y mentoplastia</a>.' % _ASPS_MENT),
+            ("Otra cirugía: lo que más se nota es grasa en la papada",
+             'La mentoplastia no retira grasa. Para eso está la <a href="lipopapada.html">lipopapada</a>. Un <a href="%s">artículo de la ASPS</a> cuenta que '
+             'algunos cirujanos la hacen junto con el aumento de mentón.' % _ASPS_PAPADA),
+            ("No: lo haces por otra persona o para parecerte a una imagen ideal",
+             'Tiene que ser una decisión tuya. Así lo plantea la <a href="%s/candidates">ASPS</a>.' % _ASPS_MENT),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>',
+         "", "", "para-quien"),
+        ("Compara", "¿Implante, hueso <em>o relleno</em>?", _TABLA_MENT
+         + '<p class="pista rev">Equipo médico de noon. Los tiempos de incapacidad son aproximados. Qué camino te sirve a ti lo decide tu cirujano en la valoración.</p>',
+         "", "Hay tres caminos para cambiar el mentón: dos con cirugía y uno con inyecciones.", "compara"),
+        ("Antes de operarte", "Riesgos, recuperación <em>y tu decisión</em>", lineas([
+            ("Es una cirugía y tiene riesgos",
+             'La <a href="%s/safety">ASPS</a> nombra estos riesgos. Generales: los de la anestesia, sangrado, hematoma, infección, trombosis venosa profunda y '
+             'complicaciones del corazón y los pulmones. Del implante: que se desplace o que se forme tejido cicatricial grueso a su alrededor (contractura capsular). '
+             'En la piel y los tejidos: acumulación de líquido (seroma), quistes de grasa, muerte de tejido graso (necrosis grasa), bultos, pérdida de piel, cambio '
+             'de color de la piel o inflamación prolongada, y adormecimiento u otros cambios de sensibilidad. En la cicatriz: mala cicatrización y cicatrices '
+             'desfavorables. Y además: asimetría, dolor persistente, un resultado que no queda como se esperaba y la posibilidad de otra cirugía. Antes de decidir '
+             'te los explicamos uno a uno y firmas un consentimiento informado.' % _ASPS_MENT),
+            ("Cómo es la recuperación",
+             'Según la <a href="%s/recovery">ASPS</a>, puede que salgas con gasas o vendajes, o sin ellos, y después uses un vendaje elástico o una prenda de '
+             'compresión. La cicatrización sigue por varias semanas mientras baja la inflamación. En noon, como guía, la incapacidad es de 7 a 10 días. Los cuidados '
+             'día a día están más abajo, en «Cuidados después de la cirugía».' % _ASPS_MENT),
+            ("Pon en la balanza el cambio y los riesgos",
+             'Es una decisión muy personal: piensa si el cambio cumple lo que buscas y si sus riesgos te parecen aceptables (<a href="%s/safety">ASPS</a>).' % _ASPS_MENT),
+        ], numerar=True) + '<p class="pista rev">Equipo médico de noon. Los tiempos exactos te los da tu cirujano según tu caso.</p>',
+         "marfil", "", "conviene-saber"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">ASPS: Chin Surgery</a>, <a href="%s/candidates">candidatos</a>, <a href="%s/safety">riesgos</a>, <a href="%s/procedure">procedimiento</a> '
+         'y <a href="%s/recovery">recuperación</a>' % (_ASPS_MENT, _ASPS_MENT, _ASPS_MENT, _ASPS_MENT, _ASPS_MENT), "Consultadas el 21 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Plastic surgery options for patients with a small or recessed chin</a>' % _ASPS_MENT_BLOG,
+         "Blog del Dr. Stephen Chidyllo, 8 de diciembre de 2017. Consultado el 21 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Double chin liposuction: The key to a chiseled jawline</a>' % _ASPS_PAPADA,
+         "Artículo del 2 de septiembre de 2025. Consultado el 21 de diciembre de 2026."),
+        ('<a href="%s">FDA: Dermal Fillers (Soft Tissue Fillers)</a>' % _FDA_RELLENO, "Consultada el 21 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿Se puede reducir un mentón que sobresale?",
+         'Sí. Según la <a href="%s">ASPS</a>, cuando el mentón sobresale de más se puede retirar parte del hueso para reducirlo. Eso no se logra con un '
+         'implante ni con un relleno, que suman volumen. En la valoración tu cirujano te dice si es tu caso.' % _ASPS_MENT),
+        ("¿Cuánto cuesta una mentoplastia en Medellín?",
+         'Depende de tu caso: si se hace con implante o trabajando el hueso, si se combina con otra cirugía como la rinoplastia o la lipopapada, la anestesia '
+         'y el tiempo de quirófano. No hay un precio fijo publicado: después de la valoración presencial en Medellín recibes tu presupuesto por escrito, con '
+         'todo lo que incluye. Te explicamos de qué depende en '
+         '<a href="de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia.html">precio de la cirugía plástica en Colombia</a>.'),
+        ("¿Quién hace la mentoplastia en noon y dónde?",
+         'El Dr. Fernando Ruiz, cirujano plástico de noon. La valoración ($200.000) es con él, en persona, en la Torre Médica El Tesoro 2, en El Poblado (Medellín), '
+         'y él mismo te opera en salas de cirugía habilitadas (Q2), nunca en un consultorio.'),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -1325,6 +1412,29 @@ _enlace_bich("lifting-facial", "todo", 'Si conviene combinarlos en la misma ciru
              '<a href="bichectomia.html">bichectomía en Medellín</a>. Si conviene combinarlos en la misma cirugía lo decide tu cirujano.')
 _enlace_bich("rinoplastia-y-mentoplastia", "faq_nuevas", "Se puede evaluar, pero no es un paquete fijo. La bichectomía afina las mejillas",
              'Se puede evaluar, pero no es un paquete fijo. La <a href="bichectomia.html">bichectomía en Medellín</a> afina las mejillas')
+# T29d (21-dic-2026): fichas hermanas le pasan a /mentoplastia el enlace "mentoplastia en Medellín" (aquí y no en datos_noon*.py, para no cambiar la huella ?v=).
+# /rinoplastia-y-mentoplastia ya lo tenía (ver_tambien "¿Solo te molesta el mentón? Mentoplastia en Medellín"); su título no se toca.
+def _cambiar(dic, slug, campo, viejo, nuevo):
+    _x = dic[slug]
+    _hecho = [tuple(b.replace(viejo, nuevo) if isinstance(b, str) else b for b in it) for it in _x[campo]]
+    assert _hecho != [tuple(it) for it in _x[campo]], "T29d: no se encontró el texto en %s" % slug
+    _x[campo] = _hecho
+_cambiar(TR_N, "menton-y-mandibula-con-acido-hialuronico", "ver_tambien",
+         "¿Buscas un cambio en la estructura del mentón?",
+         "¿Buscas un cambio en la estructura del mentón? La mentoplastia es la cirugía; el ácido hialurónico es otra opción, sin cirugía.")
+_cambiar(TR_N, "menton-y-mandibula-con-acido-hialuronico", "ver_tambien", "Conoce la mentoplastia", "Mentoplastia en Medellín")
+_cambiar(TR_N, "menton-y-mandibula-con-acido-hialuronico", "todo",
+         'La <a href="mentoplastia.html">mentoplastia</a> es otra cosa: una cirugía de 1 a 2 horas que cambia la estructura,',
+         'La <a href="mentoplastia.html">mentoplastia</a> es otra cosa: es la cirugía del mentón, y el relleno es la opción sin cirugía. La cirugía dura de 1 a 2 horas, cambia la estructura')
+_cambiar(CX_N, "lipopapada", "todo",
+         'Por eso la lipopapada se combina a menudo con la <a href="mentoplastia.html">mentoplastia</a>,',
+         'Por eso la lipopapada se combina a menudo con la cirugía del mentón (mira la <a href="mentoplastia.html">mentoplastia en Medellín</a>),')
+# La pregunta vieja "¿Se puede hacer sin cirugía?" de /mentoplastia: con fuente y con el enlace a la ficha del relleno.
+CX_N["mentoplastia"]["faq"] = [(q, 'En algunos casos, sí. La <a href="%s">ASPS</a> explica que el cirujano puede proponer un relleno como alternativa, con un efecto '
+                                   'que dura menos, y la <a href="%s">FDA</a> explica que algunos rellenos el cuerpo los absorbe con el tiempo. En noon es el '
+                                   '<a href="menton-y-mandibula-con-acido-hialuronico.html">mentón con ácido hialurónico</a>, con la médica estética. El relleno '
+                                   'suma volumen: para reducir un mentón que sobresale, el camino es la cirugía.' % (_ASPS_MENT, _FDA_RELLENO))
+                               if q == "¿Se puede hacer sin cirugía?" else (q, r) for q, r in CX_N["mentoplastia"]["faq"]]
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")
