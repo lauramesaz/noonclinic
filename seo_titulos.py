@@ -85,8 +85,9 @@ SEO = {
     'mini-abdominoplastia.html': ('Mini abdominoplastia en Medellín: abdomen bajo',
                                    'Versión corta de la abdominoplastia para piel y grasa sobrante solo bajo el ombligo, con una cicatriz más pequeña. Mini o completa: se define en Medellín.'),
     # braquioplastia en Medellín
+    # 22-dic-2026 (T29e): /braquioplastia es la dueña de "braquioplastia en Medellín"; el título se queda.
     'braquioplastia.html': ('Braquioplastia en Medellín: cirugía de brazos',
-                             'Retira la piel y la grasa sobrante de la cara interna del brazo, donde queda la cicatriz. Es frecuente tras bajar mucho de peso. Valoración en Medellín.'),
+                             'Braquioplastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: lipo, mini o completa, para quién sí y para quién no, riesgos, cicatriz y valoración.'),
     # lifting de muslos en Medellín
     'lifting-de-muslos.html': ('Lifting de muslos en Medellín: piel sobrante',
                                 'Retira la piel y la grasa sobrante de la cara interna de los muslos y levanta los tejidos, sobre todo tras bajar mucho de peso. Te valoramos en Medellín.'),

@@ -1384,6 +1384,110 @@ REFUERZO_FICHA["mentoplastia"] = {
          'y él mismo te opera en salas de cirugía habilitadas (Q2), nunca en un consultorio.'),
     ],
 }
+# T29e (22-dic-2026): /braquioplastia es la dueña de "braquioplastia en Medellín" (Search Console, Colombia, 23-nov a 20-dic: "braquioplastia medellin"
+# puesto 29,5 con 21 apariciones, "braquioplastia en medellin" 32,6, "braquioplastia rionegro" 42,3; todas en /braquioplastia).
+# Sin precio de braquioplastia: noon no publica cifra (promos/braquioplastia dice «Precio según tu caso»); solo la valoración de $200.000. Sin ReTHUS (decisión 15-dic).
+# Fuentes abiertas el 22-dic-2026 (WebFetch): ASPS Arm Lift (introducción, candidates, safety, procedure, recovery, preparation), artículo ASPS "Sleeveless season"
+# (14-jul-2026), ASPS Body Contouring procedure, ASPS Liposuction procedure y la revisión de Sisti y otros (Acta Biomed 2017, PMC). Ver _agencia-seo/hechos.md,
+# bloque "Braquioplastia en Medellín".
+_ASPS_BRAQ = "https://www.plasticsurgery.org/cosmetic-procedures/arm-lift"
+_ASPS_BRAQ_LIPO = "https://www.plasticsurgery.org/news/articles/sleeveless-season-arm-lift-vs-liposuction-for-the-upper-arms"
+_ASPS_CONTORNO = "https://www.plasticsurgery.org/cosmetic-procedures/body-contouring/procedure"
+_REV_BRAQ = "https://pmc.ncbi.nlm.nih.gov/articles/PMC6166161/"
+_TABLA_BRAQ = ('<div class="tabla-caja rev"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cicatriz</th><th>Para quién</th><th>Incapacidad aprox.</th></tr></thead><tbody>'
+               '<tr><td><a href="liposuccion.html">Liposucción de brazos</a></td><td>Saca grasa. No retira la piel que sobra</td>'
+               '<td>Incisiones pequeñas y poco visibles (<a href="%s">ASPS</a>)</td>'
+               '<td>Sobra poca piel y es de buena calidad (<a href="%s">ASPS</a>)</td>'
+               '<td>2 a 3 semanas (guía de la ficha de liposucción)</td></tr>'
+               '<tr><td>Mini braquioplastia</td><td>Retira un poco de piel de la parte alta del brazo</td>'
+               '<td>Limitada a la zona de la axila (<a href="%s">ASPS</a>)</td>'
+               '<td>Sobra muy poca piel y solo en la parte alta del brazo. Es una indicación estrecha: la mayoría de las personas no son candidatas ideales (<a href="%s">ASPS</a>)</td>'
+               '<td>Te la da tu cirujano según tu caso</td></tr>'
+               '<tr><td>Braquioplastia</td><td>Retira la piel que cuelga, reafirma el tejido que da forma al brazo y reduce la grasa de la zona (<a href="%s">ASPS</a>)</td>'
+               '<td>En la cara interna o en la parte de atrás del brazo; puede ir de la axila hasta justo encima del codo, o ser más corta (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>Flacidez importante en la parte alta del brazo, con un peso relativamente estable (<a href="%s/candidates">ASPS</a>)</td>'
+               '<td>Unas 2 semanas</td></tr>'
+               '<tr><td><a href="cirugia-post-bariatrica.html">Cirugía tras gran pérdida de peso</a></td><td>Retira la piel que sobra en varias zonas; los brazos pueden ser una de ellas</td>'
+               '<td>En los brazos, una incisión que parte de la axila (<a href="%s">ASPS</a>), más las de cada zona que se trate</td>'
+               '<td>Bajaste mucho de peso y sobra piel en más de una zona. Suele hacerse por etapas (<a href="%s">ASPS</a>)</td>'
+               '<td>3 a 4 semanas (guía de esa ficha)</td></tr>'
+               '</tbody></table></div>') % ("https://www.plasticsurgery.org/cosmetic-procedures/liposuction/procedure", _ASPS_BRAQ_LIPO, _ASPS_BRAQ_LIPO, _ASPS_BRAQ_LIPO,
+                                            _ASPS_BRAQ, _ASPS_BRAQ, _ASPS_BRAQ, _ASPS_CONTORNO, _ASPS_CONTORNO)
+REFUERZO_FICHA["braquioplastia"] = {
+    "intro": ("¿Te cuelga piel en la parte de atrás de los brazos y no se va con ejercicio? La braquioplastia, o lifting de brazos, es la cirugía que "
+              "retira esa piel y la grasa sobrante entre la axila y el codo, a cambio de una cicatriz en el brazo. En noon Clinic te valora y te opera el "
+              "Dr. Fernando Ruiz, cirujano plástico, en salas de cirugía habilitadas. Todo empieza con una valoración presencial en Medellín."),
+    # los plegables "Para quién es y cuándo todavía no" y "Riesgos que debes conocer" quedan completos dentro de las 2 secciones nuevas
+    "quitar_todo": ["Para quién es y cuándo todavía no", "Riesgos que debes conocer"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: te cuelga piel en la parte alta del brazo",
+             'Y además tu peso está relativamente estable, sin sobrepeso importante, estás sana o sano, no fumas y esperas un cambio realista. Son los criterios '
+             'de la <a href="%s/candidates">ASPS</a>, la Sociedad Estadounidense de Cirujanos Plásticos.' % _ASPS_BRAQ),
+            ("Otra cirugía: es sobre todo grasa y tu piel es firme",
+             'Si sobra poca piel y es de buena calidad, con <a href="liposuccion.html">liposucción</a> suele bastar (<a href="%s">artículo de la ASPS</a>). '
+             'En la tabla de abajo ves la diferencia.' % _ASPS_BRAQ_LIPO),
+            ("Por etapas: bajaste mucho de peso y sobra piel en varias zonas",
+             'Los brazos pueden ser parte de un plan de <a href="cirugia-post-bariatrica.html">cirugía tras gran pérdida de peso</a>, que según la '
+             '<a href="%s">ASPS</a> suele hacerse por etapas. En ese mismo <a href="%s">artículo de la ASPS</a>, un cirujano advierte que tras una gran pérdida '
+             'de peso la lipo muchas veces no funciona.' % (_ASPS_CONTORNO, _ASPS_BRAQ_LIPO)),
+            ("Todavía no: sigues bajando de peso",
+             'Por ejemplo, después de una manga gástrica o un bypass. Primero se estabiliza el peso, como pide la <a href="%s/candidates">ASPS</a>; si lo '
+             'necesitas, con un <a href="manejo-medico-del-peso.html">plan médico</a>.' % _ASPS_BRAQ),
+            ("Todavía no: fumas, tu salud no está en orden o no te has preparado para la recuperación",
+             'Fumar o tener una condición que dificulte la cicatrización te deja por fuera de los candidatos de la <a href="%s/candidates">ASPS</a>. Y si no estás '
+             'sana o todavía no tienes lista tu recuperación, lo prudente es aplazar la cirugía (<a href="%s">artículo de la ASPS</a>).' % (_ASPS_BRAQ, _ASPS_BRAQ_LIPO)),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>',
+         "", "", "para-quien"),
+        ("Compara", "¿Lipo de brazos, mini braquioplastia <em>o braquioplastia</em>?", _TABLA_BRAQ
+         + '<p class="pista rev">Equipo médico de noon. Los tiempos de incapacidad son de guía, tomados de cada ficha. Qué camino te sirve a ti lo decide tu cirujano en la valoración.</p>',
+         "", "Cuánta piel te sobra y qué tan firme está: con eso se escoge entre estas cuatro.", "compara"),
+        ("Antes de operarte", "Riesgos, recuperación <em>y tu decisión</em>", lineas([
+            ("Es una cirugía y tiene riesgos",
+             'Según la <a href="%s/safety">ASPS</a>, pueden presentarse: los de la anestesia, sangrado, daño a estructuras profundas como nervios, vasos sanguíneos y músculos, '
+             'muerte de parte de la grasa bajo la piel (necrosis grasa), acumulación de líquido (seroma), infección, adormecimiento u otros cambios de '
+             'sensibilidad, dolor que puede persistir, mala cicatrización de la herida, la posible necesidad de otra cirugía, puntos que no se reabsorben y '
+             'salen solos por la piel con irritación, secreción y enrojecimiento, y cicatrices poco estéticas. Antes de decidir te los explicamos uno a uno y '
+             'firmas un consentimiento informado.' % _ASPS_BRAQ),
+            ("Lo que muestran los estudios",
+             'Una <a href="%s">revisión de la literatura</a> publicada en 2017 en la revista Acta Biomedica reunió 1.065 pacientes operados de braquioplastia: '
+             '308 (28,9 %%) tuvieron alguna complicación. Las más frecuentes fueron la cicatriz gruesa (hipertrófica), el seroma y el hematoma. Hubo daño de '
+             'nervio en 16 (1,5 %%), y la cirugía de revisión fue de 0 a 21 %% según el estudio. Los autores concluyen que las complicaciones menores son '
+             'frecuentes, sea cual sea la técnica.' % _REV_BRAQ),
+            ("Cómo es la recuperación",
+             'Según la <a href="%s/recovery">ASPS</a>, te dan indicaciones para cuidar la herida y los drenes si los hay, qué medicamentos tomar, qué señales '
+             'vigilar y cuándo es tu control. Los tiempos de incapacidad y de vuelta al ejercicio están en el paso a paso de aquí abajo, y los vendajes y el '
+             'dren, en «Cómo prepararte y qué esperar después».' % _ASPS_BRAQ),
+            ("Pon en la balanza el cambio y los riesgos",
+             'La decisión es tuya: piensa si el cambio que buscas, con la cicatriz que siempre queda en el brazo, compensa los riesgos y las posibles '
+             'complicaciones (<a href="%s/safety">ASPS</a>).' % _ASPS_BRAQ),
+        ], numerar=True) + '<p class="pista rev">Equipo médico de noon. Los tiempos exactos te los da tu cirujano según tu caso.</p>',
+         "marfil", "", "conviene-saber"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">ASPS: Arm Lift</a>, <a href="%s/candidates">candidatos</a>, <a href="%s/procedure">procedimiento</a>, <a href="%s/safety">riesgos</a>, '
+         '<a href="%s/preparation">preparación</a> y <a href="%s/recovery">recuperación</a>' % ((_ASPS_BRAQ,) * 6), "Consultadas el 22 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Sleeveless season: Arm lift vs liposuction for the upper arms</a>' % _ASPS_BRAQ_LIPO,
+         "Artículo del 14 de julio de 2026. Consultado el 22 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Body Contouring, procedimiento</a> y <a href="https://www.plasticsurgery.org/cosmetic-procedures/liposuction/procedure">'
+         'ASPS: Liposuction, procedimiento</a>' % _ASPS_CONTORNO, "Consultadas el 22 de diciembre de 2026."),
+        ('<a href="%s">Sisti A. y otros. Complications associated with brachioplasty: a literature review</a>' % _REV_BRAQ,
+         "Acta Biomed, 2017. Consultado el 22 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿Quién hace la braquioplastia en noon y dónde?",
+         'El Dr. Fernando Ruiz, cirujano plástico de noon: te valora en persona en la Torre Médica El Tesoro 2, en El Poblado (Medellín), y él mismo '
+         'te opera. La valoración cuesta $200.000.'),
+        ("Vivo en Rionegro o en el Oriente antioqueño, ¿dónde me atienden?",
+         'En Medellín: la valoración y los controles son en la Torre Médica El Tesoro 2, en El Poblado. Desde Rionegro, cuadra con tiempo quién te lleva y '
+         'te recoge el día de la cirugía y quién se queda contigo al menos la primera noche, como pide la <a href="%s/preparation">ASPS</a>. Si te queda mejor '
+         'organizar todo en pocos viajes, lo explicamos en <a href="otra-ciudad.html">operarte en Medellín si vienes de otra ciudad</a>.' % _ASPS_BRAQ),
+        ("¿Qué le pregunto al cirujano sobre mi recuperación?",
+         'La <a href="%s/recovery">ASPS</a> sugiere preguntar a dónde te llevan al terminar la cirugía, qué medicamentos te dan, si tendrás vendajes y cuándo '
+         'te los quitan, si hay que retirar puntos y cuándo, cuándo puedes volver a tu actividad y al ejercicio, y cuándo son tus controles. En la '
+         'valoración te respondemos cada una.' % _ASPS_BRAQ),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -1435,6 +1539,25 @@ CX_N["mentoplastia"]["faq"] = [(q, 'En algunos casos, sí. La <a href="%s">ASPS<
                                    '<a href="menton-y-mandibula-con-acido-hialuronico.html">mentón con ácido hialurónico</a>, con la médica estética. El relleno '
                                    'suma volumen: para reducir un mentón que sobresale, el camino es la cirugía.' % (_ASPS_MENT, _FDA_RELLENO))
                                if q == "¿Se puede hacer sin cirugía?" else (q, r) for q, r in CX_N["mentoplastia"]["faq"]]
+# T29e (22-dic-2026): fichas hermanas le pasan a /braquioplastia el enlace "braquioplastia en Medellín" (aquí y no en datos_noon*.py, para no cambiar la huella ?v=).
+_cambiar(CX_N, "liposuccion", "todo",
+         '<li>Si cuelga piel en brazos o muslos: <a href="braquioplastia.html">braquioplastia</a> o',
+         '<li>Si cuelga piel en brazos o muslos: <a href="braquioplastia.html">braquioplastia en Medellín</a> (brazos) o')
+_cambiar(CX_N, "lifting-de-muslos", "todo",
+         '<li>En los brazos: <a href="braquioplastia.html">braquioplastia</a>.</li>',
+         '<li>En los brazos: <a href="braquioplastia.html">braquioplastia en Medellín</a>.</li>')
+_cambiar(CX_N, "cirugia-post-bariatrica", "todo",
+         '<li>Los brazos, con una <a href="braquioplastia.html">braquioplastia</a>.</li>',
+         '<li>Los brazos, con una <a href="braquioplastia.html">braquioplastia en Medellín</a>.</li>')
+# La pregunta de precio de /braquioplastia (datos_noon_seo.py, _PRESUPUESTO) suma el valor publicado de la valoración; sin cifra de la cirugía.
+_cambiar(CX_N, "braquioplastia", "faq_nuevas",
+         "Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes",
+         "Por eso no publicamos un precio fijo: la valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes")
+# La pregunta vieja "¿Se puede hacer solo con lipo?" de /braquioplastia: con fuente y con el enlace a la ficha de liposucción.
+CX_N["braquioplastia"]["faq"] = [(q, 'A veces. Si sobra poca piel y es de buena calidad, la <a href="liposuccion.html">liposucción</a> sola suele bastar; si sobra piel, '
+                                     'la lipo sola puede quedarse corta e incluso, en algunas personas, hacer que la flacidez se vea peor. Así lo explican cirujanos '
+                                     'plásticos en un <a href="%s">artículo de la ASPS</a>. Lo define tu cirujano al examinarte.' % _ASPS_BRAQ_LIPO)
+                                 if q == "¿Se puede hacer solo con lipo?" else (q, r) for q, r in CX_N["braquioplastia"]["faq"]]
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")
