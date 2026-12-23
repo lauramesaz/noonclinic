@@ -730,3 +730,7 @@ AQUÍ y en `internacional.py` (las páginas se rehacen solas en el build).
 - Gobernación de Antioquia (Túnel de Oriente, tiempo Rionegro–Medellín de la entrada del 27-oct): el 22-dic-2026 la URL dio 404; NO se usó en la ficha de braquioplastia. Revisar esa entrada.
 - Incapacidad de la tabla: braquioplastia aprox. 2 semanas, liposucción 2 a 3 semanas, cirugía tras gran pérdida de peso 3 a 4 semanas (datos ya publicados en cada ficha). Mini braquioplastia: sin tiempo publicado, «te lo da tu cirujano».
 - Precio: noon NO publica cifra de braquioplastia (promos/braquioplastia dice «Precio según tu caso»; la promo es noindex). Solo la valoración de $200.000. Código de WhatsApp: NO-BRAQ.
+
+## Volar tras lipo: ASPS vs CDC (reconfirmado 23-dic-2026, WebFetch, ambas páginas abiertas)
+- ASPS, briefing paper (https://www.plasticsurgery.org/news/briefing-papers/briefing-paper-cosmetic-surgery-tourism): "Before flying, ASPS suggests waiting five to seven days after body procedures such as liposuction and breast augmentation"; 7 a 10 días tras procedimientos de la cara (lifting, párpados, rinoplastia).
+- CDC, Medical Tourism, sección Air Travel (https://wwwnc.cdc.gov/travel/page/medical-tourism): "Flying after surgery can increase the risk for blood clots, including deep vein thrombosis." y "Delaying air travel for 10-14 days following major surgeries, particularly those involving the chest...". Los rangos difieren: se muestran lado a lado, nunca como regla. Usado en la mejora de `cuando-puedo-volar-despues-de-una-lipo` y su par EN.
