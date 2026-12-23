@@ -98,8 +98,9 @@ SEO = {
     'mommy-makeover.html': ('Mommy makeover en Medellín: senos y abdomen',
                              'Combina mastopexia o aumento de senos con abdominoplastia y lipo tras los embarazos, todo junto solo si tu salud lo permite. Se planea contigo en Medellín.'),
     # labioplastia en Medellín
-    'labioplastia.html': ('Labioplastia en Medellín: cirugía íntima',
-                           'Cirugía íntima que reduce o remodela los labios menores cuando causan roce, irritación o incomodidad. Es corta y discreta. Valoración presencial en Medellín.'),
+    # 23-dic-2026 (T29f): /labioplastia es la dueña de "labioplastia en Medellín", "ninfoplastia precio Medellín" y "cirugía íntima femenina Medellín".
+    'labioplastia.html': ('Labioplastia en Medellín (ninfoplastia)',
+                           'Labioplastia o ninfoplastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: cirugía íntima femenina, para quién sí y quién no, riesgos y valoración.'),
     # bótox en Medellín
     'toxina-botulinica.html': ('Bótox en Medellín: toxina botulínica',
                                 'Toxina botulínica para líneas de frente, entrecejo y patas de gallo, y para el bruxismo. Hace efecto en 3 a 7 días y dura 4 a 6 meses. Valoración en Medellín.'),

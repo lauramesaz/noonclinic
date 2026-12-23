@@ -1488,6 +1488,117 @@ REFUERZO_FICHA["braquioplastia"] = {
          'valoración te respondemos cada una.' % _ASPS_BRAQ),
     ],
 }
+# T29f (23-dic-2026): /labioplastia es la dueña de "labioplastia en Medellín" (Search Console, Colombia, 23-nov a 21-dic: "labioplastia medellin" puesto 31,9
+# con 21 apariciones, "ninfoplastia precio medellin" 26,8, "cirugia intima femenina medellin" 46,6, "labiaplasty medellin" 56; todas en /labioplastia).
+# Sin precio de labioplastia: noon no publica cifra (promos/labioplastia dice «Precio según tu caso»; la promo es noindex); solo la valoración de $200.000.
+# Sin ReTHUS (decisión 15-dic). ACOG no se usó: su página respondió 402 y no se pudo leer; su postura sobre menores se cita solo a través de la revisión de PMC.
+# Fuentes abiertas el 23-dic-2026 (WebFetch): ASPS Labiaplasty, Clitoral Hood Reduction, Labia Majoraplasty, Vaginoplasty y Mommy Makeover; NHS Labiaplasty;
+# Kalampalikis y Michala (Int J Impot Res 2021, PMC); Géczi y otros (Aesthet Surg J 2024, PMC); Declaración de Cartagena (Cureus 2026, PMC).
+# Ver _agencia-seo/hechos.md, bloque "Labioplastia en Medellín".
+_ASPS_GEN = "https://www.plasticsurgery.org/cosmetic-procedures/aesthetic-genital-plastic-surgery"
+_ASPS_LABP = _ASPS_GEN + "/labiaplasty"
+_NHS_LABP = "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/labiaplasty/"
+_REV_MENORES = "https://pmc.ncbi.nlm.nih.gov/articles/PMC8522251/"
+_META_LABP = "https://pmc.ncbi.nlm.nih.gov/articles/PMC11474617/"
+_CARTAGENA = "https://pmc.ncbi.nlm.nih.gov/articles/PMC13880145/"
+_TABLA_LABP = ('<div class="tabla-caja rev"><table><thead><tr><th>Lo que te molesta</th><th>Cómo se llama</th><th>Qué hace</th><th>Ten en cuenta</th></tr></thead><tbody>'
+               '<tr><td>Los labios menores, los pliegues internos: se jalan, se tuercen, rozan o se irritan</td><td>Labioplastia (también la buscan como ninfoplastia)</td>'
+               '<td>Reduce el largo de los labios menores. Es la cirugía estética genital que más se hace (<a href="%s">ASPS</a>)</td>'
+               '<td>Se hace en recorte o en cuña (<a href="%s">ASPS</a>); cuál te sirve lo define tu cirujano al examinarte</td></tr>'
+               '<tr><td>Pliegues que sobran en el capuchón del clítoris</td><td>Reducción del capuchón del clítoris</td>'
+               '<td>Reduce esos pliegues. Casi siempre se hace junto con la labioplastia (<a href="%s/clitoral-hood-reduction">ASPS</a>)</td>'
+               '<td>Suma riesgos propios: daño de nervios y retirar de menos o de más (<a href="%s/clitoral-hood-reduction">ASPS</a>)</td></tr>'
+               '<tr><td>Los labios mayores, los externos, con vello</td><td>Labioplastia de labios mayores</td>'
+               '<td>Reduce el tamaño de los labios mayores (<a href="%s/labia-majoraplasty">ASPS</a>)</td>'
+               '<td>Es otro procedimiento: la labioplastia de labios menores no los cambia</td></tr>'
+               '<tr><td>Sientes la vagina más amplia después de los partos</td><td>Vaginoplastia</td>'
+               '<td>Busca estrechar la vagina (<a href="%s/vaginoplasty">ASPS</a>)</td>'
+               '<td>La labioplastia no corrige esto</td></tr>'
+               '<tr><td>Además, cambios en senos y abdomen después de la maternidad</td><td><a href="mommy-makeover.html">Mommy makeover</a></td>'
+               '<td>Combina cirugías de senos y abdomen; puede incluir la labioplastia (<a href="https://www.plasticsurgery.org/cosmetic-procedures/mommy-makeover">ASPS</a>)</td>'
+               '<td>Todo en una misma cirugía solo si tu salud lo permite; si no, por etapas</td></tr>'
+               '</tbody></table></div>') % (_ASPS_LABP, _ASPS_LABP, _ASPS_GEN, _ASPS_GEN, _ASPS_GEN, _ASPS_GEN)
+REFUERZO_FICHA["labioplastia"] = {
+    "intro": ("¿Te duelen los labios menores cuando se tuercen o se jalan, se te irritan o te incomoda cómo se ven? La labioplastia, también llamada "
+              "ninfoplastia, es la cirugía íntima que reduce su tamaño. En noon Clinic te valora y te opera el Dr. Fernando Ruiz, cirujano plástico, "
+              "siempre en salas de cirugía habilitadas. El primer paso es una valoración con él, en persona, en Medellín."),
+    # "Cuándo conviene otra opción" queda en la tabla nueva (con el enlace a mommy makeover) y "Riesgos que debes conocer" completo en la sección de riesgos
+    "quitar_todo": ["Cuándo conviene otra opción", "Riesgos que debes conocer"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: te molestan los labios menores en tu día a día",
+             'Dolor al montar en bicicleta o en las relaciones, picazón, irritación o incomodidad con cómo se ven: son las razones que nombra la '
+             '<a href="%s">ASPS</a>, la Sociedad Estadounidense de Cirujanos Plásticos.' % _ASPS_LABP),
+            ("Primero: descartar otra causa",
+             'Si lo que sientes es molestia, puede venir de una condición que tiene tratamiento. Por eso el servicio de salud del Reino Unido '
+             '(<a href="%s">NHS</a>) aconseja consultarlo antes con tu médico.' % _NHS_LABP),
+            ("Que los labios menores se noten es normal",
+             'Según el <a href="%s">NHS</a>, es completamente normal tener pliegues visibles alrededor de la entrada de la vagina, y la mayoría de las veces '
+             'no causan problemas. La forma y el tamaño varían mucho de una mujer a otra (<a href="%s">revisión de 2021</a>).' % (_NHS_LABP, _REV_MENORES)),
+            ("No: si eres menor de edad",
+             'El <a href="%s">NHS</a> indica que no debe hacerse antes de los 18 años, porque los labios siguen desarrollándose después de la pubertad, hasta '
+             'el inicio de la adultez. Una <a href="%s">revisión publicada en 2021</a> recomienda con fuerza esperar a la edad adulta.' % (_NHS_LABP, _REV_MENORES)),
+            ("No: si lo haces por presión de otra persona",
+             'Tiene que ser una decisión tuya. La <a href="%s">Declaración de Cartagena sobre labioplastia</a> (2026) la firmaron la Asociación Colombiana de '
+             'Ginecología Estética, Funcional y Regenerativa y grupos de la Sociedad Española de Menopausia. Nombra la presión de la pareja, de las redes '
+             'sociales o de los propios médicos, y pide hablarlo en privado.' % _CARTAGENA),
+            ("Con calma: si esperas que la cirugía cambie cómo te ves a ti misma",
+             'El <a href="%s">NHS</a> advierte que no hay garantía de lograr el resultado que esperas y que tal vez no cambie cómo te sientes con tu cuerpo; '
+             'a veces sugiere hablar antes con un psicólogo.' % _NHS_LABP),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>',
+         "", "", "para-quien"),
+        ("Compara", "¿Labioplastia u <em>otra cirugía íntima</em>?", _TABLA_LABP
+         + '<p class="pista rev">Equipo médico de noon. Son los procedimientos que describe la ASPS. Cuál te conviene te lo dice tu cirujano cuando te examine.</p>',
+         "", "«Cirugía íntima» agrupa varias cirugías distintas. Aquí la diferencia, según la zona que te molesta.", "compara"),
+        ("Antes de operarte", "Riesgos, recuperación <em>y tu decisión</em>", lineas([
+            ("Es una cirugía y tiene riesgos",
+             'La <a href="%s">ASPS</a> nombra los de casi toda cirugía, como sangrado, hematoma e infección. La complicación más común es retirar más tejido de '
+             'la cuenta, que puede dejar resequedad crónica, cicatrices en la entrada de la vagina o cerca de ella y dolor en las relaciones. Los problemas de '
+             'cicatrización son más probables con la técnica en cuña, sobre todo si estás expuesta a sustancias que estrechan los vasos sanguíneos. El '
+             '<a href="%s">NHS</a> añade la cicatriz y la disminución de la sensibilidad genital. Y, como en toda operación, hay un riesgo pequeño de '
+             'coágulos en una vena y de reacción alérgica a la anestesia.' % (_ASPS_LABP, _NHS_LABP)),
+            ("Lo que muestran los estudios",
+             'Una <a href="%s">revisión con metaanálisis</a> publicada en 2024 en la revista Aesthetic Surgery Journal reunió estudios con 3.954 pacientes. En '
+             'el cálculo conjunto, las complicaciones sumaron 8,9 %%: la herida se abrió (dehiscencia) en 5,9 %%, hubo hematoma en 3,3 %%, infección en 3,0 %% y '
+             'sangrado en 2,2 %%. Con la técnica en cuña, la dehiscencia llegó a 8,4 %%. Los autores advierten que los datos todavía son escasos y muy '
+             'distintos entre estudios.' % _META_LABP),
+            ("Cómo es la recuperación",
+             'La incapacidad aproximada es de 7 a 10 días; la primera semana es la de más inflamación. Las relaciones y el ejercicio se retoman cuando tu cirujano lo autoriza en el control; la '
+             '<a href="%s">ASPS</a> habla de 4 a 6 semanas para las relaciones y el <a href="%s">NHS</a>, de al menos 4 semanas sin relaciones y 4 a 6 '
+             'sin actividad física.' % (_ASPS_LABP, _NHS_LABP)),
+            ("Piénsalo con tiempo",
+             'Para el <a href="%s">NHS</a> es una decisión grande. Antes de que decidas, te explicamos los riesgos uno por uno, incluido lo que no se puede '
+             'saber de antemano, como pide la <a href="%s">Declaración de Cartagena</a>. Después firmas un consentimiento informado.' % (_NHS_LABP, _CARTAGENA)),
+        ], numerar=True) + '<p class="pista rev">Equipo médico de noon. Si algo de esto te genera dudas, anótalo y pregúntalo en la valoración.</p>',
+         "marfil", "", "conviene-saber"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">ASPS: Labiaplasty</a>, <a href="%s/clitoral-hood-reduction">reducción del capuchón del clítoris</a>, '
+         '<a href="%s/labia-majoraplasty">labios mayores</a>, <a href="%s/vaginoplasty">vaginoplastia</a> y '
+         '<a href="https://www.plasticsurgery.org/cosmetic-procedures/mommy-makeover">mommy makeover</a>' % (_ASPS_LABP, _ASPS_GEN, _ASPS_GEN, _ASPS_GEN),
+         "Consultadas el 23 de diciembre de 2026."),
+        ('<a href="%s">NHS: Labiaplasty (vulval surgery)</a>' % _NHS_LABP, "Servicio Nacional de Salud del Reino Unido. Consultada el 23 de diciembre de 2026."),
+        ('<a href="%s">Kalampalikis A., Michala L. Cosmetic labiaplasty on minors: a review of current trends and evidence</a>' % _REV_MENORES,
+         "Int J Impot Res, 2021. Consultado el 23 de diciembre de 2026."),
+        ('<a href="%s">Géczi A. M. y otros. Comprehensive Assessment of Labiaplasty Techniques and Tools, Satisfaction Rates, and Risk Factors: A Systematic '
+         'Review and Meta-analysis</a>' % _META_LABP, "Aesthet Surg J, 2024. Consultado el 23 de diciembre de 2026."),
+        ('<a href="%s">González-Isaza P. y otros. The Cartagena Declaration on Labiaplasty: A Joint Position Statement on Patient Safety and Surgical '
+         'Competence</a>' % _CARTAGENA, "Cureus, 2026. Consultado el 23 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿Labioplastia y ninfoplastia son lo mismo?",
+         'Sí. Son dos nombres para la cirugía que reduce los labios menores; en inglés se dice labiaplasty. Si prefieres leer en inglés, está en '
+         '<a href="labiaplasty-medellin.html" hreflang="en" lang="en">Labiaplasty in Medellín</a>.'),
+        ("¿Cuánto cuesta una labioplastia en Medellín?",
+         'Depende de tu caso: si se trabajan solo los labios menores o también el capuchón del clítoris, la técnica (recorte o cuña), si se combina con '
+         'otra cirugía, la anestesia y el tiempo de quirófano. No publicamos un precio fijo. La valoración presencial en Medellín cuesta $200.000 y, '
+         'después de ella, recibes tu presupuesto por escrito, con todo lo que incluye. Lo explicamos con más detalle en '
+         '<a href="de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia.html">de qué depende el precio de una cirugía plástica en Colombia</a>.'),
+        ("¿Quién hace la labioplastia en noon y dónde?",
+         'El Dr. Fernando Ruiz, cirujano plástico de noon. La valoración es con él, en persona, en la Torre Médica El Tesoro 2, en El Poblado (Medellín), '
+         'y él mismo te opera, en las salas de cirugía habilitadas de Q2.'),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -1558,6 +1669,16 @@ CX_N["braquioplastia"]["faq"] = [(q, 'A veces. Si sobra poca piel y es de buena 
                                      'la lipo sola puede quedarse corta e incluso, en algunas personas, hacer que la flacidez se vea peor. Así lo explican cirujanos '
                                      'plásticos en un <a href="%s">artículo de la ASPS</a>. Lo define tu cirujano al examinarte.' % _ASPS_BRAQ_LIPO)
                                  if q == "¿Se puede hacer solo con lipo?" else (q, r) for q, r in CX_N["braquioplastia"]["faq"]]
+# T29f: la pregunta vieja "¿Afecta la sensibilidad?" de /labioplastia decía "La técnica cuida la sensibilidad" sin fuente; ahora dice lo que dicen el NHS y la ASPS.
+CX_N["labioplastia"]["faq"] = [(q, 'Puede. El <a href="%s">NHS</a> incluye la disminución de la sensibilidad genital entre las posibles complicaciones, y si también se '
+                                   'reduce el capuchón del clítoris, la <a href="%s/clitoral-hood-reduction">ASPS</a> suma el daño de nervios. En la valoración tu '
+                                   'cirujano te dice cuánto pesa este riesgo en tu caso.' % (_NHS_LABP, _ASPS_GEN))
+                               if q == "¿Afecta la sensibilidad?" else (q, r) for q, r in CX_N["labioplastia"]["faq"]]
+# T29f (verificador 23-dic): el paso "Semanas 2 a 4: relaciones y ejercicio según indicación" de datos_noon.py chocaba con la ASPS (relaciones a las 4-6 semanas)
+# y el NHS (al menos 4 semanas sin relaciones, 4-6 sin actividad física). Se sobrescribe solo para /labioplastia, sin tocar datos_noon.py.
+CX_N["labioplastia"]["recuperacion"] = [("Semana 1", "Inflamación y cuidados locales."),
+                                        ("Semanas 2 a 4", "Regreso gradual a tu rutina; todavía sin relaciones ni ejercicio."),
+                                        ("Mes 1 a 3", "Relaciones y ejercicio cuando tu cirujano lo autorice, en general no antes de 4 a 6 semanas. Resultado final.")]
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")
