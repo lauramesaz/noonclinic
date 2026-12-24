@@ -123,8 +123,9 @@ SEO = {
     'peelings.html': ('Peeling químico en Medellín: manchas y acné',
                        'Peelings con ácidos de concentración médica para manchas, acné y sus marcas, poros y textura. Tipo y profundidad según tu piel. Te valoramos en Medellín.'),
     # microagujas en Medellín
-    'microagujas.html': ('Microagujas en Medellín: cicatrices y poros',
-                          'Microagujas o microneedling: microperforaciones controladas que estimulan colágeno para cicatrices de acné, poros dilatados y textura. Valoración en Medellín.'),
+    # 24-dic-2026 (T28d): también "microneedling medellin" (misma página); dice quién atiende y para quién sí y para quién no.
+    'microagujas.html': ('Microagujas o microneedling en Medellín',
+                          'Microagujas o microneedling en Medellín con la Dra. Valeria Enciso, para cicatrices de acné, poros y textura. A quién le sirven, a quién no y qué preguntar.'),
     # limpieza facial profunda en Medellín
     'limpieza-facial-medica.html': ('Limpieza facial profunda en Medellín',
                                      'Limpieza facial profunda con protocolo médico en Medellín: extracción, exfoliación y activos según tu piel, cada mes o antes de otro tratamiento.'),

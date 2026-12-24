@@ -1599,6 +1599,112 @@ REFUERZO_FICHA["labioplastia"] = {
          'y él mismo te opera, en las salas de cirugía habilitadas de Q2.'),
     ],
 }
+# T28d (24-dic-2026): /microagujas es la dueña de "microagujas medellin" (Search Console, Colombia, 25-nov a 22-dic: puesto 24,1, 9 apariciones)
+# y de "microneedling medellin" (puesto 83, 22 apariciones, misma página).
+# Sin cifra: noon no publica precio de microagujas (el de capacitacion.py es interno, no indexado) ni de la valoración de medicina estética
+# (solo la de cirugía, $200.000). Fuentes abiertas el 24-dic-2026 (WebFetch): FDA Consumer Update y FDA Microneedling Devices (vigentes 10/15/2025),
+# comunicado de seguridad de la FDA sobre microagujas con radiofrecuencia (15-oct-2025), AAD microneedling, AAD Chemical peels, ASPS Laser Skin
+# Resurfacing y artículo ASPS de skinboosters (10-nov-2025). Ver _agencia-seo/hechos.md, bloques "Microagujas", "Peelings químicos", "Láser" y "Skinboosters".
+# "Para quién no es, o cuándo conviene esperar" pasa a la sección nueva "Para quién sí y para quién no"; "Cuándo conviene otra opción", a la tabla.
+_FDA_MICR_CONS = "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety"
+_FDA_MICR = "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices"
+_FDA_MICR_RF = "https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication"
+_AAD_MICR = "https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars"
+_AAD_PEEL = "https://www.aad.org/public/cosmetic/younger-looking/chemical-peels-overview"
+_ASPS_LASER = "https://www.plasticsurgery.org/cosmetic-procedures/laser-skin-resurfacing"
+_ASPS_SKB = "https://www.plasticsurgery.org/news/articles/what-are-injectable-moisturizers-and-do-you-need-them"
+_ASPS_PEEL = "https://www.plasticsurgery.org/news/blog/everything-you-need-to-know-about-chemical-peels"
+_TABLA_MICR = ('<div class="tabla-caja rev"><table><thead><tr><th>Tratamiento</th><th>Qué trabaja, según la fuente</th><th>Cómo actúa</th><th>En noon</th></tr></thead><tbody>'
+               '<tr><td>Microagujas (microneedling)</td>'
+               '<td>Cicatrices de acné, poros grandes, textura y tono disparejos, manchas oscuras, flacidez, estrías y arrugas (<a href="%s">AAD</a>)</td>'
+               '<td>Muchas agujas pequeñas y delgadas pinchan la piel (<a href="%s">FDA</a>); al reparar esos pequeños orificios, el cuerpo produce colágeno (<a href="%s">AAD</a>)</td>'
+               '<td>3 a 4 sesiones. Enrojecimiento de 1 a 3 días</td></tr>'
+               '<tr><td><a href="peelings.html">Peeling químico</a></td>'
+               '<td>Algunos tipos de acné, manchas por la edad, tono disparejo, piel apagada, líneas finas, pecas, melasma, piel áspera y daño solar (<a href="%s">AAD</a>)</td>'
+               '<td>Distintos tipos de ácidos que penetran la piel a distinta profundidad, según el peeling (<a href="%s">ASPS</a>)</td>'
+               '<td>Serie de 3 a 6 sesiones. Descamación de 3 a 7 días</td></tr>'
+               '<tr><td><a href="laser.html">Láser</a></td>'
+               '<td>Líneas finas y arrugas alrededor de los ojos, la frente o la boca, cicatrices de acné o de varicela, piel envejecida o con daño solar y manchas de la edad (<a href="%s">ASPS</a>, láser de rejuvenecimiento)</td>'
+               '<td>Retira la capa externa de la piel y calienta la de abajo, lo que estimula fibras nuevas de colágeno (<a href="%s">ASPS</a>)</td>'
+               '<td>1 a 3 sesiones. Según el láser, de ninguna a 5 días de recuperación</td></tr>'
+               '<tr><td><a href="skinboosters.html">Skinboosters</a></td>'
+               '<td>Hidratan la piel: se ve más lisa y luminosa, con menos líneas finas. No dan volumen ni contorno (<a href="%s">ASPS</a>)</td>'
+               '<td>Se inyectan justo debajo de la superficie de la piel del rostro o el cuello; muchos llevan ácido hialurónico (<a href="%s">ASPS</a>)</td>'
+               '<td>2 a 3 sesiones. Pequeñas pápulas de 24 a 48 horas</td></tr>'
+               '</tbody></table></div>') % (_AAD_MICR, _FDA_MICR_CONS, _AAD_MICR, _AAD_PEEL, _ASPS_PEEL, _ASPS_LASER, _ASPS_LASER, _ASPS_SKB, _ASPS_SKB)
+_PRECIO_MICR = ('No hay un precio fijo en la web: el valor sale de tu plan de sesiones. Pídelo por WhatsApp y te respondemos.')
+REFUERZO_FICHA["microagujas"] = {
+    "intro": ("¿Te quedaron cicatrices de acné, tienes los poros abiertos o sientes la piel con textura irregular? Las microagujas, también llamadas "
+              "microneedling, hacen microperforaciones controladas y, según la <a href=\"%s\">Academia Estadounidense de Dermatología (AAD)</a>, al "
+              "repararlas el cuerpo produce colágeno. En noon Clinic te las hace la Dra. Valeria Enciso, médica estética, después de valorarte en persona "
+              "en Medellín." % _AAD_MICR),
+    "quitar_todo": ["Para quién no es, o cuándo conviene esperar", "Cuándo conviene otra opción"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: tienes cicatrices de acné, poros grandes o textura dispareja",
+             'Son algunos de los usos que nombra la <a href="%s">Academia Estadounidense de Dermatología (AAD)</a>.' % _AAD_MICR),
+            ("No por ahora: estás bronceada, tienes una infección en la piel o granos dolorosos o con pus",
+             'La <a href="%s">AAD</a> aconseja esperar en esos casos y también si tomaste isotretinoína, el medicamento oral para el acné, hace poco. La '
+             '<a href="%s">FDA</a> suma el herpes labial activo y un brote o erupción activa en la cara.' % (_AAD_MICR, _FDA_MICR)),
+            ("No por ahora: estás embarazada o lactando",
+             'Está en la lista de la <a href="%s">FDA</a> de casos en los que el procedimiento puede no ser adecuado.' % _FDA_MICR),
+            ("No: cicatrizas lento o mal, o tienes o tuviste queloides",
+             'La <a href="%s">AAD</a> tampoco lo indica si tienes las defensas bajas por una enfermedad o un medicamento, si te tratan un cáncer de piel '
+             'en la zona o si recibes radioterapia. La <a href="%s">FDA</a> añade la quimioterapia y los esteroides.' % (_AAD_MICR, _FDA_MICR)),
+            ("Antes, cuéntale a tu médica",
+             'Si tienes un trastorno de la coagulación, diabetes no controlada, eczema, psoriasis, vitiligo o una enfermedad autoinmune; si tomas '
+             'anticoagulantes o aspirina, o si tienes alergia al acero inoxidable o a la anestesia para adormecer la piel. Todo eso está en la lista de la '
+             '<a href="%s">FDA</a>.' % _FDA_MICR),
+        ]) + '<p class="pista rev">Texto del equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>', "", "", "para-quien"),
+        ("Compara", "¿Microagujas, peeling, láser <em>o skinboosters</em>?", _TABLA_MICR
+         + '<p class="pista rev">Equipo médico de noon. Cada fila resume lo que nombra su fuente; que algo salga ahí no significa que ese tratamiento sea el indicado para ti. Si te '
+           'preocupan sobre todo las manchas o el melasma, empieza por un <a href="manchas-y-melasma.html">plan para manchas y melasma</a>; si es la '
+           'flacidez, se miran los <a href="bioestimuladores.html">bioestimuladores</a> o la <a href="radiofrecuencia.html">radiofrecuencia</a>.</p>',
+         "", "Los cuatro trabajan la piel, cada uno a su manera. Lo que trata cada uno sale de su fuente; los tiempos son los de noon.", "compara"),
+        ("Precio", "¿Cuánto cuestan las microagujas?",
+         '<p class="sub rev">%s</p><div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Pedir el valor por WhatsApp</a>'
+         '<a class="boton" href="formas-de-pago.html">Cómo se paga</a></div>' % (
+             _PRECIO_MICR, "https://wa.me/" + WHATSAPP + "?text=" + quote(MENSAJE_WA_VALOR % "las microagujas")), "marfil", "", "precio"),
+        ("Antes de tu sesión", "Preguntas para hacer <em>antes de tu sesión</em>", lineas([
+            ("¿Quién me las hace y qué formación tiene?",
+             'La <a href="%s">FDA</a> aconseja preguntarle al profesional por su formación y su experiencia con microagujas. En noon las hace la '
+             '<a href="especialistas.html#valeria-enciso">Dra. Valeria Enciso</a>, médica estética.' % _FDA_MICR),
+            ("¿El cartucho de agujas es nuevo? ¿Cómo limpian el equipo?",
+             'Según la <a href="%s">FDA</a>, el cartucho debe ser nuevo para cada paciente y para cada sesión. Reutilizarlo no es seguro, aunque se limpie, '
+             'porque puede pasar infecciones de una persona a otra. La <a href="%s">FDA</a> también sugiere preguntar cómo limpian el equipo entre un '
+             'paciente y otro.' % (_FDA_MICR, _FDA_MICR_CONS)),
+            ("¿Qué equipo van a usar? ¿Lleva radiofrecuencia?",
+             'En octubre de 2025 la FDA <a href="%s">avisó</a> que tiene conocimiento de reportes de quemaduras, cicatrices, pérdida de grasa, desfiguración y '
+             'daño de nervios con ciertos usos de los equipos de microagujas con radiofrecuencia. Pide que sea un profesional de la salud con licencia, formación '
+             'y experiencia en ese equipo, y nunca en casa: la FDA lo llama un procedimiento médico, no un tratamiento cosmético.' % _FDA_MICR_RF),
+            ("¿Cuántas sesiones voy a necesitar y qué puedo esperar?",
+             'Pide que te digan cuántas sesiones te proponen y por qué. La <a href="%s">FDA</a> recuerda que puede hacer falta más de una.' % _FDA_MICR_CONS),
+            ("Y tú, lleva tu lista",
+             'Anota lo que tomas y lo que te aplicas en la piel, y llévalo a la cita.'),
+        ], numerar=True) + '<p class="pista rev">Esta lista te sirve para elegir dónde hacerte las microagujas, sea en noon o en otro lugar.</p>', "", "", "seguro"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">FDA: Microneedling Devices: Getting to the Point on Benefits, Risks and Safety</a> y <a href="%s">Microneedling Devices</a>' % (_FDA_MICR_CONS, _FDA_MICR),
+         "Agencia de Alimentos y Medicamentos de EE. UU. Contenido vigente al 15 de octubre de 2025. Consultadas el 24 de diciembre de 2026."),
+        ('<a href="%s">FDA: Potential Risks with Certain Uses of Radiofrequency (RF) Microneedling</a>' % _FDA_MICR_RF,
+         "Comunicado de seguridad del 15 de octubre de 2025. Consultado el 24 de diciembre de 2026."),
+        ('<a href="%s">AAD: Microneedling can fade scars, uneven skin tone, and more</a> y <a href="%s">Chemical peels: Overview</a>' % (_AAD_MICR, _AAD_PEEL),
+         "Academia Estadounidense de Dermatología. Consultadas el 24 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Laser Skin Resurfacing</a>, <a href="%s">What are injectable moisturizers, and do you need them?</a> y '
+         '<a href="%s">Everything you need to know about chemical peels</a>' % (_ASPS_LASER, _ASPS_SKB, _ASPS_PEEL),
+         "Sociedad Estadounidense de Cirujanos Plásticos. Consultadas el 24 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿Cuánto cuestan las microagujas en Medellín?",
+         'Depende de cuántas sesiones necesites, de la zona y de si conviene sumar algún activo o plasma rico en plaquetas. Por eso no hay un precio fijo '
+         'en la web. Escríbenos por WhatsApp y te damos el valor; el plan con tus sesiones te lo entrega la Dra. Valeria Enciso en la valoración. En '
+         '<a href="formas-de-pago.html">formas de pago</a> ves cómo se paga.'),
+        ("¿Quién hace las microagujas en noon y dónde?",
+         'La <a href="especialistas.html#valeria-enciso">Dra. Valeria Enciso</a>, médica estética de noon. Ella te valora en persona y te hace las sesiones '
+         'en noon Clinic, en la Torre Médica El Tesoro 2, consultorio 1860 (Cra. 25A #1A Sur-45, El Poblado, Medellín). Atendemos de lunes a sábado, de 8 a. m. '
+         'a 5 p. m., y la cita se agenda por WhatsApp.'),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -1679,6 +1785,17 @@ CX_N["labioplastia"]["faq"] = [(q, 'Puede. El <a href="%s">NHS</a> incluye la di
 CX_N["labioplastia"]["recuperacion"] = [("Semana 1", "Inflamación y cuidados locales."),
                                         ("Semanas 2 a 4", "Regreso gradual a tu rutina; todavía sin relaciones ni ejercicio."),
                                         ("Mes 1 a 3", "Relaciones y ejercicio cuando tu cirujano lo autorice, en general no antes de 4 a 6 semanas. Resultado final.")]
+# T28d (24-dic-2026): el plegable "Cómo prepararte y cuidados después" de /microagujas repetía lo del cartucho, que ahora va en "Preguntas para hacer antes de tu sesión".
+_cambiar(TR_N, "microagujas", "todo",
+         ' La <a href="https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety">FDA</a> sugiere preguntar si usan un cartucho de agujas nuevo para cada paciente y cada sesión.',
+         '')
+# T28d (Inspector, 1.ª vuelta): la FDA no nombra el cuello; y "Cómo prepararte" ya no repite lo que pide "Antes, cuéntale a tu médica".
+_cambiar(TR_N, "microagujas", "todo",
+         'las arrugas del rostro y el cuello y las cicatrices de cirugía en el abdomen',
+         'las arrugas de la cara y las cicatrices en el abdomen')
+_cambiar(TR_N, "microagujas", "todo",
+         'Cuéntale a tu médica qué medicamentos tomas, sobre todo anticoagulantes o aspirina, si tienes alergia a la anestesia tópica y si te suele salir herpes labial. ',
+         'Si te suele salir herpes labial, díselo a tu médica. ')
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")
@@ -1784,6 +1901,7 @@ for t in TRATAMIENTOS:
            + bloque_especialista("estetica", "Tu valoración y tu tratamiento de %s los realiza la médica estética de noon." % t["nombre"].lower())
            + todo_sobre(t)
            + seccion("Preguntas", "Sobre " + t["nombre"].lower(), faq([("", q, r, []) for q, r in list(t["faq"]) + list(t.get("faq_nuevas", []))]) + ACTUALIZADO, "marfil", sid="preguntas")
+           + (seccion("Fuentes", "Fuentes", t["fuentes"], sid="fuentes") if t.get("fuentes") else "")  # T28d (24-dic-2026)
            + G.bloque_lecturas(G.de_procedimiento(GUIAS, t["slug"], relleno=False), "Blog", "Lecturas <em>relacionadas</em>.", sid="lecturas")
            + (seccion("También en " + cat_n.lower(), "Otros tratamientos", catalogo(otras, "me")) if otras else "")
            + cierre(t["nombre"], t.get("cierre_txt", "Agenda tu valoración en Medellín y armamos contigo el plan que tu piel necesita."),
