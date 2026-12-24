@@ -54,4 +54,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 - 2026-12-18 · 1 Redactor (ES) y 2 Adaptador (EN) · **Title de 50 caracteres (límite 46) y contrastes "X, no Y" en el cuerpo** (`cirugia-plastica-en-medellin-desde-orlando` / `plastic-surgery-in-medellin-from-orlando`: "calma, no fiestas", "no se toma por calendario: la toma…", "isn't set by a chart. Your surgeon…"; "actually" suelto). Decir la afirmación una vez.
 
+- 2026-12-24 · 1 Redactor (ES) · **Contrastes "X, no Y" en el cuerpo y frases de folleto** (`seroma-despues-de-una-cirugia-que-es`: "lo confirma el cirujano al palpar, y no una foto"; "Aquí está lo que dicen las fuentes"). Además el Verificador bloqueó 4 frases sin fuente (señal de alarma inventada, plazo "mismo día"): decir solo lo que dice la fuente.
+
 ## Resueltas
