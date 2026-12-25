@@ -202,3 +202,4 @@ propio y su fuente; qué guía se limpió; cuántas páginas de noon ya tiene Go
 
 ## Lecciones del plan SEO
 - 17-dic-2026: en texto nuevo no se escribe «inscrito en ReTHUS» del Dr. Fernando Ruiz (se habla de la clínica habilitada). Toda `<table>` de una guía va dentro de `<div class="tabla-caja">…</div>` o en el celular se corta.
+- 25-dic-2026 (2.ª vez, antes el 23-dic): la cifra del CDC de «10 a 14 días» es para **cirugías mayores, sobre todo de tórax, por los cambios de presión en el avión**. Nunca se pone como otra espera posible para lipo, BBL o abdomen sin ese matiz, ni en tablas ni en «respuestas cortas». Y cada dato de salud tiene que estar en la fuente que lo acompaña: las «6 semanas» de riesgo de coágulos no están en el briefing paper de la ASPS sino en su artículo «Medical tourism: what you need to know», que no habla de vuelos. Si el Verificador pide cambios, la re-revisión la hace otro subagente, no el redactor.
