@@ -56,4 +56,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 - 2026-12-24 · 1 Redactor (ES) · **Contrastes "X, no Y" en el cuerpo y frases de folleto** (`seroma-despues-de-una-cirugia-que-es`: "lo confirma el cirujano al palpar, y no una foto"; "Aquí está lo que dicen las fuentes"). Además el Verificador bloqueó 4 frases sin fuente (señal de alarma inventada, plazo "mismo día"): decir solo lo que dice la fuente.
 
+- 2026-12-25 · 1 Redactor (ES) y 2 Adaptador (EN) · **Contrastes "X, no Y" en intro y cuerpo y cierre genérico** (`cirugia-plastica-en-medellin-desde-miami` / `plastic-surgery-in-medellin-from-miami`: "La recuperación no se apura", "not an office", "not on the date you picked"; cierre "armamos tus fechas contigo"). Decir la afirmación una vez y cerrar con una acción concreta.
+
 ## Resueltas
