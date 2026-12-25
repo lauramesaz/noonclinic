@@ -166,8 +166,9 @@ SEO = {
     'rinoplastia-y-mentoplastia.html': ('Rinoplastia y mentoplastia juntas en Medellín',
                                          'Rinoplastia y mentoplastia en la misma cirugía para equilibrar el perfil. Si te conviene hacer las dos, lo define tu cirujano en la valoración en Medellín.'),
     # Mastopexia con implantes
+    # 25-dic-2026 (T29h): /mastopexia-con-implantes es la dueña de "mastopexia con implantes en Medellín" y "mastopexia rionegro"; el título se queda.
     'mastopexia-con-implantes.html': ('Mastopexia con implantes en Medellín',
-                                       'Levanta el seno caído y le da volumen con implantes. Cicatrices, riesgos, recuperación y cuándo conviene. Valoración presencial con el cirujano en Medellín.'),
+                                       'Mastopexia con implantes en Medellín con el Dr. Fernando Ruiz, cirujano plástico: levantar y dar volumen, para quién sí y para quién no, riesgos y valoración.'),
     # Mastopexia sin implantes
     'mastopexia-sin-implantes.html': ('Mastopexia sin implantes en Medellín',
                                        'Mastopexia sin implantes en Medellín: levanta el seno caído con tu propio tejido si te gusta tu volumen. Riesgos, cicatrices y valoración presencial.'),

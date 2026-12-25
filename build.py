@@ -823,7 +823,8 @@ def bloque_precio(c, en=None):
         boton = "https://wa.me/" + WHATSAPP + "?text=" + quote(FE.MENSAJE_WA_VALOR_EN % nombre)
         return seccion("Cost", "How much %s %s cost in Medellín?" % (verbo, nombre),
                        '<p class="sub rev">%s</p><div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Ask for a quote on WhatsApp</a></div>' % (respuesta, boton), sid="precio")
-    respuesta = next(r for q, r in preguntas_cx(c) if q.startswith("¿Cuánto cuesta"))
+    # T29h (25-dic-2026): "precio_bloque" = respuesta sin cifra cuando la pregunta de precio ya la trae y el bloque la muestra debajo (precio_fin_de_ano)
+    respuesta = c.get("precio_bloque") or next(r for q, r in preguntas_cx(c) if q.startswith("¿Cuánto cuesta"))
     boton = "https://wa.me/" + WHATSAPP + "?text=" + quote(MENSAJE_WA_VALOR % con_articulo(c))
     guia = GUIA_PRECIO.get(c["slug"])
     pista = ('<p class="pista rev">Antes de comparar cotizaciones: <a href="%s.html">%s</a>.</p>' % guia) if guia and guia[0] not in respuesta else ""
@@ -1152,7 +1153,8 @@ REFUERZO_FICHA["mamoplastia-de-aumento"] = {
              'Primero termina esa etapa: la <a href="%s/candidates">ASPS</a> pide no estar embarazada ni lactando. Si planeas un embarazo más adelante, cuéntaselo a tu cirujano en la valoración.' % _ASPS_AUM),
             ("Otra cirugía: lo que te molesta es que el seno está caído",
              'El implante da volumen, pero según la <a href="%s">ASPS</a> no corrige un seno muy caído: a veces hace falta un levantamiento, en la misma '
-             'cirugía o en otra. Eso es la <a href="mastopexia.html">mastopexia</a>.' % _ASPS_AUM),
+             'cirugía o en otra. Eso es la <a href="mastopexia.html">mastopexia</a>; si además quieres volumen, la '
+             '<a href="mastopexia-con-implantes.html">mastopexia con implantes en Medellín</a>.' % _ASPS_AUM),
             ("No: lo haces por otra persona",
              'Tiene que ser una decisión tuya, aunque alguien más se ofrezca a pagarla. Así lo plantea la <a href="%s/candidates">ASPS</a>.' % _ASPS_AUM),
         ]) + '<p class="pista rev">Equipo médico de noon. La indicación final la da tu cirujano en la valoración.</p>', "", "", "para-quien"),
@@ -1705,6 +1707,130 @@ REFUERZO_FICHA["microagujas"] = {
          'a 5 p. m., y la cita se agenda por WhatsApp.'),
     ],
 }
+# T29h (25-dic-2026): /mastopexia-con-implantes es la dueña de "mastopexia con implantes en Medellín" (Search Console, Colombia, 27-nov a 24-dic:
+# "mastopexia rionegro" puesto 27,6 con 16 apariciones en esta ficha; "mastopexia sin implantes medellin" 66 en /mastopexia). Código de WhatsApp: NO-MAST.
+# Precio: solo el de fin de año que noon ya publica para esta cirugía (landing_promos.PROMOS, "desde", y en el bloque de precio de esta ficha) y solo
+# mientras está vigente (internacional.promos_vigentes); después, la respuesta vuelve a "de qué depende" + valoración de $200.000. Sin ReTHUS (decisión 15-dic).
+# Fuentes abiertas el 25-dic-2026 (WebFetch): ASPS Breast Lift (introducción, candidates, procedure, safety, preparation, recovery, results), ASPS Breast
+# Augmentation (introducción, candidates, safety), FDA "Things to Consider…" (vigente 03/08/2023) y "Risks and Complications…" (vigente 12/15/2023), NHS Breast
+# enlargement (implants) y la nota de prensa de la ASPS del 2-ene-2013 sobre el estudio de Calobrace y colegas (Plast Reconstr Surg). La página del NHS sobre
+# levantamiento de senos dio 404: no se cita. Ver _agencia-seo/hechos.md, bloque "Mastopexia con implantes en Medellín".
+_ASPS_MAST = "https://www.plasticsurgery.org/cosmetic-procedures/breast-lift"
+_NHS_IMPL = "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/cosmetic-surgery/breast-enlargement/"
+_ASPS_MAST_ESTUDIO = "https://www.plasticsurgery.org/news/press-releases/combined-breast-lift-and-augmentation-is-safe-suggests-study-in-plastic-and-reconstructive-surgery"
+_PROMO_MAST = _LP_MAM.PROMOS["mastopexia-con-implantes"]
+_TABLA_MAST = ('<div class="tabla-caja rev"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Qué no hace</th><th>Implante</th><th>Cirugía e incapacidad aprox.</th></tr></thead><tbody>'
+               '<tr><td><a href="mastopexia-sin-implantes.html">Mastopexia sin implantes</a></td>'
+               '<td>Sube el seno, retira la piel que sobra y lleva la areola y el pezón más arriba (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>No cambia de forma importante el tamaño ni llena la parte de arriba del seno (<a href="%s">ASPS</a>)</td>'
+               '<td>No</td><td>3 a 5 horas · 2 a 3 semanas</td></tr>'
+               '<tr><td><a href="mamoplastia-de-aumento.html">Aumento de senos con implantes</a></td>'
+               '<td>Da volumen y proyección (<a href="%s">ASPS</a>)</td>'
+               '<td>No corrige un seno muy caído (<a href="%s">ASPS</a>)</td>'
+               '<td>Sí</td><td>1,5 a 2 horas · aprox. 1 semana</td></tr>'
+               '<tr><td>Mastopexia con implantes</td>'
+               '<td>Sube el seno y le da volumen. A menudo se hace en una sola cirugía; a veces pide una operación aparte (<a href="%s">ASPS</a>)</td>'
+               '<td>No evita las cicatrices del levantamiento, que son permanentes y van aclarando con el tiempo (<a href="%s/procedure">ASPS</a>), ni que el seno siga '
+               'cambiando con la edad (<a href="%s/results">ASPS</a>)</td>'
+               '<td>Sí, con lo que eso implica: los implantes no son de por vida (<a href="%s">FDA</a>)</td><td>3 a 5 horas · 2 a 3 semanas</td></tr>'
+               '</tbody></table></div>') % (_ASPS_MAST, _ASPS_MAST, _ASPS_AUM, _ASPS_AUM, _ASPS_AUM, _ASPS_MAST, _ASPS_MAST, _FDA_IMPL_ANTES)
+_PRECIO_MAST_BASE = ("Depende de tu caso: cuánto hay que levantar, el implante que se escoja, si se combina con otra cirugía, la anestesia y el tiempo de quirófano. "
+                     "La valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes por escrito tu presupuesto final, con todo lo que incluye. "
+                     'Te explicamos de qué depende en <a href="de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia.html">precio de la cirugía plástica en Colombia</a>.')
+if _INT_MAM.promos_vigentes():
+    _PRECIO_MAST_FAQ = ("Para cirugías antes del %s tenemos precio de fin de año: desde <strong>%s</strong>, con los implantes incluidos (el detalle está en la "
+                        '<a href="promos/mastopexia-con-implantes.html">promo</a>). ' % (_LP_MAM.VIGENCIA, _PROMO_MAST["precio"])) + _PRECIO_MAST_BASE.replace("Depende de tu caso:", "El valor final depende de tu caso:")
+    _PRECIO_MAST_INTRO = (" Precio de fin de año: desde <strong>%s</strong>, con los implantes incluidos, para cirugías antes del %s."
+                          % (_PROMO_MAST["precio"], _LP_MAM.VIGENCIA))
+else:
+    _PRECIO_MAST_FAQ = _PRECIO_MAST_BASE.replace("Depende de tu caso:", "No publicamos un precio fijo porque depende de tu caso:")
+    _PRECIO_MAST_INTRO = ""
+REFUERZO_FICHA["mastopexia-con-implantes"] = {
+    "intro": ("¿El seno se te cayó y además lo sientes vacío en la parte de arriba? La mastopexia con implantes, o levantamiento de senos con implantes, "
+              "hace las dos cosas en un mismo plan: sube el seno y le da volumen. En noon Clinic te valora y te opera el Dr. Fernando Ruiz, cirujano plástico, "
+              "en salas de cirugía habilitadas; la primera cita es presencial, en Medellín." + _PRECIO_MAST_INTRO),
+    # el bloque de precio ya muestra debajo la promo (precio_fin_de_ano) y la valoración (VALORACION_CX): ahí va la respuesta sin esas cifras, para no repetirlas
+    "precio_bloque": _PRECIO_MAST_BASE.replace("La valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes",
+                                                "Después de la valoración presencial en Medellín recibes"),
+    # los plegables "Para quién no es, o no todavía" y "Riesgos que debes conocer" quedan completos dentro de las 2 secciones nuevas
+    "quitar_todo": ["Para quién no es, o no todavía", "Riesgos que debes conocer"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: el seno cayó y además perdió volumen",
+             'Es el caso de esta cirugía. El levantamiento solo no cambia de forma importante el tamaño ni llena la parte de arriba del seno, y para '
+             'verlo más lleno la <a href="%s">ASPS</a>, la Sociedad Estadounidense de Cirujanos Plásticos, sugiere sumar un aumento.' % _ASPS_MAST),
+            ("Sí: estás sana, con peso estable, no fumas y tus senos ya terminaron de desarrollarse",
+             'Son los criterios de la ASPS para el <a href="%s/candidates">levantamiento</a> y para el <a href="%s/candidates">aumento</a>, que pide además '
+             'expectativas realistas.' % (_ASPS_MAST, _ASPS_AUM)),
+            ("Otra cirugía: te gusta tu tamaño y solo te molesta la caída",
+             'Ahí se evalúa la <a href="mastopexia-sin-implantes.html">mastopexia sin implantes</a>, con tu propio tejido.'),
+            ("Otra cirugía: te falta volumen, pero el seno no está caído",
+             'Ahí se evalúa el <a href="mamoplastia-de-aumento.html">aumento de senos</a>.'),
+            ("No por ahora: estás embarazada o lactando, o planeas más embarazos",
+             'Para el aumento, la <a href="%s/candidates">ASPS</a> pide no estar embarazada ni lactando. Y si quieres más hijos, espera: un embarazo puede '
+             'reducir o deshacer el levantamiento, y por eso la <a href="%s/results">misma sociedad</a> recomienda operarse cuando ya terminaste de tenerlos.' % (_ASPS_AUM, _ASPS_MAST)),
+            ("No: lo haces por otra persona",
+             'Tiene que ser una decisión tuya, como pide la <a href="%s/candidates">ASPS</a>.' % _ASPS_MAST),
+            ("Con calma: si no quieres saber nada de otra cirugía más adelante",
+             'Los implantes no duran toda la vida: entre más años los tienes, más probable es que haya que retirarlos o cambiarlos (<a href="%s">FDA</a>). '
+             'El servicio de salud del Reino Unido (<a href="%s">NHS</a>) cuenta que algunas mujeres necesitan otra cirugía después de unos 10 años.' % (_FDA_IMPL_ANTES, _NHS_IMPL)),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>',
+         "", "", "para-quien"),
+        ("Compara", "¿Mastopexia sola, implantes solos <em>o las dos cosas</em>?", _TABLA_MAST
+         + '<p class="pista rev">Duración e incapacidad son tiempos de guía de cada ficha. Qué camino te sirve lo decide tu cirujano al examinarte.</p>',
+         "", "Lo que te molesta, la caída, el volumen o las dos cosas, define la cirugía.", "compara"),
+        ("Antes de operarte", "Riesgos, implantes, recuperación <em>y tu decisión</em>", lineas([
+            ("Se suman los riesgos del levantamiento y los del implante",
+             'Del levantamiento, la <a href="%s/safety">ASPS</a> nombra los de la anestesia, sangrado o hematoma, asimetría e irregularidades en la forma, '
+             'cambios en la sensibilidad del pezón o del seno que pueden ser temporales o permanentes, trombosis venosa profunda y complicaciones cardíacas y '
+             'pulmonares, necrosis grasa, acumulación de líquido, infección, mala cicatrización, posible cirugía de revisión y pérdida parcial o total del '
+             'pezón y la areola. Del implante, la <a href="%s/safety">ASPS</a> suma la contractura capsular (el tejido se endurece alrededor del implante), '
+             'la fuga o ruptura, la mala posición del implante, arrugas en la piel sobre él y dolor persistente. Te los explicamos uno a uno y firmas un '
+             'consentimiento informado.' % (_ASPS_MAST, _ASPS_AUM)),
+            ("Lo que mostró un estudio",
+             'En un estudio publicado en 2013 en la revista Plastic and Reconstructive Surgery, el grupo del Dr. Michael Bradley Calobrace revisó 430 '
+             'levantamientos; en 332 se pusieron implantes en la misma cirugía. En ese grupo, las complicaciones rondaron el 23 %%, sobre todo contractura '
+             'capsular, cicatrices y que el seno volviera a caer. Volvió a operarse por problemas del tejido cerca del 13 %%, frente a cerca del 10 %% con el '
+             'levantamiento solo, una diferencia que no fue estadísticamente significativa. Los autores advierten que combinar las dos cirugías es técnicamente exigente y que hay que hablarlo antes con la paciente '
+             '(<a href="%s">nota de prensa de la ASPS</a>).' % _ASPS_MAST_ESTUDIO),
+            ("BIA-ALCL y controles del implante",
+             'El BIA-ALCL es un linfoma, un cáncer del sistema inmune, asociado a los implantes; según la <a href="%s">FDA</a>, aparece con más frecuencia '
+             'con implantes texturizados y, como aclara la misma agencia en su <a href="%s">guía para pacientes</a>, no es cáncer de seno. Si notas hinchazón o dolor que no se quitan, u otros cambios alrededor '
+             'del implante, consulta. La mayoría de las rupturas de los implantes de silicona no dan síntomas: la resonancia es el método más efectivo para '
+             'encontrarlas y la ecografía es una alternativa. Algunas pacientes cuentan además síntomas como cansancio, «niebla mental» o dolor de '
+             'articulaciones, que la FDA describe como poco entendidos.' % (_FDA_IMPL_RIESGOS, _FDA_IMPL_ANTES)),
+            ("Cómo es la recuperación",
+             'Sales con vendajes y luego usas un vendaje elástico o un brasier de soporte que reduce la inflamación y sostiene el seno mientras sana; a veces '
+             'se deja un tubo delgado para drenar líquido (<a href="%s/recovery">ASPS</a>). Pide desde ya en el trabajo las 2 a 3 semanas de incapacidad '
+             'aproximada, y cuenta con al menos un mes sin cargar peso ni hacer ejercicio fuerte: es lo que aconseja el <a href="%s">NHS</a> para los implantes.' % (_ASPS_MAST, _NHS_IMPL)),
+            ("Pon en la balanza el cambio y los riesgos",
+             'Es una decisión muy personal: piensa si lo que buscas compensa los riesgos y las posibles complicaciones (<a href="%s/safety">ASPS</a>). El '
+             '<a href="%s">NHS</a> lo resume así para los implantes: es una cirugía mayor y el resultado no está garantizado.' % (_ASPS_MAST, _NHS_IMPL)),
+        ], numerar=True) + '<p class="pista rev">Si algo de esto te deja dudas, anótalo y llévalo a la valoración.</p>',
+         "marfil", "", "conviene-saber"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">ASPS: Breast Lift</a>, <a href="%s/candidates">candidatas</a>, <a href="%s/procedure">procedimiento</a>, <a href="%s/safety">riesgos</a>, '
+         '<a href="%s/preparation">preparación</a>, <a href="%s/recovery">recuperación</a> y <a href="%s/results">resultados</a>' % ((_ASPS_MAST,) * 7),
+         "Consultadas el 25 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Breast Augmentation</a>, <a href="%s/candidates">candidatas</a> y <a href="%s/safety">riesgos</a>' % (_ASPS_AUM, _ASPS_AUM, _ASPS_AUM),
+         "Consultadas el 25 de diciembre de 2026."),
+        ('<a href="%s">FDA: Things to Consider Before Getting Breast Implants</a> y <a href="%s">FDA: Risks and Complications of Breast Implants</a>' % (_FDA_IMPL_ANTES, _FDA_IMPL_RIESGOS),
+         "Consultadas el 25 de diciembre de 2026."),
+        ('<a href="%s">NHS: Breast enlargement (implants)</a>' % _NHS_IMPL, "Servicio Nacional de Salud del Reino Unido. Consultada el 25 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Combined breast lift and augmentation is safe, suggests study in Plastic and Reconstructive Surgery</a>' % _ASPS_MAST_ESTUDIO,
+         "Nota de prensa del 2 de enero de 2013 sobre el estudio de Calobrace y colegas. Consultada el 25 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿Cuánto cuesta una mastopexia con implantes en Medellín?", _PRECIO_MAST_FAQ),
+        ("Vivo en Rionegro o en el Oriente antioqueño, ¿dónde me atienden?",
+         'En Medellín. La valoración y los controles son con el Dr. Fernando Ruiz en noon Clinic, Torre Médica El Tesoro 2, consultorio 1860 (Cra. 25A #1A Sur-45, '
+         'El Poblado), de lunes a sábado, de 8 a. m. a 5 p. m.; la cirugía, en las salas de cirugía habilitadas de Q2. Para el día de la cirugía, deja '
+         'listo desde antes quién te lleva, quién te recoge y quién se queda contigo al menos la primera noche, como pide la '
+         '<a href="%s/preparation">ASPS</a>. Si prefieres juntar valoración, cirugía y controles en pocos viajes, mira '
+         '<a href="otra-ciudad.html">operarte en Medellín si vienes de otra ciudad</a>.' % _ASPS_MAST),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -1796,6 +1922,14 @@ _cambiar(TR_N, "microagujas", "todo",
 _cambiar(TR_N, "microagujas", "todo",
          'Cuéntale a tu médica qué medicamentos tomas, sobre todo anticoagulantes o aspirina, si tienes alergia a la anestesia tópica y si te suele salir herpes labial. ',
          'Si te suele salir herpes labial, díselo a tu médica. ')
+# T29h (25-dic-2026): /mastopexia le pasa a /mastopexia-con-implantes el enlace "mastopexia con implantes en Medellín" (aquí y no en datos_noon.py,
+# para no cambiar la huella ?v=), y la ficha con implantes enlaza la sin implantes a su propia página.
+_cambiar(CX_N, "mastopexia", "todo",
+         "Por eso, si además quieres volumen, se puede combinar con implantes.",
+         'Por eso, si además quieres volumen, se puede combinar con implantes: es la <a href="mastopexia-con-implantes.html">mastopexia con implantes en Medellín</a>.')
+_cambiar(CX_N, "mastopexia-con-implantes", "todo",
+         'puede bastar la <a href="mastopexia.html">mastopexia</a> sin implantes.',
+         'puede bastar la <a href="mastopexia-sin-implantes.html">mastopexia sin implantes</a>.')
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")
