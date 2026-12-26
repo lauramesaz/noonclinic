@@ -1831,6 +1831,123 @@ REFUERZO_FICHA["mastopexia-con-implantes"] = {
          '<a href="otra-ciudad.html">operarte en Medellín si vienes de otra ciudad</a>.' % _ASPS_MAST),
     ],
 }
+# T29g (26-dic-2026): /ginecomastia es la dueña de "ginecomastia en Medellín" (Search Console, Colombia, 26-nov a 23-dic: "ginecomastia medellin" puesto 39,1
+# con 31 apariciones y "ginecomastia en medellin" 29,0 con 6; las dos en /ginecomastia). Código de WhatsApp: NO-GINE.
+# Sin precio de ginecomastia: noon no publica cifra (promos/ginecomastia dice «Precio según tu caso» y es noindex); solo la valoración de $200.000.
+# Sin ReTHUS (decisión 15-dic). Fuentes abiertas el 26-dic-2026 (WebFetch): ASPS Gynecomastia Surgery (introducción, candidates, procedure, safety, preparation,
+# recovery), artículo ASPS "How plastic surgeons help men with gynecomastia" (12-dic-2024), blog ASPS "Four tips to prepare for gynecomastia surgery"
+# (30-nov-2018), NHS Gynaecomastia, Holzmer y otros (Plast Reconstr Surg Glob Open 2020, PMC) e Innocenti y otros (Aesthetic Plast Surg 2022, PMC).
+# Ver _agencia-seo/hechos.md, bloque "Ginecomastia en Medellín".
+_ASPS_GINE = "https://www.plasticsurgery.org/cosmetic-procedures/gynecomastia-surgery"
+_ASPS_GINE_ART = "https://www.plasticsurgery.org/news/articles/how-plastic-surgeons-help-men-with-gynecomastia"
+_ASPS_GINE_BLOG = "https://www.plasticsurgery.org/news/blog/four-tips-to-prepare-for-gynecomastia-surgery"
+_NHS_GINE = "https://www.nhs.uk/conditions/gynaecomastia/"
+_REV_GINE = "https://pmc.ncbi.nlm.nih.gov/articles/PMC7647635/"
+_REV_GINE2 = "https://pmc.ncbi.nlm.nih.gov/articles/PMC9411245/"
+_TABLA_GINE = ('<div class="tabla-caja rev"><table><thead><tr><th>Qué forma el volumen</th><th>Qué suele hacerse</th><th>Ten en cuenta</th></tr></thead><tbody>'
+               '<tr><td>Sobre todo grasa</td>'
+               '<td><a href="liposuccion.html">Liposucción</a> sola, con una cánula delgada por incisiones pequeñas (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>Antes de operarte, mira el punto «Primero el peso» de arriba (<a href="%s">blog de la ASPS</a>)</td></tr>'
+               '<tr><td>Tejido de la glándula</td>'
+               '<td>Retirar la glándula cortándola, lo que se llama escisión (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>Ni la dieta estricta ni el ejercicio intenso reducen este tejido (<a href="%s">ASPS</a>)</td></tr>'
+               '<tr><td>Grasa y glándula</td>'
+               '<td>Liposucción y escisión en la misma cirugía (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>Una <a href="%s">revisión de 94 estudios</a> encontró que combinar las dos parece dar menos complicaciones que la escisión sola</td></tr>'
+               '<tr><td>Además sobra piel, o la areola se estiró</td>'
+               '<td>Escisión para retirar la piel; también hace falta si hay que reducir la areola o llevar el pezón a una posición más natural (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>Pasa en los casos más marcados: el peso del tejido puede hacer caer el pecho y estirar la areola (<a href="%s">ASPS</a>)</td></tr>'
+               '</tbody></table></div>') % (_ASPS_GINE, _ASPS_GINE_BLOG, _ASPS_GINE, _ASPS_GINE_ART, _ASPS_GINE, _REV_GINE2, _ASPS_GINE, _ASPS_GINE)
+_PRECIO_GINE = ("No publicamos un precio fijo porque depende de tu caso: si basta la liposucción o también hay que retirar glándula o piel, si se combina con "
+                "otra cirugía, la anestesia y el tiempo de quirófano. La valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes por escrito "
+                "tu presupuesto, con todo lo que incluye. Te explicamos de qué depende en "
+                '<a href="de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia.html">precio de la cirugía plástica en Colombia</a>.')
+REFUERZO_FICHA["ginecomastia"] = {
+    "intro": ("¿Te molesta el volumen del pecho y no se va con el gimnasio? La ginecomastia es el aumento del pecho en el hombre, por grasa, por glándula o por "
+              "las dos, y se opera con liposucción, retirando la glándula o combinando las dos técnicas. En noon Clinic te valora y te opera el Dr. Fernando Ruiz, "
+              "cirujano plástico, en salas de cirugía habilitadas; la primera cita es presencial, en Medellín."),
+    # el bloque de precio ya muestra debajo la valoración (VALORACION_CX): ahí va la respuesta sin esa cifra, para no repetirla
+    "precio_bloque": _PRECIO_GINE.replace("La valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes",
+                                          "Después de la valoración presencial en Medellín recibes"),
+    # los 4 plegables quedan completos dentro de las 3 secciones nuevas (tabla, para quién y riesgos)
+    "quitar_todo": ["¿Liposucción, retirar la glándula o ambas?", "¿Ejercicio, bajar de peso o cirugía?", "Para quién no es, o no todavía", "Riesgos que debes conocer"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Antes que nada: qué lo está causando",
+             'El pecho puede crecer por cambios hormonales en la pubertad o después de los 50 años, por sobrepeso, por algunos medicamentos, por enfermedades '
+             'como la tiroides hiperactiva, la enfermedad del riñón o la cirrosis, y por drogas como los esteroides anabólicos (<a href="%s">NHS</a>, el servicio '
+             'de salud del Reino Unido). La <a href="%s/candidates">ASPS</a>, la Sociedad Estadounidense de Cirujanos Plásticos, reserva la cirugía para cuando '
+             'no se puede corregir con otro tratamiento médico. Si tienes una bolita en el pecho o el pezón, dolor que no se quita, o secreción o sangre por el '
+             'pezón, el <a href="%s">NHS</a> aconseja consultar al médico.' % (_NHS_GINE, _ASPS_GINE, _NHS_GINE)),
+            ("Sí: estás sano, con un peso más o menos normal, y tu pecho ya dejó de cambiar",
+             'Y además no fumas, no consumes drogas, te molesta sentir el pecho grande y esperas un cambio realista. Así describe la '
+             '<a href="%s/candidates">ASPS</a> al buen candidato.' % _ASPS_GINE),
+            ("Todavía no: usas anabólicos, o un suplemento o un medicamento que lo está causando",
+             'Los anabólicos o el suplemento se suspenden antes de la cirugía (<a href="%s">blog de la ASPS</a>), y volver a ellos pone en riesgo el resultado. '
+             'Si es un medicamento formulado, no lo cambies por tu cuenta: háblalo antes con tu médico (<a href="%s/recovery">ASPS</a>). Cuéntalo todo en la valoración.' % (_ASPS_GINE_BLOG, _ASPS_GINE)),
+            ("Primero el peso: si lo que hay es sobre todo grasa",
+             'Puede que con bajar de peso no necesites operarte (<a href="%s">blog de la ASPS</a>). Y si te operas, el resultado se conserva con un peso estable '
+             '(<a href="%s/recovery">ASPS</a>). Si lo necesitas, te acompañamos con el <a href="manejo-medico-del-peso.html">manejo médico del peso</a> y la '
+             '<a href="nutricion.html">nutrición</a>.' % (_ASPS_GINE_BLOG, _ASPS_GINE)),
+            ("Con calma: si eres adolescente",
+             'Cuando la causa es la pubertad, suele desaparecer sola con el tiempo (<a href="%s">NHS</a>). La <a href="%s/candidates">ASPS</a> dice que un '
+             'adolescente puede beneficiarse de la cirugía, pero que si el pecho sigue desarrollándose puede hacer falta otro procedimiento más adelante.' % (_NHS_GINE, _ASPS_GINE)),
+            ("No por ahora: fumas o tienes una enfermedad que afecta la cicatrización",
+             'Fumar, consumir drogas o tener una enfermedad grave o que dificulte la cicatrización te saca, por ahora, de la lista de buenos candidatos de la '
+             '<a href="%s/candidates">ASPS</a>. Dejar de fumar es parte de la <a href="%s/preparation">preparación</a>.' % (_ASPS_GINE, _ASPS_GINE)),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>',
+         "", "", "para-quien"),
+        ("Compara", "¿Grasa, glándula <em>o las dos</em>?", _TABLA_GINE
+         + '<p class="pista rev">Equipo médico de noon. Qué hay en tu pecho, y qué técnica te sirve, lo define tu cirujano al examinarte en persona, como pide la '
+           '<a href="%s">ASPS</a>.</p>' % _ASPS_GINE_BLOG,
+         "", "Lo que forma el volumen de tu pecho define cómo se opera.", "compara"),
+        ("Antes de operarte", "Riesgos, recuperación <em>y tu decisión</em>", lineas([
+            ("Es una cirugía y tiene riesgos",
+             'La <a href="%s/safety">ASPS</a> nombra varios. Los de la anestesia, el sangrado (hematoma), los coágulos, la trombosis venosa profunda y las complicaciones del '
+             'corazón y los pulmones. En el pecho: asimetría o irregularidades en la forma, cambios en la sensibilidad del pezón o del pecho, temporales o '
+             'permanentes, y daño a estructuras más profundas como nervios, vasos sanguíneos, músculos y pulmones. También muerte de parte de la grasa '
+             '(necrosis grasa), acumulación de líquido (seroma), infección y dolor persistente. En la herida: mala cicatrización, cicatrices desfavorables y '
+             'reacciones a cintas, suturas, pegantes o productos que se aplican. Y la posibilidad de otra cirugía. Antes de decidir te los explicamos uno a uno y firmas un consentimiento '
+             'informado.' % _ASPS_GINE),
+            ("Lo que muestran los estudios",
+             'Una <a href="%s">revisión publicada en 2020</a> en la revista Plastic and Reconstructive Surgery Global Open reunió 17 estudios con 1.112 '
+             'pacientes operados de ginecomastia: la tasa de complicaciones fue del 13,1 %%. La complicación mayor más frecuente fue el hematoma, en el 5,8 %% de '
+             'los pacientes en los que se reportó, seguida del seroma (2,4 %%). En los 8 estudios que lo midieron, volvió a operarse entre el 0 y el 14,1 %%. '
+             'Para los autores, la técnica se escoge según cada caso.' % _REV_GINE),
+            ("Cómo es la recuperación",
+             'Sales con vendajes y una prenda de soporte o un vendaje elástico que reduce la inflamación y sostiene el nuevo contorno del pecho; a veces se deja '
+             'un tubo delgado por un tiempo para drenar líquido (<a href="%s/recovery">ASPS</a>). En noon, como guía, son de 7 a 10 días de incapacidad y compresión '
+             'hasta la semana 4; abajo lo ves semana a semana. Si te falta el aire, te duele el pecho o sientes latidos raros, busca atención médica de '
+             'inmediato (<a href="%s/recovery">ASPS</a>).' % (_ASPS_GINE, _ASPS_GINE)),
+            ("Pon en la balanza el cambio y los riesgos",
+             'Es una decisión muy personal (<a href="%s/safety">ASPS</a>): piensa si el cambio que buscas compensa los riesgos y la cicatriz, y llega a la '
+             'valoración con tus preguntas.' % _ASPS_GINE),
+        ], numerar=True) + '<p class="pista rev">Equipo médico de noon. Si alguna de estas cifras te preocupa, llévala anotada a la valoración.</p>',
+         "marfil", "", "conviene-saber"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">ASPS: Gynecomastia Surgery</a>, <a href="%s/candidates">candidatos</a>, <a href="%s/procedure">procedimiento</a>, <a href="%s/safety">riesgos</a>, '
+         '<a href="%s/preparation">preparación</a> y <a href="%s/recovery">recuperación</a>' % ((_ASPS_GINE,) * 6), "Consultadas el 26 de diciembre de 2026."),
+        ('<a href="%s">ASPS: How plastic surgeons help men with gynecomastia</a>' % _ASPS_GINE_ART,
+         "Artículo del 12 de diciembre de 2024. Consultado el 26 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Four tips to prepare for gynecomastia surgery</a>' % _ASPS_GINE_BLOG,
+         "Blog del 30 de noviembre de 2018. Consultado el 26 de diciembre de 2026."),
+        ('<a href="%s">NHS: Gynaecomastia</a>' % _NHS_GINE, "Servicio Nacional de Salud del Reino Unido. Consultada el 26 de diciembre de 2026."),
+        ('<a href="%s">Holzmer S. W. y otros. Surgical Management of Gynecomastia: A Comprehensive Review of the Literature</a>' % _REV_GINE,
+         "Plast Reconstr Surg Glob Open, 2020. Consultado el 26 de diciembre de 2026."),
+        ('<a href="%s">Innocenti A. y otros. Incidence of Complications for Different Approaches in Gynecomastia Correction: A Systematic Review of the Literature</a>' % _REV_GINE2,
+         "Aesthetic Plast Surg, 2022. Consultado el 26 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿Dónde me atienden si quiero operarme la ginecomastia en Medellín?",
+         'La valoración y los controles son con el Dr. Fernando Ruiz en noon Clinic, Torre Médica El Tesoro 2, consultorio 1860 (Cra. 25A #1A Sur-45, '
+         'El Poblado), de lunes a sábado, de 8 a. m. a 5 p. m.; y la cirugía, en las salas habilitadas de Q2.'),
+        ("Vivo en Rionegro o en el Oriente antioqueño, ¿tengo que ir a Medellín?",
+         'Sí: la valoración es presencial, porque solo examinándote se sabe si hay grasa, glándula, piel o una mezcla (<a href="%s">blog de la ASPS</a>), y '
+         'los controles también son en El Poblado. Si prefieres juntar valoración, cirugía y controles en pocos viajes, mira '
+         '<a href="otra-ciudad.html">operarte en Medellín si vienes de otra ciudad</a>.' % _ASPS_GINE_BLOG),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -1930,6 +2047,40 @@ _cambiar(CX_N, "mastopexia", "todo",
 _cambiar(CX_N, "mastopexia-con-implantes", "todo",
          'puede bastar la <a href="mastopexia.html">mastopexia</a> sin implantes.',
          'puede bastar la <a href="mastopexia-sin-implantes.html">mastopexia sin implantes</a>.')
+# T35 (26-dic-2026): sin «bótox» en títulos, encabezados ni preguntas de la ficha (REGLAS §2.4, Res. 1896/2023). Se deja la explicación de que Botox® es una
+# marca y el nombre de la guía de la FDA (es su nombre oficial). Aquí y no en datos_noon.py, para no cambiar la huella ?v= de toda la web.
+_cambiar(TR_N, "toxina-botulinica", "todo", "Bótox y toxina botulínica: cuál es la diferencia", "Toxina botulínica y nombres de marca: cuál es la diferencia")
+_cambiar(TR_N, "toxina-botulinica", "faq_nuevas", "¿Me puedo aplicar bótox si estoy embarazada o lactando?", "¿Me puedo aplicar toxina botulínica si estoy embarazada o lactando?")
+_cambiar(TR_N, "toxina-botulinica", "faq_nuevas", "¿Cuántas unidades de bótox necesito?", "¿Cuántas unidades de toxina botulínica necesito?")
+_cambiar(TR_N, "toxina-botulinica", "faq_nuevas", "¿Cómo sé que el bótox que me aplican es original?", "¿Cómo sé que la toxina botulínica que me aplican es original?")
+# T29g (26-dic-2026): la pregunta de precio de /ginecomastia (datos_noon_seo.py, _PRESUPUESTO) dice de qué depende en esta cirugía y suma el valor publicado
+# de la valoración; sin cifra de la cirugía. Y 3 fichas hermanas le pasan el enlace "ginecomastia en Medellín" (aquí y no en datos_noon*.py, para no cambiar la huella ?v=).
+CX_N["ginecomastia"]["faq_nuevas"] = [(q, _PRECIO_GINE if q == "¿Cuánto cuesta la cirugía de ginecomastia en Medellín?" else r)
+                                      for q, r in CX_N["ginecomastia"]["faq_nuevas"]]
+assert sum(r == _PRECIO_GINE for q, r in CX_N["ginecomastia"]["faq_nuevas"]) == 1, "T29g: no se encontró la pregunta de precio de ginecomastia"
+_cambiar(CX_N, "mamoplastia-de-reduccion", "todo",
+         'Eres hombre y te molesta el volumen del pecho: lo que se valora es la cirugía de <a href="ginecomastia.html">ginecomastia</a>.',
+         'Eres hombre y te molesta el volumen del pecho: lo que se valora es la cirugía de <a href="ginecomastia.html">ginecomastia en Medellín</a>.')
+_cambiar(TR_N, "nutricion", "todo",
+         'Si en un hombre el pecho crece por la glándula: <a href="ginecomastia.html">ginecomastia</a>.',
+         'Si en un hombre el pecho crece por la glándula: la cirugía de <a href="ginecomastia.html">ginecomastia en Medellín</a>.')
+_cambiar(CX_N, "liposuccion", "todo",
+         '<li>Si es una zona puntual y prefieres no operarte: <a href="criolipolisis.html">criolipólisis</a>.</li>',
+         '<li>Si es una zona puntual y prefieres no operarte: <a href="criolipolisis.html">criolipólisis</a>.</li>'
+         '<li>Si eres hombre y el volumen está en el pecho: <a href="ginecomastia.html">ginecomastia en Medellín</a>. Cuando es sobre todo grasa puede bastar la '
+         'liposucción; si hay que retirar tejido de la glándula, se quita cortándolo, lo que se llama escisión (<a href="https://www.plasticsurgery.org/cosmetic-procedures/gynecomastia-surgery/procedure">ASPS</a>).</li>')
+# T29g (26-dic-2026): lo que pidió el Inspector en la ficha de ginecomastia (frases viejas de datos_noon.py sin fuente o que sonaban a resultado
+# permanente, y el cuidado después que ahora repetía la sección nueva). Aquí y no en datos_noon.py, para no cambiar la huella ?v=.
+_cambiar(CX_N, "ginecomastia", "faq_nuevas",
+         "explica que la sustancia que la causa hay que suspenderla antes de operarte; los esteroides y algunos suplementos, además, pueden aumentar el sangrado. Para conservar el resultado hay que mantenerse lejos de esa sustancia.",
+         "explica que, si la causa es un suplemento, un medicamento o una droga, hay que suspenderlo antes de operarte. Para conservar el resultado hay que mantenerse libre de esa sustancia.")
+_cambiar(CX_N, "ginecomastia", "faq",
+         "El tejido retirado no vuelve, pero cambios de peso o ciertos medicamentos pueden influir.",
+         'Puede volver si se mantiene lo que la causó. Para conservar el resultado, la <a href="https://www.plasticsurgery.org/cosmetic-procedures/gynecomastia-surgery/recovery">ASPS</a> '
+         'explica que hay que estar libre del medicamento o la sustancia que la produjo, incluidos los esteroides, y mantener un peso estable.')
+_cambiar(CX_N, "ginecomastia", "todo",
+         "Después usas el chaleco de compresión, que ayuda a reducir la inflamación, y a veces un drenaje delgado temporal. Recibes indicaciones para cuidar la herida y el drenaje, y vienes a tus controles. Si sientes falta de aire, dolor en el pecho o latidos irregulares, busca atención médica de inmediato.",
+         "Después recibes indicaciones para cuidar la herida y vienes a tus controles.")
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")
@@ -2052,7 +2203,7 @@ NOMBRE_EN = {
     "liposuccion": "Liposuction", "lipotransferencia-glutea": "Brazilian butt lift (BBL, fat transfer)", "abdominoplastia": "Tummy tuck (abdominoplasty)",
     "mini-abdominoplastia": "Mini tummy tuck", "braquioplastia": "Arm lift", "lifting-de-muslos": "Thigh lift",
     "cirugia-post-bariatrica": "Body contouring after major weight loss", "mommy-makeover": "Mommy makeover", "labioplastia": "Labiaplasty",
-    "toxina-botulinica": "Botox (botulinum toxin)", "acido-hialuronico": "Hyaluronic acid fillers", "bioestimuladores": "Collagen biostimulators",
+    "toxina-botulinica": "Botulinum toxin", "acido-hialuronico": "Hyaluronic acid fillers", "bioestimuladores": "Collagen biostimulators",
     "hilos-tensores": "Thread lift", "skinboosters": "Skin boosters", "plasma-rico-en-plaquetas": "Platelet-rich plasma (PRP)",
     "peelings": "Chemical peels", "microagujas": "Microneedling", "limpieza-facial-medica": "Medical facial", "manchas-y-melasma": "Dark spots and melasma",
     "laser": "Laser skin treatments", "depilacion-laser": "Laser hair removal", "hifu": "HIFU", "radiofrecuencia": "Radiofrequency skin tightening",

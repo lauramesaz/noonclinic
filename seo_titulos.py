@@ -69,8 +69,9 @@ SEO = {
     'recambio-de-implantes.html': ('Recambio o retiro de implantes en Medellín',
                                     'Cambia tus implantes, ajusta su tamaño o retíralos (explantación), con o sin levantamiento; la contractura capsular puede tratarse ahí mismo. En Medellín.'),
     # ginecomastia en Medellín
+    # 26-dic-2026 (T29g): /ginecomastia es la dueña de "ginecomastia en Medellín"; el título se queda.
     'ginecomastia.html': ('Ginecomastia en Medellín: pecho masculino',
-                           'Cirugía para hombres que retira el exceso de tejido mamario y grasa del pecho, con liposucción, resección de la glándula o ambas. Te valoramos en Medellín.'),
+                           'Ginecomastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: grasa, glándula o ambas, para quién sí y para quién no, riesgos y valoración presencial.'),
     # liposucción en Medellín (13-nov-2026: la búsqueda real es "liposucción medellín"; antes "Lipo en Medellín: liposucción y lipoescultura")
     # 15-dic-2026 (T29a): /liposuccion es la dueña de "liposucción en Medellín" (Google mostraba la guía de EE. UU.); el título se queda.
     'liposuccion.html': ('Liposucción en Medellín: lipo y lipoescultura',
@@ -101,8 +102,8 @@ SEO = {
     # 23-dic-2026 (T29f): /labioplastia es la dueña de "labioplastia en Medellín", "ninfoplastia precio Medellín" y "cirugía íntima femenina Medellín".
     'labioplastia.html': ('Labioplastia en Medellín (ninfoplastia)',
                            'Labioplastia o ninfoplastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: cirugía íntima femenina, para quién sí y quién no, riesgos y valoración.'),
-    # bótox en Medellín
-    'toxina-botulinica.html': ('Bótox en Medellín: toxina botulínica',
+    # toxina botulínica en Medellín (26-dic-2026, T35: sin «bótox» en el título, REGLAS §2.4)
+    'toxina-botulinica.html': ('Toxina botulínica en Medellín',
                                 'Toxina botulínica para líneas de frente, entrecejo y patas de gallo, y para el bruxismo. Hace efecto en 3 a 7 días y dura 4 a 6 meses. Valoración en Medellín.'),
     # ácido hialurónico en Medellín
     'acido-hialuronico.html': ('Ácido hialurónico en Medellín: rellenos',

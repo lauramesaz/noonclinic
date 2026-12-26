@@ -43,7 +43,7 @@ CAT_EN = {"rostro": ("Face", "Eyelids, nose, chin, ears and facial rejuvenation.
           "senos": ("Breasts", "Volume, lift, reduction and implant exchange."),
           "cuerpo": ("Body contouring", "Liposuction, tummy, buttocks, arms and thighs."),
           "combinadas": ("Combined and intimate", "Combined procedures and intimate surgery."),
-          "inyectables": ("Injectables", "Botox, dermal fillers, biostimulators and threads."),
+          "inyectables": ("Injectables", "Botulinum toxin, dermal fillers, biostimulators and threads."),
           "piel": ("Skin", "Skin quality, glow, dark spots and texture."),
           "tecnologias": ("Technologies", "Laser, HIFU, radiofrequency and body treatments."),
           "bienestar": ("Wellness", "IV therapy, medical weight management and nutrition.")}
@@ -203,7 +203,7 @@ def generar(b):
          "Plastic surgery at noon Clinic in Medellín, Colombia: face, breasts, body contouring and combined procedures, always in licensed operating rooms.",
          "Plastic surgery<br><em>in Medellín</em>.", "Every surgery starts by understanding what you want to change and what you want to keep.", "seda-burdeos"),
         (HUB_ME, "medicina-estetica.html", "me", b.CATEGORIAS_ME, "Aesthetic medicine in Medellín, Colombia",
-         "Non-surgical aesthetic medicine at noon Clinic in Medellín: Botox, dermal fillers, biostimulators, skin, laser, HIFU and wellness, after a consultation.",
+         "Non-surgical aesthetic medicine at noon Clinic in Medellín: botulinum toxin, dermal fillers, biostimulators, skin, laser, HIFU and wellness, after a consultation.",
          "Aesthetic medicine<br><em>in Medellín</em>.", "Non-surgical medical treatments for your skin, face and body.", "seda-champan")]:
         lista = b.CIRUGIAS_NOON if tipo == "cx" else b.TRATAMIENTOS
         bloques = "".join('<section class="sec cat-bloque" id="%s"><div class="sec-in"><header class="sec-cab"><p class="ceja rev">%s</p><h2 class="rev">%s</h2><p class="sub rev">%s</p></header><div class="sec-cuerpo">%s</div></div></section>' % (

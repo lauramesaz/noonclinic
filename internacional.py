@@ -222,7 +222,7 @@ def madre_en(b, bloques_catalogo, wa_en):
     medicos = b.seccion("Your doctors", "Who treats <em>you</em>.", b.lineas([
         ("Dr. Fernando Ruiz · Plastic surgeon", "Plastic, aesthetic and reconstructive surgeon, listed in ReTHUS. He examines you at your in-person "
                                                  "consultation, operates, and follows your recovery until he clears you."),
-        ("Dr. Valeria Enciso · Aesthetic physician", 'Non-surgical treatments: Botox, fillers, biostimulators, skin, laser and wellness. '
+        ("Dr. Valeria Enciso · Aesthetic physician", 'Non-surgical treatments: botulinum toxin, fillers, biostimulators, skin, laser and wellness. '
                                                      '<a href="aesthetic-medicine-medellin.html">Aesthetic medicine in Medellín</a>.')])
         + '<p class="pista rev">You can look up any doctor in Colombia, including ours, in the <a class="ext" href="%s" target="_blank" rel="noopener">ReTHUS public search</a> '
           '(in Spanish). <a href="about-noon-clinic.html">About noon Clinic</a> · <a href="why-noon-clinic.html">Why noon</a></p>' % RETHUS, sid="doctors")
@@ -249,7 +249,7 @@ def madre_en(b, bloques_catalogo, wa_en):
                       + '<a class="enlace rev" href="international-patients.html">International patients: city guides and trip planning</a>', "marfil", sid="trip")
     cats = [("rostro", "Face"), ("senos", "Breasts"), ("cuerpo", "Body contouring"), ("combinadas", "Combined and intimate")]
     filas = [("%s · %s" % (n, ESTADIA_EN[k]), ", ".join(enlace(c["slug"]) for c in cx if c["cat"] == k)) for k, n in cats]
-    filas.append(("Aesthetic medicine · same day or a few days", 'Botox, fillers and skin treatments usually fit into a short trip. '
+    filas.append(("Aesthetic medicine · same day or a few days", 'Botulinum toxin, fillers and skin treatments usually fit into a short trip. '
                                                                  '<a href="aesthetic-medicine-medellin.html">See treatments</a>.'))
     estadia = b.seccion("How long to stay", "How many days in <em>Medellín</em>.",
                         b.lineas(filas) + '<p class="sub rev">%s</p><p class="pista rev">These are noon\'s reference stays, the same on every procedure page. '
@@ -412,7 +412,7 @@ def cifras(b):
                     N(MIG["eeuu"]), N(MIG["paises_bajos"]), N(MIG["panama"]), f_mig)),
                 ("%s registros en el aeropuerto de Rionegro" % N(MIG["rionegro"]), "Movimientos de extranjeros por el José María Córdova, el aeropuerto de Medellín, en 2025: el segundo del país después de El Dorado. Fuente: %s." % f_mig)])
             s_lugar = ('<p class="sub rev">Según la ISAPS, en Colombia el %s %% de los procedimientos estéticos de 2024 se hizo en consultorio, el %s %% en hospital '
-                       'y el %s %% en un centro quirúrgico independiente. Esa cuenta incluye también los procedimientos sin cirugía (bótox, rellenos, láser), que sí '
+                       'y el %s %% en un centro quirúrgico independiente. Esa cuenta incluye también los procedimientos sin cirugía (toxina botulínica, rellenos, láser), que sí '
                        'se hacen en consultorio. Una cirugía, en cambio, va en una sede habilitada para cirugía: se verifica en el %s del Ministerio de Salud. En noon '
                        'las cirugías se hacen solo en las salas de cirugía habilitadas de %s, nunca en un consultorio.</p>') % (LUGAR[0], LUGAR[1], LUGAR[2], ext(REPS, "REPS"), b.SEDE_QX)
             s_eeuu = (b.lineas([(n_es, "%s cirugías en 2024" % N(x)) for n_es, n_en, x in ASPS_TOP], numerar=True)
@@ -469,7 +469,7 @@ def cifras(b):
                     N(MIG["eeuu"]), N(MIG["paises_bajos"]), N(MIG["panama"]), f_mig)),
                 ("%s records at the Rionegro airport" % N(MIG["rionegro"]), "Movements of foreigners through José María Córdova, Medellín's airport, in 2025: the second in the country after El Dorado (Bogotá). Source: %s." % f_mig)])
             s_lugar = ('<p class="sub rev">According to ISAPS, in Colombia %s%% of 2024 aesthetic procedures took place in an office facility, %s%% in a hospital and %s%% in '
-                       'a free-standing surgical center. That count includes non-surgical procedures (Botox, fillers, laser), which are done in an office. Surgery, '
+                       'a free-standing surgical center. That count includes non-surgical procedures (botulinum toxin, fillers, laser), which are done in an office. Surgery, '
                        'instead, belongs in a facility licensed for surgery, which you can check in the Ministry of Health %s registry. At noon, surgery happens only in '
                        'the licensed operating rooms of %s, never in a doctor\'s office.</p>') % (LUGAR[0].replace(",", "."), LUGAR[1].replace(",", "."), LUGAR[2].replace(",", "."), ext(REPS, "REPS"), b.SEDE_QX)
             s_eeuu = (b.lineas([(n_en, "%s surgeries in 2024" % N(x)) for n_es, n_en, x in ASPS_TOP], numerar=True)
