@@ -88,10 +88,11 @@ SEO = {
     # braquioplastia en Medellín
     # 22-dic-2026 (T29e): /braquioplastia es la dueña de "braquioplastia en Medellín"; el título se queda.
     'braquioplastia.html': ('Braquioplastia en Medellín: cirugía de brazos',
-                             'Braquioplastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: lipo, mini o completa, para quién sí y para quién no, riesgos, cicatriz y valoración.'),
+                             'Braquioplastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: lipo, mini o completa, para quién sí y para quién no, riesgos y valoración.'),
     # lifting de muslos en Medellín
-    'lifting-de-muslos.html': ('Lifting de muslos en Medellín: piel sobrante',
-                                'Retira la piel y la grasa sobrante de la cara interna de los muslos y levanta los tejidos, sobre todo tras bajar mucho de peso. Te valoramos en Medellín.'),
+    # 28-dic-2026 (T29i): /lifting-de-muslos es la dueña de "lifting de muslos en Medellín" y "cruroplastia Medellín".
+    'lifting-de-muslos.html': ('Lifting de muslos (cruroplastia) en Medellín',
+                                'Lifting de muslos o cruroplastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: lipo o lifting, para quién sí y para quién no, riesgos.'),
     # cirugía post bariátrica en Medellín
     'cirugia-post-bariatrica.html': ('Cirugía post bariátrica en Medellín: body lift',
                                       'Body lift y cirugías para retirar la piel que sobra tras una bariátrica o una gran pérdida de peso, por etapas según tu salud. Valoración en Medellín.'),

@@ -1948,6 +1948,109 @@ REFUERZO_FICHA["ginecomastia"] = {
          '<a href="otra-ciudad.html">operarte en Medellín si vienes de otra ciudad</a>.' % _ASPS_GINE_BLOG),
     ],
 }
+# T29i (28-dic-2026): /lifting-de-muslos es la dueña de "lifting de muslos en Medellín" (Search Console, Colombia, 29-nov a 26-dic: "lifting de muslos medellin"
+# puesto 29,1 con 14 apariciones, "cruroplastia medellin" 33,4 con 10 y "cirugia de muslos medellin" 39,8 con 10; todas en /lifting-de-muslos). Código: NO-MUSL.
+# Sin precio de lifting de muslos: noon no publica cifra (promos/lifting-de-muslos dice «Precio en tu valoración» y es noindex); solo la valoración de $200.000.
+# Sin ReTHUS (decisión 15-dic). Fuentes abiertas el 28-dic-2026 (WebFetch): ASPS Thigh Lift (candidates, procedure, safety, recovery, results), ASPS comunicado
+# «Complications after thigh lift surgery common but usually minor» (1-ene-2015, estudio de Gusenoff en Plast Reconstr Surg) y Sisti y otros (J Cutan Aesthet
+# Surg 2015, PMC4728900). Ver _agencia-seo/hechos.md, bloque "Lifting de muslos en Medellín".
+_ASPS_MUSL = "https://www.plasticsurgery.org/cosmetic-procedures/thigh-lift"
+_ASPS_MUSL_CP = ("https://www.plasticsurgery.org/news/press-releases/"
+                 "complications-after-thigh-lift-surgery%E2%80%94common-but-usually-minor-reports-plastic-and-reconstructive-surgery")
+_REV_MUSL = "https://pmc.ncbi.nlm.nih.gov/articles/PMC4728900/"
+_TABLA_MUSL = ('<div class="tabla-caja rev"><table><thead><tr><th>Lo que hay en tus muslos</th><th>Qué suele hacerse</th><th>Ten en cuenta</th></tr></thead><tbody>'
+               '<tr><td>Sobre todo grasa, y la piel conserva buena elasticidad</td>'
+               '<td><a href="liposuccion.html">Liposucción</a> sola: la piel se acomoda al nuevo contorno (<a href="%s">ASPS</a>)</td>'
+               '<td>No retira piel</td></tr>'
+               '<tr><td>Piel floja en la parte alta de la cara interna</td>'
+               '<td>Lifting con una incisión mínima, solo en la ingle (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>Es la cicatriz más corta; si tu caso califica te lo dice tu cirujano</td></tr>'
+               '<tr><td>Piel floja a lo largo de la cara interna, a veces hasta la rodilla</td>'
+               '<td>Lifting con una incisión en la ingle que baja y rodea la parte de atrás del muslo, o que va por la cara interna hasta la rodilla (<a href="%s/procedure">ASPS</a>)</td>'
+               '<td>La cicatriz es más larga, y en un estudio de 106 pacientes las complicaciones fueron más frecuentes cuanto más extensa era la cirugía (<a href="%s">ASPS</a>)</td></tr>'
+               '<tr><td>Piel que sobra en la cara externa, o en varias zonas tras bajar mucho de peso</td>'
+               '<td>Incisión que puede ir de la ingle, rodear la cadera y cruzar la espalda (<a href="%s/procedure">ASPS</a>), o un plan de '
+               '<a href="cirugia-post-bariatrica.html">cirugía tras gran pérdida de peso</a> por etapas</td>'
+               '<td>Es una cirugía más grande; si hay varias zonas, se ordenan contigo</td></tr>'
+               '</tbody></table></div>') % (_ASPS_MUSL, _ASPS_MUSL, _ASPS_MUSL, _ASPS_MUSL_CP, _ASPS_MUSL)
+_PRECIO_MUSL = ("No publicamos un precio fijo porque depende de tu caso: cuánta piel hay que retirar y dónde va la incisión, si se suma liposucción u otra "
+                "cirugía, la anestesia y el tiempo de quirófano. La valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes por escrito "
+                "tu presupuesto, con todo lo que incluye. Te explicamos de qué depende en "
+                '<a href="de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia.html">precio de la cirugía plástica en Colombia</a>.')
+REFUERZO_FICHA["lifting-de-muslos"] = {
+    "intro": ("¿Te sobra piel en la cara interna de los muslos, se te rozan al caminar y el ejercicio no lo arregla? El lifting de muslos, también llamado "
+              "cruroplastia, es la cirugía que retira esa piel y la grasa sobrante, a cambio de una cicatriz que empieza en la ingle y, según cuánta piel sobre, "
+              "puede bajar por el muslo. En noon Clinic, en Medellín, te valora y te opera el mismo cirujano plástico, el Dr. Fernando Ruiz."),
+    "precio_bloque": _PRECIO_MUSL.replace("La valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes",
+                                          "Después de la valoración presencial en Medellín recibes"),
+    # los plegables "Cuándo basta la lipo…", "Para quién no es…" y "Riesgos…" quedan completos dentro de las 3 secciones nuevas
+    "quitar_todo": ["Cuándo basta la lipo y cuándo hace falta más", "Para quién no es, o no todavía", "Riesgos que debes conocer",
+                    "Ingle, cara interna o cara externa: dónde va la incisión"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: te sobra piel en la cara interna o externa del muslo",
+             'Y además tu peso está relativamente estable, tienes buena salud, no fumas, esperas un cambio realista y te comprometes a cuidar tu '
+             'alimentación y tu actividad física. Así describe al buen candidato la <a href="%s/candidates">ASPS</a>, la Sociedad Estadounidense de Cirujanos '
+             'Plásticos.' % _ASPS_MUSL),
+            ("Otra cirugía: es sobre todo grasa y tu piel es firme",
+             'Entonces puede bastar la <a href="liposuccion.html">liposucción</a> (<a href="%s">ASPS</a>). La diferencia la ves en la tabla de abajo.' % _ASPS_MUSL),
+            ("Por etapas: bajaste mucho de peso y sobra piel en varias zonas",
+             'Los muslos pueden ser parte de un plan de <a href="cirugia-post-bariatrica.html">cirugía tras gran pérdida de peso</a>, junto con la '
+             '<a href="braquioplastia.html">braquioplastia en Medellín</a> o la <a href="abdominoplastia.html">abdominoplastia</a>. Qué va primero lo decides '
+             'con tu cirujano.'),
+            ("Todavía no: sigues bajando de peso",
+             'Por ejemplo, después de una manga gástrica o un bypass. Primero se estabiliza el peso (<a href="%s/candidates">ASPS</a>); si necesitas ayuda '
+             'para lograrlo, en noon está el <a href="manejo-medico-del-peso.html">manejo médico del peso</a>.' % _ASPS_MUSL),
+            ("No por ahora: fumas o tienes una condición que dificulta la cicatrización",
+             'La <a href="%s/candidates">ASPS</a> describe al buen candidato como alguien que no fuma y no tiene condiciones médicas que dificulten la '
+             'cicatrización o aumenten el riesgo de la cirugía.' % _ASPS_MUSL),
+            ("No es para ti si esperas que no quede marca",
+             'La <a href="%s/results">ASPS</a> aclara que quedan cicatrices visibles.' % _ASPS_MUSL),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>',
+         "", "", "para-quien"),
+        ("Compara", "¿Lipo, lifting corto <em>o lifting completo</em>?", _TABLA_MUSL
+         + '<p class="pista rev">Equipo médico de noon. Tu cirujano lo define al examinarte en persona.</p>',
+         "", "Cuánta piel te sobra y dónde: con eso se escoge la incisión.", "compara"),
+        ("Antes de operarte", "Riesgos <em>y tu decisión</em>", lineas([
+            ("Es una cirugía y tiene riesgos",
+             'La <a href="%s/safety">ASPS</a> nombra, entre otros: los de la anestesia, sangrado, infección, acumulación de líquido (seroma), muerte de parte de la '
+             'grasa (necrosis grasa), trombosis venosa profunda y complicaciones del corazón o los pulmones, mala cicatrización, separación importante de la herida '
+             'o pérdida de piel, cambios en la sensibilidad, dolor que persiste, cambio de color o inflamación de la piel, asimetría, cicatrices desfavorables, que '
+             'la piel vuelva a aflojarse, puntos que salen a la superficie y la posibilidad de otra cirugía. Antes de decidir te los explicamos uno a uno y firmas '
+             'un consentimiento informado.' % _ASPS_MUSL),
+            ("Lo que muestran los estudios",
+             'Una <a href="%s">revisión publicada en 2015</a> en el Journal of Cutaneous and Aesthetic Surgery reunió 16 estudios con 447 pacientes operados de '
+             'lifting de la cara interna del muslo: el 42,7 %% tuvo alguna complicación. Las más frecuentes fueron que la herida se abriera (18,3 %%) y el seroma '
+             '(8,1 %%), y no se reportaron complicaciones mayores como trombosis o infección generalizada. En otro estudio, de 106 pacientes que habían bajado mucho de peso, el 68 %% '
+             'tuvo alguna complicación: los problemas de la herida fueron frecuentes, pero en su mayoría menores y manejables sin volver '
+             'a operar, y el 6 %% necesitó otra cirugía por una complicación (<a href="%s">ASPS</a>).' % (_REV_MUSL, _ASPS_MUSL_CP)),
+            ("Pon en la balanza el cambio y los riesgos",
+             'Piensa si el cambio que buscas compensa la cicatriz y los riesgos. Lleva anotado a la valoración lo que quieres saber: cuánta piel te sobra, dónde '
+             'quedaría tu incisión y qué riesgos pesan más en tu caso.'),
+        ], numerar=True) + '<p class="pista rev">Equipo médico de noon. Tu cirujano te explica cuáles pesan más en tu caso.</p>',
+         "marfil", "", "conviene-saber"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">ASPS: Thigh Lift</a>, <a href="%s/candidates">candidatos</a>, <a href="%s/procedure">procedimiento</a>, <a href="%s/safety">riesgos</a>, '
+         '<a href="%s/recovery">recuperación</a> y <a href="%s/results">resultados</a>' % ((_ASPS_MUSL,) * 6), "Consultadas el 28 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Complications after thigh lift surgery, common but usually minor</a>' % _ASPS_MUSL_CP,
+         "Comunicado del 1 de enero de 2015 sobre el estudio de Gusenoff y otros en Plastic and Reconstructive Surgery. Consultado el 28 de diciembre de 2026."),
+        ('<a href="%s">Sisti A. y otros. Complications Associated With Medial Thigh Lift: A Comprehensive Literature Review</a>' % _REV_MUSL,
+         "J Cutan Aesthet Surg, 2015. Consultado el 28 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿Cuánto cuesta el lifting de muslos en Medellín?",
+         "No hay un precio fijo publicado: el valor depende de cuánta piel se retira, dónde va la incisión, si se suma liposucción u otra cirugía, la anestesia "
+         "y el tiempo de quirófano. Lo que sí tiene precio fijo es la valoración presencial en Medellín: $200.000. Después de ella recibes tu presupuesto por "
+         'escrito, con todo lo que incluye. Más detalle en <a href="de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia.html">precio de la cirugía '
+         'plástica en Colombia</a>.'),
+        ("¿Dónde me atienden si quiero operarme los muslos en Medellín?",
+         'La valoración y los controles son con el Dr. Fernando Ruiz en noon Clinic, Torre Médica El Tesoro 2, consultorio 1860 (Cra. 25A #1A Sur-45, '
+         'El Poblado), de lunes a sábado, de 8 a. m. a 5 p. m.; y la cirugía, en las salas habilitadas de Q2.'),
+        ("¿El lifting de muslos y la cruroplastia son lo mismo?",
+         'Sí, son la misma cirugía: cruroplastia es el nombre médico. Lo que cambia de una persona a otra es dónde va la incisión, y eso lo ves en la tabla de arriba.'),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -2003,9 +2106,7 @@ CX_N["mentoplastia"]["faq"] = [(q, 'En algunos casos, sí. La <a href="%s">ASPS<
 _cambiar(CX_N, "liposuccion", "todo",
          '<li>Si cuelga piel en brazos o muslos: <a href="braquioplastia.html">braquioplastia</a> o',
          '<li>Si cuelga piel en brazos o muslos: <a href="braquioplastia.html">braquioplastia en Medellín</a> (brazos) o')
-_cambiar(CX_N, "lifting-de-muslos", "todo",
-         '<li>En los brazos: <a href="braquioplastia.html">braquioplastia</a>.</li>',
-         '<li>En los brazos: <a href="braquioplastia.html">braquioplastia en Medellín</a>.</li>')
+# (28-dic-2026, T29i: ese plegable de /lifting-de-muslos se quitó; el enlace «braquioplastia en Medellín» va ahora en su sección «Para quién».)
 _cambiar(CX_N, "cirugia-post-bariatrica", "todo",
          '<li>Los brazos, con una <a href="braquioplastia.html">braquioplastia</a>.</li>',
          '<li>Los brazos, con una <a href="braquioplastia.html">braquioplastia en Medellín</a>.</li>')
@@ -2081,6 +2182,13 @@ _cambiar(CX_N, "ginecomastia", "faq",
 _cambiar(CX_N, "ginecomastia", "todo",
          "Después usas el chaleco de compresión, que ayuda a reducir la inflamación, y a veces un drenaje delgado temporal. Recibes indicaciones para cuidar la herida y el drenaje, y vienes a tus controles. Si sientes falta de aire, dolor en el pecho o latidos irregulares, busca atención médica de inmediato.",
          "Después recibes indicaciones para cuidar la herida y vienes a tus controles.")
+# T29i (28-dic-2026): fichas hermanas le pasan a /lifting-de-muslos el enlace "lifting de muslos en Medellín" (aquí y no en datos_noon*.py, para no cambiar la huella ?v=).
+_cambiar(CX_N, "liposuccion", "todo",
+         '(brazos) o <a href="lifting-de-muslos.html">lifting de muslos</a>',
+         '(brazos) o <a href="lifting-de-muslos.html">lifting de muslos en Medellín</a>')
+_cambiar(CX_N, "cirugia-post-bariatrica", "todo",
+         '<li>La cara interna de los muslos, con un <a href="lifting-de-muslos.html">lifting de muslos</a>.</li>',
+         '<li>La cara interna de los muslos, con un <a href="lifting-de-muslos.html">lifting de muslos en Medellín</a>.</li>')
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")
