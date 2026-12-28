@@ -58,4 +58,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 - 2026-12-25 · 1 Redactor (ES) y 2 Adaptador (EN) · **Contrastes "X, no Y" en intro y cuerpo y cierre genérico** (`cirugia-plastica-en-medellin-desde-miami` / `plastic-surgery-in-medellin-from-miami`: "La recuperación no se apura", "not an office", "not on the date you picked"; cierre "armamos tus fechas contigo"). Decir la afirmación una vez y cerrar con una acción concreta.
 
+- 2026-12-28 · 1 Redactor (ES) y 2 Adaptador (EN) · **Contrastes "X, no Y" / "is not a diagnosis. It is…" en el cuerpo, cierre que repite el gancho de la entrada y entrada tipo folleto** (`coagulos-despues-de-una-cirugia-y-el-vuelo-de-regreso` / `blood-clots-after-plastic-surgery-flying-home`: "y no aterrizar…" / "rather than landing…"). Además el Verificador quitó 3 frases sin fuente ("atención urgente", "brazo", una frase inventada): decir solo lo que dice la fuente.
+
 ## Resueltas
