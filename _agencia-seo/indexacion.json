@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28",
+ "fecha": "2026-12-29",
  "urls": {
   "https://noon.clinic/": {
    "en_google": true,
@@ -96,6 +96,12 @@
    "estado": "Enviada e indexada",
    "grupo": "paginas",
    "rastreo": "2026-12-21"
+  },
+  "https://noon.clinic/blood-clots-after-plastic-surgery-flying-home": {
+   "en_google": true,
+   "estado": "Enviada e indexada",
+   "grupo": "en",
+   "rastreo": "2026-12-28"
   },
   "https://noon.clinic/body-contouring-after-weight-loss-medellin": {
    "en_google": true,
@@ -277,6 +283,12 @@
    "grupo": "paginas",
    "rastreo": "2026-12-08"
   },
+  "https://noon.clinic/coagulos-despues-de-una-cirugia-y-el-vuelo-de-regreso": {
+   "en_google": true,
+   "estado": "Enviada e indexada",
+   "grupo": "guias",
+   "rastreo": "2026-12-28"
+  },
   "https://noon.clinic/collagen-biostimulators-medellin": {
    "en_google": true,
    "estado": "Enviada e indexada",
@@ -447,7 +459,7 @@
   },
   "https://noon.clinic/hifu-medellin": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
@@ -861,7 +873,7 @@
   },
   "https://noon.clinic/plastic-surgery-in-colombia-from-boston": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
@@ -987,7 +999,7 @@
   },
   "https://noon.clinic/red-flags-medical-tourism-plastic-surgery": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   },
@@ -1167,7 +1179,7 @@
   },
   "https://noon.clinic/what-to-pack-for-plastic-surgery-in-colombia": {
    "en_google": false,
-   "estado": "Descubierta: actualmente sin indexar",
+   "estado": "Google no reconoce esta URL",
    "grupo": "en",
    "rastreo": ""
   },
@@ -1185,7 +1197,7 @@
   },
   "https://noon.clinic/why-noon-clinic": {
    "en_google": false,
-   "estado": "Google no reconoce esta URL",
+   "estado": "Descubierta: actualmente sin indexar",
    "grupo": "en",
    "rastreo": ""
   }

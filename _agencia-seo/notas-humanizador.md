@@ -60,4 +60,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 - 2026-12-28 · 1 Redactor (ES) y 2 Adaptador (EN) · **Contrastes "X, no Y" / "is not a diagnosis. It is…" en el cuerpo, cierre que repite el gancho de la entrada y entrada tipo folleto** (`coagulos-despues-de-una-cirugia-y-el-vuelo-de-regreso` / `blood-clots-after-plastic-surgery-flying-home`: "y no aterrizar…" / "rather than landing…"). Además el Verificador quitó 3 frases sin fuente ("atención urgente", "brazo", una frase inventada): decir solo lo que dice la fuente.
 
+- 2026-12-29 · 1 Redactor (ES) y 2 Adaptador (EN) · **Entrada con "Eso no la convierte en…" / "That doesn't make it…", h2 y párrafos con "no la más simple", "not a gap nobody will notice" y apertura que repite una guía de rinoplastia** (`blefaroplastia-en-colombia-en-un-viaje-corto` / `eyelid-surgery-in-colombia`). Decir la afirmación una vez y abrir con frase propia.
+
 ## Resueltas
