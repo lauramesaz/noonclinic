@@ -2051,6 +2051,126 @@ REFUERZO_FICHA["lifting-de-muslos"] = {
          'Sí, son la misma cirugía: cruroplastia es el nombre médico. Lo que cambia de una persona a otra es dónde va la incisión, y eso lo ves en la tabla de arriba.'),
     ],
 }
+# T28c (29-dic-2026): /hifu es la dueña de "hifu medellin" (Search Console, Colombia, 1 a 28-dic-2026: puesto 16,0 con 4 apariciones en esta ficha).
+# Código de WhatsApp: NO-HIFU. Sin cifra: noon no publica precio de HIFU ni de la valoración de medicina estética (solo la de cirugía, $200.000).
+# Fuentes abiertas el 29-dic-2026 (WebFetch): AAD "Many ways to firm sagging skin"; FDA guía "Focused Ultrasound Stimulator System for Aesthetic Use"
+# (vigente 03/23/2018); FDA 510(k) K180623 (PDF leído; la marca no se nombra); ASPS "Say goodbye to turkey neck" (25-nov-2025); ASPS Thread Lift y blog
+# "What you need to know about thread lifts" (31-jul-2018); ASPS Facelift (introducción y safety); INVIMA alerta 151-2024: el PDF viejo de app.invima.gov.co
+# ahora redirige al listado de alertas, así que se enlaza el PDF nuevo (www.invima.gov.co/alertas-sanitarias/12475/pdf, leído: nombra los ultrasonidos).
+# Ver _agencia-seo/hechos.md, bloque "HIFU en Medellín, ficha dueña". "Para quién no es" pasa a "Para quién sí y para quién no"; "Lo que puede hacer y cuándo
+# conviene otra opción", a la tabla y su nota; "El equipo y su registro en Colombia", a "Preguntas para hacer antes de tu sesión". Los tiempos de la columna
+# "En noon" son los de datos_noon.py (campo "datos" de hifu, radiofrecuencia, hilos-tensores y lifting-facial).
+_AAD_HIFU = "https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin"
+_FDA_HIFU = ("https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/"
+             "focused-ultrasound-stimulator-system-aesthetic-use-class-ii-special-controls-guidance-industry-and")
+_FDA_HIFU_510K = "https://www.accessdata.fda.gov/cdrh_docs/pdf18/k180623.pdf"
+_FDA_RF_HIFU = "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/non-invasive-body-contouring-technologies"
+_ASPS_CUELLO = "https://www.plasticsurgery.org/news/articles/say-goodbye-to-turkey-neck-reclaiming-your-neckline-with-plastic-surgery"
+_ASPS_HILOS = "https://www.plasticsurgery.org/cosmetic-procedures/thread-lift"
+_ASPS_HILOS_BLOG = "https://www.plasticsurgery.org/news/blog/what-you-need-to-know-about-thread-lifts"
+_ASPS_LIFT = "https://www.plasticsurgery.org/cosmetic-procedures/facelift"
+_INVIMA_151 = "https://www.invima.gov.co/alertas-sanitarias/12475/pdf"
+_INVIMA_CONSULTA = "https://www.invima.gov.co/consulta-registros-sanitarios"
+_TABLA_HIFU = ('<div class="tabla-caja rev"><table><thead><tr><th>Opción</th><th>Qué hace, según la fuente</th><th>Su límite</th><th>En noon</th></tr></thead><tbody>'
+               '<tr><td>HIFU (ultrasonido focalizado)</td>'
+               '<td>Lleva calor a las capas profundas de la piel, y ese calor puede hacer que el cuerpo produzca más colágeno. Con una sesión, la mayoría ve un '
+               'levantamiento y una firmeza modestos (<a href="%s">AAD</a>)</td>'
+               '<td>Los cambios son temporales (<a href="%s">FDA</a>). Si hay mucha piel suelta, puede no ayudar (<a href="%s">AAD</a>)</td>'
+               '<td>1 sesión de 60 a 90 minutos, con refuerzo anual. Sin incapacidad. Efecto progresivo en 2 a 3 meses</td></tr>'
+               '<tr><td><a href="radiofrecuencia.html">Radiofrecuencia</a></td>'
+               '<td>Un equipo apoyado sobre la piel calienta el tejido de abajo (<a href="%s">AAD</a>)</td>'
+               '<td>Con mucha piel caída puede no ayudar (<a href="%s">AAD</a>). No se usa con marcapasos u otro implante activo, con metal bajo la piel ni sobre '
+               'tatuajes con tinta que lleva metal (<a href="%s">FDA</a>)</td>'
+               '<td>4 a 8 sesiones de 30 a 45 minutos. Sin incapacidad. Efecto progresivo</td></tr>'
+               '<tr><td><a href="hilos-tensores.html">Hilos tensores</a></td>'
+               '<td>Suturas reabsorbibles con púas que pueden levantar el tejido donde se colocan y estimulan la producción de colágeno (<a href="%s">ASPS</a>)</td>'
+               '<td>Encajan mejor en la flacidez leve a moderada que en la severa (<a href="%s">ASPS</a>)</td>'
+               '<td>1 sesión de 45 a 60 minutos. Recuperación de 3 a 7 días</td></tr>'
+               '<tr><td><a href="lifting-facial.html">Lifting facial y de cuello</a></td>'
+               '<td>Es la cirugía que mejora los signos visibles del envejecimiento en la cara y el cuello (<a href="%s">ASPS</a>). Un lifting quirúrgico da los '
+               'resultados más marcados (<a href="%s">AAD</a>)</td>'
+               '<td>Es una cirugía, con riesgos que la ASPS describe como poco frecuentes, entre ellos los de la anestesia, el sangrado, la infección y la lesión del '
+               'nervio facial (<a href="%s/safety">ASPS</a>). Tampoco detiene el envejecimiento (<a href="%s">ASPS</a>)</td>'
+               '<td>3 a 5 horas, con anestesia general o sedación. Incapacidad de 2 a 3 semanas. Resultado final en 3 a 6 meses. La hace el cirujano plástico</td></tr>'
+               '</tbody></table></div>') % (_AAD_HIFU, _FDA_HIFU, _AAD_HIFU, _AAD_HIFU, _AAD_HIFU, _FDA_RF_HIFU, _ASPS_HILOS, _ASPS_HILOS_BLOG,
+                                            _ASPS_LIFT, _AAD_HIFU, _ASPS_LIFT, _ASPS_LIFT)
+_PRECIO_HIFU = ("No hay un precio fijo en la web: el valor depende de las zonas que se traten (rostro, papada, cuello) y de lo que defina tu médica al "
+                "valorarte. Pídelo por WhatsApp y te respondemos.")
+REFUERZO_FICHA["hifu"] = {
+    "intro": ("¿Sientes la cara o el cuello un poco más flojos y no quieres operarte? El HIFU es ultrasonido focalizado: calienta capas profundas de la piel, "
+              "lo que puede hacer que el cuerpo produzca más colágeno, y, según la <a href=\"%s\">Academia Estadounidense de Dermatología (AAD)</a>, la mayoría ve un levantamiento modesto. "
+              "En noon Clinic te lo hace la Dra. Valeria Enciso, médica estética, después de valorarte en persona en Medellín." % _AAD_HIFU),
+    "quitar_todo": ["Para quién no es", "Lo que puede hacer y cuándo conviene otra opción", "El equipo y su registro en Colombia"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: tu flacidez es poca, en la cara, la papada o el cuello",
+             'Según la <a href="%s">AAD</a>, es más probable lograr los mejores resultados si se tiene poca flacidez. Los hábitos que ayudan están más abajo, '
+             'en cómo prepararte.' % _AAD_HIFU),
+            ("Otra opción: te sobra mucha piel",
+             'Con mucha piel suelta, el tensado puede no ayudar (<a href="%s">AAD</a>). Para el cuello, la <a href="%s">ASPS</a> explica que algunos tratamientos sin '
+             'cirugía pueden dar cambios sutiles, que son temporales y no igualan la mejoría de la flacidez que logra una cirugía. En ese caso, tu valoración puede llevarte al '
+             '<a href="lifting-facial.html">lifting facial y de cuello</a>.' % (_AAD_HIFU, _ASPS_CUELLO)),
+            ("Otra opción: lo que te molesta en la papada es grasa",
+             'El HIFU trabaja la firmeza. Si es grasa acumulada, se evalúa la <a href="lipopapada.html">lipopapada</a>; también puedes mirar las opciones de '
+             '<a href="papada-sin-cirugia.html">papada sin cirugía</a>.'),
+            ("No por ahora: estás embarazada o tienes una infección en la piel",
+             'Un tratamiento para tensar la piel no es para ti en esos casos, según la <a href="%s">AAD</a>.' % _AAD_HIFU),
+            ("No en esa zona: heridas abiertas o lesiones, incluido el acné severo o quístico, o implantes metálicos o activos",
+             'La <a href="%s">FDA</a> indica no usar el equipo sobre heridas o lesiones, sobre implantes metálicos ni sobre un dispositivo implantado activo, '
+             'como un marcapasos o un desfibrilador.' % _FDA_HIFU),
+            ("Antes, cuéntale a tu médica qué medicamentos tomas",
+             'La <a href="%s">AAD</a> advierte que el tensado no es para quien toma ciertos medicamentos. Lleva tu lista a la valoración.' % _AAD_HIFU),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>', "", "", "para-quien"),
+        ("Compara", "¿HIFU, radiofrecuencia, hilos <em>o lifting</em>?", _TABLA_HIFU
+         + '<p class="pista rev">Equipo médico de noon. Cada fila resume lo que dice su fuente; los tiempos son los que publica noon. Que una opción aparezca en '
+           'la tabla no quiere decir que sea la indicada para ti. Para la flacidez leve también están los <a href="bioestimuladores.html">bioestimuladores</a>. En la '
+           'valoración te decimos cuál te conviene.</p>',
+         "", "Los cuatro buscan firmeza en la cara y el cuello, con distinta fuerza. Lo que más pesa al elegir es cuánta piel te sobra.", "compara"),
+        ("Precio", "¿Cuánto cuesta el HIFU?",
+         '<p class="sub rev">%s</p><div class="botones izq rev"><a class="boton lleno" href="%s" target="_blank" rel="noopener">Pedir el valor por WhatsApp</a>'
+         '<a class="boton" href="formas-de-pago.html">Cómo se paga</a></div>' % (
+             _PRECIO_HIFU, "https://wa.me/" + WHATSAPP + "?text=" + quote(MENSAJE_WA_VALOR % "una sesión de HIFU")), "marfil", "", "precio"),
+        ("Antes de tu sesión", "Preguntas para hacer <em>antes de tu sesión</em>", lineas([
+            ("¿El equipo tiene registro sanitario del INVIMA?",
+             'En Colombia, la aparatología estética necesita registro sanitario o permiso de comercialización del INVIMA. En la '
+             '<a href="%s">alerta 151 de 2024</a>, el instituto advirtió sobre equipos de uso estético, entre ellos ultrasonidos, que se venden por internet sin ese '
+             'registro. Pide el número y verifícalo tú en la <a href="%s">consulta pública del INVIMA</a>.' % (_INVIMA_151, _INVIMA_CONSULTA)),
+            ("¿El equipo deja ver la profundidad?",
+             'Hay equipos de HIFU con imagen de ultrasonido para ver las capas de la piel y confirmar la profundidad del tratamiento, por ejemplo para no llegar al '
+             'hueso, como consta en una <a href="%s">autorización de la FDA</a>. Qué profundidad y qué zonas se tratan lo define tu médica en la valoración, '
+             'según tu piel.' % _FDA_HIFU_510K),
+            ("¿Quién me lo aplica?",
+             'Entre los riesgos de estos equipos, la <a href="%s">FDA</a> nombra la lesión por calor, la lesión en los ojos y los errores de uso. En noon lo hace '
+             'la <a href="especialistas.html#valeria-enciso">Dra. Valeria Enciso</a>.' % _FDA_HIFU),
+            ("¿Cuántas sesiones voy a necesitar y cuánto dura?",
+             'En noon se plantea 1 sesión con un refuerzo anual. Pregunta por qué te proponen ese plan y cuándo tocaría repetir: '
+             'el efecto es temporal, según la <a href="%s">FDA</a>.' % _FDA_HIFU),
+        ], numerar=True) + '<p class="pista rev">Esta lista te sirve para elegir dónde hacerte el HIFU, sea en noon o en otro lugar.</p>', "", "", "seguro"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">AAD: Many ways to firm sagging skin</a>' % _AAD_HIFU,
+         "Academia Estadounidense de Dermatología. Consultada el 29 de diciembre de 2026."),
+        ('<a href="%s">FDA: Focused Ultrasound Stimulator System for Aesthetic Use, Class II Special Controls Guidance</a> y <a href="%s">resumen 510(k) K180623</a>'
+         % (_FDA_HIFU, _FDA_HIFU_510K),
+         "Agencia de Alimentos y Medicamentos de EE. UU. Guía con contenido vigente al 23 de marzo de 2018; autorización del 4 de mayo de 2018. Consultadas el 29 de diciembre de 2026."),
+        ('<a href="%s">FDA: Non-Invasive Body Contouring Technologies</a>' % _FDA_RF_HIFU,
+         "Sección de radiofrecuencia. Consultada el 29 de diciembre de 2026."),
+        ('<a href="%s">ASPS: Say goodbye to turkey neck</a>, <a href="%s">Thread Lift</a>, <a href="%s">What you need to know about thread lifts</a>, '
+         '<a href="%s">Facelift</a> y <a href="%s/safety">riesgos del lifting</a>' % (_ASPS_CUELLO, _ASPS_HILOS, _ASPS_HILOS_BLOG, _ASPS_LIFT, _ASPS_LIFT),
+         "Sociedad Estadounidense de Cirujanos Plásticos. Consultadas el 29 de diciembre de 2026."),
+        ('<a href="%s">INVIMA: alerta sanitaria 151-2024</a> y <a href="%s">consulta de registros sanitarios</a>' % (_INVIMA_151, _INVIMA_CONSULTA),
+         "Instituto Nacional de Vigilancia de Medicamentos y Alimentos, 5 de junio de 2024. Consultadas el 29 de diciembre de 2026."),
+    ]),
+    "faq": [
+        ("¿Cuánto cuesta el HIFU en Medellín?",
+         'Cambia según las zonas (rostro, papada, cuello) y lo que defina tu médica al valorarte, así que '
+         'lo damos por WhatsApp; tu plan te lo entrega la Dra. Valeria Enciso en la valoración. En <a href="formas-de-pago.html">formas de pago</a> ves cómo se paga.'),
+        ("¿Quién hace el HIFU en noon y dónde?",
+         'La <a href="especialistas.html#valeria-enciso">Dra. Valeria Enciso</a>, médica estética de noon. Ella te valora en persona y te hace la sesión '
+         'en noon Clinic, en la Torre Médica El Tesoro 2, consultorio 1860 (Cra. 25A #1A Sur-45, El Poblado, Medellín). Atendemos de lunes a sábado, de 8 a. m. '
+         'a 5 p. m., y la cita se agenda por WhatsApp.'),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -2140,6 +2260,13 @@ _cambiar(TR_N, "microagujas", "todo",
 _cambiar(TR_N, "microagujas", "todo",
          'Cuéntale a tu médica qué medicamentos tomas, sobre todo anticoagulantes o aspirina, si tienes alergia a la anestesia tópica y si te suele salir herpes labial. ',
          'Si te suele salir herpes labial, díselo a tu médica. ')
+# T28c (29-dic-2026): /radiofrecuencia y /lifting-facial le pasan a /hifu el enlace "HIFU en Medellín" (aquí y no en datos_noon.py, para no cambiar la huella ?v=).
+_cambiar(TR_N, "radiofrecuencia", "todo",
+         'Tensar rostro y cuello con otra tecnología: <a href="hifu.html">HIFU</a>.',
+         'Tensar rostro y cuello con otra tecnología: <a href="hifu.html">HIFU en Medellín</a>, con ultrasonido focalizado.')
+_cambiar(CX_N, "lifting-facial", "todo",
+         'o el <a href="hifu.html">HIFU</a>, aunque la ASPS aclara',
+         'o el <a href="hifu.html">HIFU en Medellín</a>, aunque la ASPS aclara')
 # T29h (25-dic-2026): /mastopexia le pasa a /mastopexia-con-implantes el enlace "mastopexia con implantes en Medellín" (aquí y no en datos_noon.py,
 # para no cambiar la huella ?v=), y la ficha con implantes enlaza la sin implantes a su propia página.
 _cambiar(CX_N, "mastopexia", "todo",

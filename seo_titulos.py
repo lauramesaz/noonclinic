@@ -141,8 +141,9 @@ SEO = {
     'depilacion-laser.html': ('Depilación láser en Medellín: rostro y cuerpo',
                                'Reduce el vello de forma progresiva y duradera en rostro y cuerpo; útil con foliculitis o vellos encarnados. De 6 a 8 sesiones o más. Valoración en Medellín.'),
     # HIFU facial en Medellín
-    'hifu.html': ('HIFU facial en Medellín: ultrasonido focalizado',
-                   'Ultrasonido focalizado que estimula colágeno en capas profundas de la piel para un efecto tensor en rostro y cuello, sin agujas ni incisiones. En Medellín.'),
+    # 29-dic-2026 (T28c): página de dinero; dice quién lo hace, para quién sí y para quién no, y que compara con otras opciones.
+    'hifu.html': ('HIFU en Medellín: tensar rostro y cuello',
+                   'HIFU en Medellín con la Dra. Valeria Enciso: ultrasonido focalizado para la flacidez leve de rostro y cuello. Para quién sí, para quién no y cómo se compara.'),
     # radiofrecuencia en Medellín
     'radiofrecuencia.html': ('Radiofrecuencia en Medellín: firmeza de la piel',
                               'Calor controlado en la dermis que estimula colágeno y mejora la firmeza de rostro y cuerpo, también tras el parto o una lipo si está indicada. En Medellín.'),
