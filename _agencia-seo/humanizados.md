@@ -49,7 +49,7 @@ No se cambian datos, keyword, enlaces, `slug`, `par` ni `publicado`.
 - [humanizado 2026-12-15 · ES 8→10 / EN 8→10 · moldes "No es X" quitados, repetidas.py limpio; Verificador APROBADO; mejora con lista ASPS/CDC y sección Fuentes] articulos/cirugia-plastica-en-medellin-desde-atlanta.html + articulos/plastic-surgery-in-medellin-from-atlanta.html · 0 impr. en 28 días · copia (entrada: 8 pal. iguales a cirugia-plastica-en-colombia-desde-nueva-york; entrada: 9 pal. iguales a cirugia-plastica-en-medellin-desde-orlando)
 - [pendiente] articulos/cirugia-plastica-en-medellin-desde-orlando.html + articulos/plastic-surgery-in-medellin-from-orlando.html · 0 impr. en 28 días · copia (entrada: 9 pal. iguales a cirugia-plastica-en-medellin-desde-atlanta)
 - [humanizado 2026-12-29 · ES 7→9 / EN 7→9 · moldes quitados, repetidas.py limpio; Verificador APROBADO; mejora con tabla ASPS/CDC y Fuentes] articulos/blefaroplastia-en-colombia-en-un-viaje-corto.html + articulos/eyelid-surgery-in-colombia.html · 0 impr. en 28 días · EN copia (entrada: 10 pal. iguales a rhinoplasty-in-medellin-colombia)
-- [pendiente] articulos/operarme-en-diciembre-en-colombia.html + articulos/plastic-surgery-in-colombia-over-the-holidays.html · 0 impr. en 28 días · copia (entrada: 8 pal. iguales a cirugia-plastica-en-vacaciones-de-verano-en-colombia)
+- [humanizado 2026-12-30 · ES 8→10 / EN 8→10; entrada sin copia, contrastes del FAQ quitados] articulos/operarme-en-diciembre-en-colombia.html + articulos/plastic-surgery-in-colombia-over-the-holidays.html · 0 impr. en 28 días · copia (entrada: 8 pal. iguales a cirugia-plastica-en-vacaciones-de-verano-en-colombia)
 
 ## Primera tanda (2-oct-2026): guías que salieron con el humanizador liviano
 

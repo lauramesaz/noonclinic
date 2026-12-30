@@ -62,4 +62,6 @@ Formato: fecha · agente · vicio · ejemplo corto. Máximo 25 activas.
 
 - 2026-12-29 · 1 Redactor (ES) y 2 Adaptador (EN) · **Entrada con "Eso no la convierte en…" / "That doesn't make it…", h2 y párrafos con "no la más simple", "not a gap nobody will notice" y apertura que repite una guía de rinoplastia** (`blefaroplastia-en-colombia-en-un-viaje-corto` / `eyelid-surgery-in-colombia`). Decir la afirmación una vez y abrir con frase propia.
 
+- 2026-12-30 · 1 Redactor (ES) y 2 Adaptador (EN) · **Contraste "no es el clima, es el calendario" en el FAQ y cierre que repite "días reales" de la entrada** (`operarme-en-diciembre-en-colombia` / `plastic-surgery-in-colombia-over-the-holidays`; además "real" como relleno). Decir la afirmación una vez y cerrar con algo nuevo.
+
 ## Resueltas
