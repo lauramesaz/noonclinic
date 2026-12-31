@@ -22,6 +22,7 @@ TEMAS = [
     (r"reduccion|breast-reduction", "RED"),
     (r"recambio|implant-exchange", "RECA"),
     (r"aumento-de-senos|mamoplastia-de-aumento|breast-augmentation", "MAM"),
+    (r"contractura-capsular|capsular-contracture", "MAM"),   # 31-dic-2026: guía de implantes, mismo tema que aumento de senos
     (r"mommy", "MOMY"),
     (r"rinomodelacion|nonsurgical-rhino", "RINM"),
     (r"rinoplastia|rhinoplasty", "RINO"),
