@@ -2171,6 +2171,147 @@ REFUERZO_FICHA["hifu"] = {
          'a 5 p. m., y la cita se agenda por WhatsApp.'),
     ],
 }
+# T55 (1-ene-2027): /rinoplastia es la dueña de "rinoplastia en Medellín" (Search Console, Colombia, 2 a 29-dic-2026: "rinoplastia medellin" puesto 7,0 pero
+# con la página en inglés /rhinoplasty-and-chin-surgery-medellin; /rinoplastia en el puesto 80-115 para "rinoplastia medellin", "rinoplastia ultrasonica
+# medellin" (19 apariciones, 86,6), "cirugia de nariz ultrasonica medellin", "rinoplastia ultrasonica precio medellin", "rinoplastia rionegro" (20, 45,5) y
+# "rinoplastia ultrasonica hombres medellin"). Código: NO-RINO.
+# Sin precio de rinoplastia: noon no publica cifra (promos/rinoplastia dice «Precio según tu caso» y es noindex; los USD 7.637 de hechos.md son el honorario
+# promedio del cirujano en EE. UU. según la ASPS, no un precio de noon). Solo la valoración de $200.000, que sí está publicada.
+# Rinoplastia ultrasónica (piezoeléctrica): se explica con 3 revisiones de estudios, sin decir que noon la hace (no está en hechos.md ni en la web):
+# la técnica la define el cirujano en la valoración. Rionegro: noon no publica cirugía en Rionegro; la respuesta dice que todo es en Medellín.
+# Sin ReTHUS (decisión 15-dic). Fuentes abiertas el 1-ene-2027 (WebFetch): ASPS Rhinoplasty (candidates), ASPS blog cosmetic vs functional, ASPS artículo
+# de rinoplastia en hombres (18-abr-2025), Safia y otros (J Clin Med 2024, PMC11242129), Khajuria y otros (PRS Global Open 2022, PMC9699654) y Kisel y otros
+# (Aesthetic Plast Surg 2022, PMC10229687). Ver _agencia-seo/hechos.md, bloque "Rinoplastia en Medellín (T55)".
+_ASPS_RINO = "https://www.plasticsurgery.org/cosmetic-procedures/rhinoplasty"
+_ASPS_RINO_FUN = "https://www.plasticsurgery.org/news/blog/two-types-of-rhinoplasty-explained-cosmetic-vs-functional"
+_ASPS_RINO_LIQ = "https://www.plasticsurgery.org/news/articles/the-nonsurgical-nose-job-an-in-depth-examination-of-liquid-rhinoplasty"
+_ASPS_RINO_HOM = "https://www.plasticsurgery.org/news/articles/understanding-the-key-difference-in-rhinoplasty-for-men-and-women"
+_ASPS_RINO_MENTON = "https://www.plasticsurgery.org/cosmetic-procedures/chin-surgery"
+_PIEZO_2024 = "https://pmc.ncbi.nlm.nih.gov/articles/PMC11242129/"
+_PIEZO_PRS = "https://pmc.ncbi.nlm.nih.gov/articles/PMC9699654/"
+_PIEZO_APS = "https://pmc.ncbi.nlm.nih.gov/articles/PMC10229687/"
+_TABLA_RINO = ('<div class="tabla-caja rev"><table><thead><tr><th>Opción</th><th>Qué cambia</th><th>Qué no cambia</th><th>Cómo se hace</th><th>Recuperación de guía</th></tr></thead><tbody>'
+               '<tr><td>Rinoplastia</td>'
+               '<td>La forma, el tamaño o la proporción de la nariz: la giba, la punta, el ancho del dorso, las fosas nasales (<a href="%s">ASPS</a>)</td>'
+               '<td>No deja una nariz perfectamente simétrica: toda cara tiene algo de asimetría (<a href="%s">ASPS</a>)</td>'
+               '<td>Cirugía de 2 a 3 horas con anestesia general, en salas de cirugía habilitadas (Q2)</td>'
+               '<td>10 a 15 días de incapacidad; resultado final hasta 12 meses</td></tr>'
+               '<tr><td>Septoplastia</td>'
+               '<td>Endereza el tabique para respirar mejor (<a href="%s">ASPS</a>)</td>'
+               '<td>En principio, la forma: se hace para respirar mejor, aunque a veces corregir lo de adentro también se nota afuera (<a href="%s">ASPS</a>)</td>'
+               '<td>Cirugía; tu cirujano te dice si tu caso es solo el tabique</td>'
+               '<td>Te la da tu cirujano según tu caso</td></tr>'
+               '<tr><td>Rinoseptoplastia</td>'
+               '<td>Las dos cosas en la misma cirugía: la forma de la nariz y el tabique</td>'
+               '<td>Lo mismo que la rinoplastia</td>'
+               '<td>Cirugía con anestesia general, como la rinoplastia</td>'
+               '<td>Tu cirujano confirma si suma días a los de la rinoplastia</td></tr>'
+               '<tr><td><a href="rinomodelacion.html">Rinomodelación con ácido hialurónico</a></td>'
+               '<td>Suma volumen: disimula una giba pequeña o mejora el contorno de la punta (<a href="%s">ASPS</a>)</td>'
+               '<td>No reduce la nariz, no le quita nada y no mejora la respiración (<a href="%s">ASPS</a>)</td>'
+               '<td>Sin cirugía: 1 sesión de 30 a 60 minutos, con la médica estética</td>'
+               '<td>Inflamación leve de 2 a 5 días; el efecto es temporal</td></tr>'
+               '</tbody></table></div>') % (_ASPS_RINO, _ASPS_RINO, _ASPS_RINO_FUN, _ASPS_RINO_FUN, _ASPS_RINO_LIQ, _ASPS_RINO_LIQ)
+_PRECIO_RINO = ("No publicamos un precio fijo porque depende de tu caso: qué tanto hay que cambiar en la nariz, si hace falta corregir el tabique "
+                "(rinoseptoplastia), si se suma otra cirugía como la mentoplastia, la técnica que defina tu cirujano, la anestesia y el tiempo de quirófano. "
+                "La valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes por escrito tu presupuesto, con todo lo que incluye. "
+                'Te explicamos de qué depende en <a href="de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia.html">precio de la cirugía plástica en Colombia</a>.')
+REFUERZO_FICHA["rinoplastia"] = {
+    "intro": ("¿Quieres cambiar tu nariz o respirar mejor? La rinoplastia cambia su forma, su tamaño o su proporción y, "
+              "si el tabique desviado te dificulta respirar, puede sumar una septoplastia. En noon Clinic, en Medellín, te valora y te opera el mismo cirujano "
+              "plástico, el Dr. Fernando Ruiz. Todo empieza con una valoración presencial."),
+    "precio_bloque": _PRECIO_RINO.replace("La valoración presencial en Medellín cuesta $200.000 y, después de ella, recibes",
+                                          "Después de la valoración presencial en Medellín recibes"),
+    # los plegables "Cuándo conviene otra opción" y "Para quién no es…" quedan completos dentro de "Para quién" y de la tabla
+    "quitar_todo": ["Cuándo conviene otra opción", "Para quién no es, o no todavía"],
+    "secciones": [
+        ("Para quién", "Para quién sí y <em>para quién no</em>", lineas([
+            ("Sí: te molesta cómo se ve tu nariz frente al resto de tu cara",
+             'Una giba en el dorso, una punta ancha, caída o bulbosa, fosas nasales anchas o una nariz asimétrica. Y además tu cara ya terminó de crecer, tienes '
+             'buena salud, no fumas y esperas un cambio realista. Así describe al buen candidato la <a href="%s/candidates">ASPS</a>, la Sociedad Estadounidense '
+             'de Cirujanos Plásticos.' % _ASPS_RINO),
+            ("Sí, y además respiras mal por el tabique",
+             'El tabique se puede enderezar en la misma cirugía: eso es la rinoseptoplastia. En la tabla de abajo ves en qué se diferencia de la septoplastia '
+             '(<a href="%s">ASPS</a>).' % _ASPS_RINO_FUN),
+            ("Otra opción: quieres un cambio pequeño y sin cirugía",
+             'La <a href="rinomodelacion.html">rinomodelación con ácido hialurónico</a> solo suma volumen: no reduce la nariz ni mejora la respiración '
+             '(<a href="%s">ASPS</a>).' % _ASPS_RINO_LIQ),
+            ("Otra opción: el problema también es el mentón",
+             'Un mentón pequeño puede hacer ver la nariz más grande (<a href="%s">ASPS</a>). Ahí se evalúa la '
+             '<a href="rinoplastia-y-mentoplastia.html">rinoplastia y mentoplastia</a> en la misma cirugía.' % _ASPS_RINO_MENTON),
+            ("Todavía no: tu cara sigue creciendo",
+             'Primero tiene que haber terminado el crecimiento de la cara, como pide la ASPS. Eso lo revisa tu cirujano.'),
+            ("No por ahora: fumas y no lo vas a dejar, o tu salud todavía no lo permite",
+             '<a href="seguridad.html">Si tus exámenes no están en regla, la cirugía se aplaza</a>.'),
+            ("No es para ti si esperas una nariz idéntica a una foto",
+             'La <a href="%s">ASPS</a> recuerda que toda cara tiene algo de asimetría, así que el resultado puede no ser simétrico del todo.' % _ASPS_RINO),
+        ]) + '<p class="pista rev">Equipo médico de noon. Si no tienes claro en cuál de estos casos estás, para eso es la valoración.</p>',
+         "", "", "para-quien"),
+        ("Técnica", "¿Rinoplastia <em>ultrasónica</em>?",
+         '<p class="sub rev">La rinoplastia ultrasónica, también llamada piezoeléctrica o «piezo», es la misma rinoplastia con un cambio: el hueso de '
+         'la nariz se corta con un instrumento que vibra con ultrasonido, en lugar de limas y osteotomos (una especie de cincel). Una revisión de '
+         'estudios la describe como «una técnica que usa vibraciones ultrasónicas para cortar hueso» (<a href="%s">Safia y otros, 2024</a>).</p>'
+         % _PIEZO_2024
+         + lineas([
+             ("Lo que dicen los estudios",
+              'Esa revisión, publicada en 2024 en el Journal of Clinical Medicine, reunió 12 ensayos clínicos. Con ultrasonido hubo menos inflamación (a los 2 y '
+              'a los 7 días), menos morados (a los 2, 4 y 7 días) y menos dolor que con la técnica convencional. El tiempo de cirugía no fue distinto de forma '
+              'significativa (<a href="%s">Safia y otros</a>). Otra revisión, de 2022 en Plastic and Reconstructive Surgery Global Open, con 10 estudios y 554 '
+              'pacientes, encontró algo parecido (<a href="%s">Khajuria y otros</a>).' % (_PIEZO_2024, _PIEZO_PRS)),
+             ("Lo que todavía no se sabe",
+              'Los mismos autores advierten que la certeza de la evidencia es baja, que la inflamación y los morados se midieron de forma subjetiva y que '
+              'faltan estudios a largo plazo (<a href="%s">Safia y otros</a>). La revisión de 2022 califica su apoyo de «débil, por evidencia de baja calidad». '
+              'Tampoco puede decir si la ventaja se mantiene a mediano o largo plazo: en general, los pacientes se siguieron solo en los primeros días '
+              '(<a href="%s">Khajuria y otros</a>). Una tercera revisión suma desventajas reportadas: más tiempo de cirugía cuando el cirujano tiene poca '
+              'experiencia con la técnica y un equipo más costoso (<a href="%s">Kisel y otros, 2022</a>).' % (_PIEZO_2024, _PIEZO_PRS, _PIEZO_APS)),
+             ("Qué significa para ti",
+              'Menos inflamación y menos morados los primeros días no es lo mismo que «sin morados», y ninguno de estos estudios mide si la nariz queda mejor. '
+              'Si te interesa esta técnica, pregúntala en la valoración. Al examinar tu nariz, el Dr. Fernando Ruiz define si hace falta trabajar el hueso, '
+              'con qué instrumentos y si la cirugía es abierta o cerrada.'),
+         ], numerar=True) + '<p class="pista rev">Equipo médico de noon. La técnica se escoge según tu nariz.</p>',
+         "marfil", "", "ultrasonica"),
+        ("Compara", "¿Rinoplastia, septoplastia <em>o rinomodelación</em>?", _TABLA_RINO
+         + '<p class="pista rev">Equipo médico de noon. Son tiempos de guía de las fichas de noon; los exactos te los da tu cirujano en la valoración.</p>',
+         "", "Cuatro nombres que se confunden. Lo que cambia y lo que no con cada uno.", "compara"),
+    ],
+    "fuentes": lineas([
+        ('<a href="%s">ASPS: Rhinoplasty</a>, <a href="%s/candidates">candidatos</a>, <a href="%s/procedure">procedimiento</a>, <a href="%s/safety">riesgos</a> '
+         'y <a href="%s/recovery">recuperación</a>' % ((_ASPS_RINO,) * 5), "Sociedad Estadounidense de Cirujanos Plásticos. Candidatos reabierta el 1 de enero de 2027."),
+        ('<a href="%s">ASPS: Two types of rhinoplasty explained: cosmetic vs functional</a>' % _ASPS_RINO_FUN,
+         "Laura Gowen, MD, 23 de julio de 2019. Consultada el 1 de enero de 2027."),
+        ('<a href="%s">ASPS: Understanding the key difference in rhinoplasty for men and women</a>' % _ASPS_RINO_HOM,
+         "Ariel Frankeny, 18 de abril de 2025. Consultada el 1 de enero de 2027."),
+        ('<a href="%s">ASPS: The nonsurgical nose job</a> y <a href="%s">Chin Surgery</a>' % (_ASPS_RINO_LIQ, _ASPS_RINO_MENTON),
+         "Consultadas en octubre de 2026."),
+        ('<a href="%s">Safia A. y otros. Is Piezosurgery Associated with Improved Patient Outcomes Compared to Conventional Osteotomy in Rhinoplasty? '
+         'A Systematic Review and Meta-Analysis of RCTs</a>' % _PIEZO_2024, "J Clin Med, 2024. Consultada el 1 de enero de 2027."),
+        ('<a href="%s">Khajuria A. y otros. Piezoelectric Osteotomy versus Conventional Osteotomy in Rhinoplasty: A Systematic Review and Meta-analysis</a>' % _PIEZO_PRS,
+         "Plast Reconstr Surg Glob Open, 2022. Consultada el 1 de enero de 2027."),
+        ('<a href="%s">Kisel J. y otros. A Comparison Between Piezosurgery and Conventional Osteotomies in Rhinoplasty on Post-Operative Oedema and '
+         'Ecchymosis: A Systematic Review</a>' % _PIEZO_APS, "Aesthetic Plast Surg, 2022. Consultada el 1 de enero de 2027."),
+    ]),
+    "faq": [
+        ("¿Cuánto cuesta una rinoplastia en Medellín?",
+         "No hay un precio fijo publicado: depende de qué tanto hay que cambiar en la nariz, si hace falta corregir el tabique, si se suma otra cirugía como la "
+         "mentoplastia, la técnica, la anestesia y el tiempo de quirófano. "
+         "Lo que sí tiene precio fijo es la valoración presencial en Medellín: $200.000. Después de ella recibes tu presupuesto por escrito, con "
+         'todo lo que incluye. Más detalle en <a href="de-que-depende-el-precio-de-una-cirugia-plastica-en-colombia.html">precio de la cirugía plástica en Colombia</a>.'),
+        ("¿En noon hacen rinoplastia ultrasónica?",
+         'Pregúntaselo al Dr. Fernando Ruiz en la valoración: al examinar tu nariz define si hace falta trabajar el hueso y con qué instrumentos. '
+         'Las revisiones de estudios sugieren menos inflamación y menos morados los primeros días con '
+         'esa técnica, pero con evidencia de baja calidad y sin datos a largo plazo (<a href="%s">Khajuria y otros</a>). Lo explicamos arriba, en '
+         '<a href="#ultrasonica">rinoplastia ultrasónica</a>.' % _PIEZO_PRS),
+        ("¿La rinoplastia en hombres es diferente?",
+         'En un artículo de la <a href="%s">ASPS</a>, el cirujano plástico Richard Reish explica que los hombres suelen buscar una nariz relativamente más recta, '
+         'no tan definida como la de una mujer, y que se les siga viendo masculina. Suelen tener la piel de la punta más gruesa, y la inflamación les dura más. '
+         'Además, sus pacientes hombres le hablan a menudo de fracturas de nariz previas, y los problemas para respirar antes de operarse son algo más comunes. '
+         'Si es tu caso, cuéntalo en la valoración.' % _ASPS_RINO_HOM),
+        ("Vivo en Rionegro o en el Oriente antioqueño, ¿dónde me atienden?",
+         'En Medellín. La valoración y los controles son con el Dr. Fernando Ruiz en noon Clinic, Torre Médica El Tesoro 2, consultorio 1860 (Cra. 25A #1A Sur-45, '
+         'El Poblado), de lunes a sábado, de 8 a. m. a 5 p. m.; la cirugía, en las salas de cirugía habilitadas de Q2. Para el día de la cirugía, deja listo '
+         'desde antes quién te lleva, quién te recoge y quién se queda contigo al menos la primera noche, como pide la <a href="%s/preparation">ASPS</a>.' % _ASPS_RINO),
+    ],
+}
 for _s, _r in REFUERZO_FICHA.items():
     _p = CX_N.get(_s) or TR_N[_s]  # 16-dic-2026: también fichas de medicina estética
     _p["faq_nuevas"] = list(_p.get("faq_nuevas", [])) + _r["faq"]
@@ -2316,6 +2457,8 @@ _cambiar(CX_N, "liposuccion", "todo",
 _cambiar(CX_N, "cirugia-post-bariatrica", "todo",
          '<li>La cara interna de los muslos, con un <a href="lifting-de-muslos.html">lifting de muslos</a>.</li>',
          '<li>La cara interna de los muslos, con un <a href="lifting-de-muslos.html">lifting de muslos en Medellín</a>.</li>')
+# T55 (1-ene-2027): /rinoplastia-y-mentoplastia le pasa a /rinoplastia el enlace "rinoplastia en Medellín" (aquí y no en datos_noon*.py, para no cambiar la huella ?v=).
+_cambiar(CX_N, "rinoplastia-y-mentoplastia", "ver_tambien", "Conoce la rinoplastia", "Rinoplastia en Medellín")
 # T29b: la ficha de aumento de senos muestra el precio de fin de año; la respuesta de precio ya no dice "no publicamos un precio fijo" (sin cifra aquí).
 CX_N["mamoplastia-de-aumento"]["faq_nuevas"] = [(q, r.replace("Por eso no publicamos un precio fijo: después de la valoración presencial en Medellín recibes un presupuesto por escrito con todo lo que incluye.",
                                                               "Después de la valoración presencial en Medellín recibes por escrito tu presupuesto final, con todo lo que incluye.")

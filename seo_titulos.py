@@ -37,8 +37,9 @@ SEO = {
     'blefaroplastia.html': ('Blefaroplastia en Medellín: cirugía de párpados',
                              'Cirugía de párpados superiores, inferiores o ambos para piel sobrante y bolsas, con incisiones en los pliegues del párpado. Valoración presencial en Medellín.'),
     # rinoplastia en Medellín
+    # 1-ene-2027 (T55): /rinoplastia es la dueña de "rinoplastia en Medellín" y de "rinoplastia ultrasónica Medellín"; el título se queda.
     'rinoplastia.html': ('Rinoplastia en Medellín: cirugía de nariz',
-                          'Cambia la forma, el tamaño o la proporción de la nariz y, si el tabique te dificulta respirar, puede sumar septoplastia. Te valora el cirujano en Medellín.'),
+                          'Rinoplastia en Medellín con el Dr. Fernando Ruiz, cirujano plástico: qué cambia, para quién sí y para quién no, y qué dicen los estudios de la ultrasónica.'),
     # lifting facial en Medellín
     'lifting-facial.html': ('Lifting facial en Medellín: rostro y cuello',
                              'Cirugía para la flacidez de mejillas, mandíbula y cuello: reposiciona las capas profundas y retira la piel sobrante. Valoración presencial en Medellín.'),
