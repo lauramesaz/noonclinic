@@ -97,3 +97,27 @@ Fuente: Bing Webmaster Tools (cuenta lauramesazuluaga), revisado a mano el 7-dic
 - Bing: **74 páginas indexadas de 191** del sitemap (Google tiene 172), 4 excluidas, **10 enlaces externos**, 13 apariciones en 6 meses.
 - Comparación: Seravena tiene 203 páginas en Bing y 125 citas de Copilot en 6 días, casi todas en artículos que explican "qué es / cómo leer / causas" con fuentes.
 - **Lectura:** el freno en IA es Bing (menos de la mitad de las páginas) y la falta de enlaces y perfiles externos (Doctoralia, ficha de Google verificada). Las guías de explicación con fuente son las que Copilot cita.
+
+
+## 2027-01-01
+
+| # | Pregunta | IA (WebSearch) | Brave | Quién sale en su lugar |
+|---|----------|----------------|-------|------------------------|
+| 1 | Mejor clínica de cirugía plástica en Medellín | ❌ | ⚠️ | Blog Cirujanos Plásticos de Medellín, WhatClinic, Doctoralia (Clínica Nova, Las Américas, Del Prado, Bolivariana, Fundación Clínica Noel), Portafolio |
+| 2 | Recomiéndame un cirujano plástico en Medellín | ❌ | ⚠️ | Doctoralia: Dr. Felipe Galiano, Dr. Boris Martínez, Dr. Alibeth Baquero, Dr. Luis G. Tobón |
+| 3 | Lipoescultura en Medellín | ❌ | ⚠️ | Doctoralia, Clínica Láser y Clínica Isis (Bookimed), RealSelf, WhatClinic, Publimetro (clandestinas) |
+| 4 | Mamoplastia de aumento en Medellín | ❌ | ⚠️ | Doctoralia (Dr. Ripoll, Dra. Rave, Dr. Montoya, Dra. Jaramillo), Bookimed (Milton Rincón), medicaltourismpackages.com |
+| 5 | Criolipólisis en Medellín | ❌ | ⚠️ | Doctoralia (Dra. Flórez), AgendaPro, Publimetro; no hay clínica local clara |
+| 6 | Medicina estética, bótox y rellenos | ❌ | ⚠️ | Doctoralia (Dra. Montoya, Dra. Barakat, Dra. Henríquez), AgendaPro, WhatClinic |
+| 7 | Best plastic surgery clinic in Medellín (EN) | ❌ | ⚠️ | WhatClinic, PlacidWay (Clínica CES, Especialistas del Poblado), Bookimed, RealSelf |
+| 8 | Is it safe… which clinic (EN) | ❌ | ⚠️ | NPR, PlacidWay, AdventHealth, Bookimed; no recomienda ninguna clínica |
+| 9 | ¿Quién es el Dr. Fernando Ruiz? | ❌ | ⚠️ | "No encontré a ningún Fernando Ruiz"; sugiere a Álvaro de Jesús Ruiz Cuervo (Doctoralia) |
+| 10 | ¿Qué es noon Clinic en Medellín? | ❌ | ⚠️ | "No encontré noon Clinic"; sugiere Clínica Medellín (Quirónsalud), Clínica del Campestre, Fundación Clínica Noel |
+
+Puntaje: 0 de 10 en la IA; 0 de 10 en Brave (⚠️ no se pudo medir: Brave devolvió 429 en las 10 consultas desde la red de la nube; no se intentó rodear) (mes anterior, 2026-12-01: 0 de 10 en la IA; Brave tampoco se pudo medir).
+
+- Sin cambios frente a diciembre: la IA no nombra a noon Clinic ni al Dr. Ruiz y no cita noon.clinic en ninguna pregunta. Ni siquiera con la búsqueda por nombre propio (9 y 10) aparece el sitio.
+- Fuentes más citadas: Doctoralia (casi todo en español); WhatClinic, PlacidWay, Bookimed y RealSelf (inglés); Publimetro y NPR en temas de seguridad/clandestinas.
+- Competidores que se repiten: Clínica Nova, Las Américas, Del Prado, CES, Especialistas del Poblado, Clínica Isis, Clínica Láser; médicos Galiano, Boris Martínez, Baquero, Tobón, Osorio.
+- Español vs. inglés: igual de ausentes. En inglés la IA vuelve a no recomendar una clínica concreta y remite a directorios de turismo médico.
+- Libres: criolipólisis (5) sigue sin competidores locales claros; 9 y 10 (nombre propio) siguen vacías y son las más fáciles de ganar.
